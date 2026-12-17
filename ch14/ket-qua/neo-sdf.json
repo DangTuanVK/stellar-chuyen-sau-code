@@ -1,0 +1,282 @@
+{
+ "ngay": "2026-12-17 16:21 UTC",
+ "dich_vu": "testanchor.stellar.org",
+ "sep1": {
+  "VERSION": "0.1.0",
+  "SIGNING_KEY": "GCHLHDBOKG2JWMJQBTLSL5XG6NO7ESXI2TAQKZXCXWXB5WI2X6W233PR",
+  "NETWORK_PASSPHRASE": "Test SDF Network ; September 2015",
+  "WEB_AUTH_ENDPOINT": "https://testanchor.stellar.org/auth",
+  "KYC_SERVER": "https://testanchor.stellar.org/sep12",
+  "TRANSFER_SERVER": "https://testanchor.stellar.org/sep6",
+  "TRANSFER_SERVER_SEP0024": "https://testanchor.stellar.org/sep24",
+  "DIRECT_PAYMENT_SERVER": "https://testanchor.stellar.org/sep31",
+  "ANCHOR_QUOTE_SERVER": "https://testanchor.stellar.org/sep38",
+  "WEB_AUTH_FOR_CONTRACTS_ENDPOINT": "https://testanchor.stellar.org/sep45/auth",
+  "WEB_AUTH_CONTRACT_ID": "CD3LA6RKF5D2FN2R2L57MWXLBRSEWWENE74YBEFZSSGNJRJGICFGQXMX"
+ },
+ "tai_khoan": "GDWC6EQLE47XKZY6Q4YRR5XH3KPRYGC2PYOXQVA4O52EOB5YZJFYS2XI",
+ "sep10": {
+  "seq": 0,
+  "thoi_han": 900,
+  "thao_tac": [
+   [
+    "testanchor.stellar.org auth",
+    64,
+    "GDWC6EQLE47XKZY6Q4YRR5XH3KPRYGC2PYOXQVA4O52EOB5YZJFYS2XI"
+   ],
+   [
+    "web_auth_domain",
+    22,
+    "GCHLHDBOKG2JWMJQBTLSL5XG6NO7ESXI2TAQKZXCXWXB5WI2X6W233PR"
+   ]
+  ],
+  "khong_ky": {
+   "http": 400,
+   "tra_loi": "{\"error\":\"Transaction not signed by any client signer.\"}"
+  },
+  "dau": {
+   "alg": "HS256"
+  },
+  "jwt": {
+   "iss": "https://testanchor.stellar.org/auth",
+   "sub": "GDWC6EQLE47XKZY6Q4YRR5XH3KPRYGC2PYOXQVA4O52EOB5YZJFYS2XI",
+   "iat": 1797524226,
+   "exp": 1797610626,
+   "aud": [
+    "sep10"
+   ],
+   "home_domain": "testanchor.stellar.org",
+   "client_name": ""
+  },
+  "jwt_song_giay": 86400
+ },
+ "khong_jwt": 403,
+ "info": {
+  "enabled": true,
+  "min_amount": 1,
+  "max_amount": 10
+ },
+ "nap_khong_tin_cay": {
+  "loai": "interactive_customer_info_needed",
+  "trang_thai": [
+   {
+    "status": "incomplete"
+   },
+   {
+    "status": "pending_user_transfer_start",
+    "giay": 0.5
+   },
+   {
+    "status": "pending_anchor",
+    "giay": 2.5
+   },
+   {
+    "status": "error",
+    "giay": 40.6
+   }
+  ],
+  "giao_dich": {
+   "id": "3425d0c6-4a8e-4351-9eb1-1c8f5e694179",
+   "kind": "deposit",
+   "status": "error",
+   "amount_in": "5",
+   "amount_in_asset": "iso4217:USD",
+   "amount_out": "4.5",
+   "amount_out_asset": "stellar:SRT:GCDNJUBQSX7AJWLJACMJ7I4BC3Z47BQUTMHEICZLE6MU4KQBRYG5JY6B",
+   "fee_details": {
+    "total": "0.5",
+    "asset": "iso4217:USD"
+   },
+   "started_at": "2026-12-17T16:17:08.958904Z",
+   "message": "Transaction simulation failed: HostError: Error(Contract, #13)",
+   "refunded": false,
+   "to": "GDWC6EQLE47XKZY6Q4YRR5XH3KPRYGC2PYOXQVA4O52EOB5YZJFYS2XI"
+  }
+ },
+ "nap": {
+  "loai": "interactive_customer_info_needed",
+  "trang_thai": [
+   {
+    "status": "incomplete"
+   },
+   {
+    "status": "pending_user_transfer_start",
+    "giay": 0.5
+   },
+   {
+    "status": "pending_anchor",
+    "giay": 2.4
+   },
+   {
+    "status": "completed",
+    "giay": 6.4
+   }
+  ],
+  "giao_dich": {
+   "id": "9c5b6418-95fe-471a-8822-849c75162c28",
+   "kind": "deposit",
+   "status": "completed",
+   "amount_in": "5",
+   "amount_in_asset": "iso4217:USD",
+   "amount_out": "4.5",
+   "amount_out_asset": "stellar:SRT:GCDNJUBQSX7AJWLJACMJ7I4BC3Z47BQUTMHEICZLE6MU4KQBRYG5JY6B",
+   "fee_details": {
+    "total": "0.5",
+    "asset": "iso4217:USD"
+   },
+   "started_at": "2026-12-17T16:18:01.938224Z",
+   "completed_at": "2026-12-17T16:18:10.853988Z",
+   "stellar_transaction_id": "48804a29729d9a0c5274fd631f08abba1e9fd2335121aab5c2af504c168fee46",
+   "message": "funds received, transaction is being processed",
+   "refunded": false,
+   "to": "GDWC6EQLE47XKZY6Q4YRR5XH3KPRYGC2PYOXQVA4O52EOB5YZJFYS2XI"
+  },
+  "tren_chuoi": [
+   {
+    "type": "invoke_host_function",
+    "function": "HostFunctionTypeHostFunctionTypeInvokeContract",
+    "from": null,
+    "to": null,
+    "amount": null,
+    "asset_code": null,
+    "source_account": "GABCKCYPAGDDQMSCTMSBO7C2L34NU3XXCW7LR4VVSWCCXMAJY3B4YCZP",
+    "asset_balance_changes": [
+     {
+      "asset_type": "credit_alphanum4",
+      "asset_code": "SRT",
+      "asset_issuer": "GCDNJUBQSX7AJWLJACMJ7I4BC3Z47BQUTMHEICZLE6MU4KQBRYG5JY6B",
+      "type": "transfer",
+      "from": "GABCKCYPAGDDQMSCTMSBO7C2L34NU3XXCW7LR4VVSWCCXMAJY3B4YCZP",
+      "to": "GDWC6EQLE47XKZY6Q4YRR5XH3KPRYGC2PYOXQVA4O52EOB5YZJFYS2XI",
+      "amount": "4.5000000"
+     }
+    ]
+   }
+  ]
+ },
+ "rut": {
+  "trang_thai": [
+   {
+    "status": "pending_user_transfer_start",
+    "giay": 0.5
+   },
+   {
+    "status": "(ví trả tiền kèm memo)"
+   },
+   {
+    "status": "pending_user_transfer_start",
+    "giay": 0.5
+   },
+   {
+    "status": "completed",
+    "giay": 2.5
+   }
+  ],
+  "thanh_toan": "87489f11ad769cf55e7c43850c68963e7fd04fce5983bbdf59b0c2745ac973a7",
+  "giao_dich": {
+   "withdraw_anchor_account": "GBN4NNCDGJO4XW4KQU3CBIESUJWFVBUZPOKUZHT7W7WRB7CWOA7BXVQF",
+   "withdraw_memo": "8646149523318319875",
+   "withdraw_memo_type": "id",
+   "id": "41f25a0a-7aef-4292-9a03-ec4b6db5c556",
+   "kind": "withdrawal",
+   "status": "completed",
+   "amount_in": "2.0000000",
+   "amount_in_asset": "stellar:SRT:GCDNJUBQSX7AJWLJACMJ7I4BC3Z47BQUTMHEICZLE6MU4KQBRYG5JY6B",
+   "amount_out": "1.8",
+   "amount_out_asset": "iso4217:USD",
+   "fee_details": {
+    "total": "0.2",
+    "asset": "stellar:SRT:GCDNJUBQSX7AJWLJACMJ7I4BC3Z47BQUTMHEICZLE6MU4KQBRYG5JY6B"
+   },
+   "started_at": "2026-12-17T16:18:12.583045Z",
+   "completed_at": "2026-12-17T16:18:21.115214Z",
+   "stellar_transaction_id": "87489f11ad769cf55e7c43850c68963e7fd04fce5983bbdf59b0c2745ac973a7",
+   "message": "pending external transfer",
+   "refunded": false,
+   "from": "GDWC6EQLE47XKZY6Q4YRR5XH3KPRYGC2PYOXQVA4O52EOB5YZJFYS2XI",
+   "to": "GBN4NNCDGJO4XW4KQU3CBIESUJWFVBUZPOKUZHT7W7WRB7CWOA7BXVQF"
+  }
+ },
+ "sep38": {
+  "price": [
+   200,
+   {
+    "price": "0.1450000044",
+    "total_price": "0.1464646509",
+    "sell_amount": "100",
+    "buy_amount": "682.7586",
+    "fee": {
+     "total": "1.00",
+     "asset": "iso4217:USD",
+     "details": [
+      {
+       "name": "Sell fee",
+       "description": "Fee related to selling the asset.",
+       "amount": "1.00"
+      }
+     ]
+    }
+   }
+  ],
+  "quote": [
+   201,
+   {
+    "id": "5eb55220-356a-439e-bcae-b1e79fee3845",
+    "expires_at": "2026-12-18T12:00:00Z",
+    "price": "0.1450000044",
+    "total_price": "0.1464646509",
+    "sell_asset": "iso4217:USD",
+    "sell_amount": "100",
+    "buy_asset": "stellar:SRT:GCDNJUBQSX7AJWLJACMJ7I4BC3Z47BQUTMHEICZLE6MU4KQBRYG5JY6B",
+    "buy_amount": "682.7586",
+    "fee": {
+     "total": "1.00",
+     "asset": "iso4217:USD",
+     "details": [
+      {
+       "name": "Sell fee",
+       "description": "Fee related to selling the asset.",
+       "amount": "1.00"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "sep45": {
+  "tai_khoan": "CCULLHWFACO4H5ZAEQNOKG5BR47OYTFWRNIB5JEH7QKIHX6XL2A2M42W",
+  "hop_dong_xac_thuc": "CD3LA6RKF5D2FN2R2L57MWXLBRSEWWENE74YBEFZSSGNJRJGICFGQXMX",
+  "so_phan_tu": 2,
+  "ham": "web_auth_verify",
+  "doi_so": {
+   "account": "CCULLHWFACO4H5ZAEQNOKG5BR47OYTFWRNIB5JEH7QKIHX6XL2A2M42W",
+   "home_domain": "testanchor.stellar.org",
+   "nonce": "8c4ecacc-77bd-44e1-84eb-4e121fc968f6",
+   "web_auth_domain": "testanchor.stellar.org",
+   "web_auth_domain_account": "GCHLHDBOKG2JWMJQBTLSL5XG6NO7ESXI2TAQKZXCXWXB5WI2X6W233PR"
+  },
+  "ky_sai_khoa": {
+   "http": 500,
+   "tra_loi": "{\"error\":\"Failed to simulate transaction\"}"
+  },
+  "gui_lai": {
+   "http": 400,
+   "tra_loi": "{\"error\":\"Invalid nonce\"}"
+  },
+  "chung_thuc": [
+   "SOROBAN_CREDENTIALS_ADDRESS",
+   "SOROBAN_CREDENTIALS_ADDRESS"
+  ],
+  "jwt": {
+   "iss": "testanchor.stellar.org",
+   "sub": "CCULLHWFACO4H5ZAEQNOKG5BR47OYTFWRNIB5JEH7QKIHX6XL2A2M42W",
+   "iat": 1797524320,
+   "exp": 1797610720,
+   "aud": [
+    "sep45"
+   ],
+   "home_domain": "testanchor.stellar.org",
+   "client_name": ""
+  }
+ }
+}

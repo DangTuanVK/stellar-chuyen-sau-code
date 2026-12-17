@@ -1,0 +1,87 @@
+{
+ "thu_thach": {
+  "xdr": "AAAAAgAAAACtvN2hf2VMVze+szuURfs1Il5w7+q65+P3an1XNn8TsgAAAMgAAAAAAAAAAAAAAAEAAAAAayOsYAAAAABrI6/kAAAAAAAAAAIAAAABAAAAANdamAGCsQq31Uv+08lkBzoO4XLz2qYjJa8CGmj3B1EaAAAACgAAABVhbmNob3J2bi5leGFtcGxlIGF1dGgAAAAAAAABAAAAQEFBRUNBd1FGQmdjSUNRb0xEQTBPRHhBUkVoTVVGUllYR0JrYUd4d2RIaDhnSVNJakpDVW1KeWdwS2lzc0xTNHYAAAABAAAAAK283aF/ZUxXN76zO5RF+zUiXnDv6rrn4/dqfVc2fxOyAAAACgAAAA93ZWJfYXV0aF9kb21haW4AAAAAAQAAABVhdXRoLmFuY2hvcnZuLmV4YW1wbGUAAAAAAAAAAAAAATZ/E7IAAABAv+5ZAxFcCYZyBZHf8t0QKXGBLLyNWscs7hWzXLdhbrzJQJvkHkcFSYxEQNOSCg+QWHs227ymYJzaehq5zpOXDg==",
+  "byte": 400,
+  "ma_bam": "e3008060e0c58ab0d92918015ee335ec91635863601a363783fc53269585acfc",
+  "seq": 0,
+  "nguon": "GCW3ZXNBP5SUYVZXX2ZTXFCF7M2SEXTQ57VLVZ7D65VH2VZWP4J3FKHG",
+  "thao_tac": [
+   [
+    "anchorvn.example auth",
+    "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4v",
+    "GDLVVGABQKYQVN6VJP7NHSLEA45A5YLS6PNKMIZFV4BBU2HXA5IRVHUR"
+   ],
+   [
+    "web_auth_domain",
+    "auth.anchorvn.example",
+    "GCW3ZXNBP5SUYVZXX2ZTXFCF7M2SEXTQ57VLVZ7D65VH2VZWP4J3FKHG"
+   ]
+  ]
+ },
+ "ca": [
+  {
+   "ca": "hợp lệ, Alice ký",
+   "ket_qua": "chấp nhận, trọng số 1"
+  },
+  {
+   "ca": "thiếu chữ ký của Alice",
+   "ket_qua": "từ chối: Transaction not signed by any client signer."
+  },
+  {
+   "ca": "gửi sau 16 phút",
+   "ket_qua": "từ chối: Transaction is not within range of the specified timebounds."
+  },
+  {
+   "ca": "số thứ tự khác 0",
+   "ket_qua": "từ chối: The transaction sequence number should be zero."
+  },
+  {
+   "ca": "miền khác: thử thách của bên thứ ba",
+   "ket_qua": "từ chối: The transaction's operation key name does not include the expected home domain."
+  },
+  {
+   "ca": "web_auth_domain khác",
+   "ket_qua": "từ chối: 'web_auth_domain' operation value does not match auth.evil.example."
+  },
+  {
+   "ca": "máy chủ không ký",
+   "ket_qua": "từ chối: Transaction not signed by server: GCW3ZXNBP5SUYVZXX2ZTXFCF7M2SEXTQ57VLVZ7D65VH2VZWP4J3FKHG."
+  },
+  {
+   "ca": "có thao tác Payment đi kèm",
+   "ket_qua": "từ chối: Operation type should be ManageData."
+  },
+  {
+   "ca": "ký cho mạng chính thay vì mạng thử",
+   "ket_qua": "từ chối: Transaction not signed by any client signer."
+  },
+  {
+   "ca": "thừa một chữ ký lạ",
+   "ket_qua": "từ chối: Transaction has unrecognized signatures."
+  },
+  {
+   "ca": "ngưỡng 2, hai người ký trọng số 1, chỉ Alice ký",
+   "ket_qua": "từ chối: signers with weight 1 do not meet threshold 2."
+  },
+  {
+   "ca": "ngưỡng 2, Alice và Bob cùng ký",
+   "ket_qua": "chấp nhận, trọng số 2"
+  },
+  {
+   "ca": "ngưỡng 2, khóa của máy chủ cũng là người ký của tài khoản",
+   "ket_qua": "từ chối: signers with weight 1 do not meet threshold 2."
+  },
+  {
+   "ca": "khóa chủ của Alice đã đặt trọng số 0",
+   "ket_qua": "từ chối: Transaction not signed by any client signer."
+  }
+ ],
+ "ngan_xep": [
+  "stellar_web_authentication.py:319 read_challenge_transaction",
+  "stellar_web_authentication.py:365 verify_challenge_transaction_signers",
+  "stellar_web_authentication.py:512 verify_challenge_transaction_threshold",
+  "sep10.py:49 kiem",
+  "sep10.py:103 main",
+  "sep10.py:111 <module>"
+ ]
+}

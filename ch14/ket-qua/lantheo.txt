@@ -1,0 +1,46 @@
+# theo dõi stellar::TrustFlagsOpFrameBase::doApply, lần trúng 1
+# theo dõi stellar::ClawbackOpFrame::doApply, lần trúng 1
+===VET stellar::TrustFlagsOpFrameBase::doApply (lần trúng 1, luồng stellar-core)
+  #0   stellar::TrustFlagsOpFrameBase::doApply
+         src/transactions/TrustFlagsOpFrameBase.cpp:58
+  #1   stellar::OperationFrame::apply
+         src/transactions/OperationFrame.cpp:166
+  #2   stellar::TransactionFrame::applyOperations
+         src/transactions/TransactionFrame.cpp:2357
+  #3   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2532
+  #4   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2568
+  #5   stellar::LedgerManagerImpl::applySequentialPhase
+         src/ledger/LedgerManagerImpl.cpp:3099
+  #6   stellar::LedgerManagerImpl::applyTransactions
+         src/ledger/LedgerManagerImpl.cpp:2970
+  #7   stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1876
+      ... 1 khung thư viện
+  #9   operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET
+===VET stellar::ClawbackOpFrame::doApply (lần trúng 1, luồng stellar-core)
+  #0   stellar::ClawbackOpFrame::doApply
+         src/transactions/ClawbackOpFrame.cpp:35
+  #1   stellar::OperationFrame::apply
+         src/transactions/OperationFrame.cpp:166
+  #2   stellar::TransactionFrame::applyOperations
+         src/transactions/TransactionFrame.cpp:2357
+  #3   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2532
+  #4   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2568
+  #5   stellar::LedgerManagerImpl::applySequentialPhase
+         src/ledger/LedgerManagerImpl.cpp:3099
+  #6   stellar::LedgerManagerImpl::applyTransactions
+         src/ledger/LedgerManagerImpl.cpp:2970
+  #7   stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1876
+      ... 1 khung thư viện
+  #9   operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

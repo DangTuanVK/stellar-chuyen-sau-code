@@ -8,12 +8,16 @@ Thư mục:
                    thư mục cha của code/)
     STELLAR_NGUON  thư mục chứa năm kho stellar-core, rs-soroban-env, rs-soroban-sdk,
                    stellar-protocol, stellar-docs (mặc định: $SACH_GOC/code-stellar)
+    STELLAR_PYSDK  thư mục chứa gói stellar_sdk 17.0.2 đã cài (mặc định: site-packages của
+                   $SACH_GOC/../stellar-tools/pyenv); tệp .py trùng bản trên GitHub
 """
 import glob, os, re, sys
 
 GOC = os.path.abspath(os.environ.get("SACH_GOC") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 NGUON = os.path.abspath(os.environ.get("STELLAR_NGUON") or os.path.join(GOC, "code-stellar"))
 CORE = os.path.join(NGUON, "stellar-core")
+PYSDK = os.path.abspath(os.environ.get("STELLAR_PYSDK") or os.path.join(
+    GOC, "..", "stellar-tools", "pyenv", "lib", "python3.12", "site-packages"))
 
 # kho -> (thư mục gốc, các mẫu tệp được dò tự động, các tiền tố đường dẫn bỏ qua).
 # Tên kho khớp với các macro \nguonma@<kho> trong preamble.tex.
@@ -26,6 +30,7 @@ REPOS = {
     "sdk": (os.path.join(NGUON, "rs-soroban-sdk"), ["**/*.rs", "**/*.toml"], ("tests-expanded/",)),
     "proto": (os.path.join(NGUON, "stellar-protocol"), ["core/*.md", "ecosystem/*.md"], ()),
     "docs": (os.path.join(NGUON, "stellar-docs"), ["**/*.md", "**/*.mdx"], ()),
+    "pysdk": (PYSDK, ["stellar_sdk/sep/*.py"], ()),
     "sach": (os.path.join(GOC, "code"),
              ["**/*.rs", "**/*.py", "**/*.cpp", "**/*.h", "**/*.x", "**/*.toml", "**/*.json", "**/*.sh"],
              ("thuchanh/", "phuluc/")),
@@ -52,7 +57,7 @@ LANG_REPOS = {
     "cpp": ("core", "sach"),
     "c": ("xdr", "sach", "proto"),
     "rust": ("env", "sdk", "core", "sach", "proto", "docs"),
-    "python": ("sach", "docs"),
+    "python": ("sach", "pysdk", "docs"),
     "bash": ("sach", "docs"),
     "toml": ("sach", "env", "sdk", "docs"),
     "json": ("sach", "env", "docs"),

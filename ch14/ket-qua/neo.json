@@ -1,0 +1,185 @@
+{
+ "nop_thu_thach_len_mang": [
+  "txTOO_EARLY",
+  "txBAD_SEQ"
+ ],
+ "doi_lan_hai": [
+  400,
+  {
+   "error": "challenge already used or unknown"
+  }
+ ],
+ "khong_jwt": [
+  403,
+  {
+   "type": "authentication_required"
+  }
+ ],
+ "jwt_sua": 403,
+ "huong_dan_rut": {
+  "id": "2",
+  "kind": "withdrawal",
+  "status": "pending_user_transfer_start",
+  "amount_in": "300000",
+  "amount_fee": "3000.00",
+  "amount_out": "297000.00",
+  "withdraw_anchor_account": "GCA7TSUPNFTTV4M4UD72JFDYKVLMGP52WMT5PTCYJ52UUK4UWUHU5PLH",
+  "withdraw_memo": "2",
+  "withdraw_memo_type": "id"
+ },
+ "tien_la": [
+  {
+   "tu": "GDLVVGABQKYQVN6VJP7NHSLEA45A5YLS6PNKMIZFV4BBU2HXA5IRVHUR",
+   "so": 50000.0,
+   "memo": null,
+   "tx": "121aecdac307ec842c9ca203f56490fcbcc1101ce670e87d91eac488d2c6c17f"
+  }
+ ],
+ "tra_khi_bi_khoa": [
+  "PAYMENT_SRC_NOT_AUTHORIZED"
+ ],
+ "buoc": [
+  {
+   "buoc": "Alice mở giao dịch nạp",
+   "ngan_hang": 0.0,
+   "luu_hanh": 0.0,
+   "alice": null,
+   "co_alice": null,
+   "trang_thai": {
+    "1": "incomplete"
+   }
+  },
+  {
+   "buoc": "ngân hàng nhận 1.000.000",
+   "ngan_hang": 1000000.0,
+   "luu_hanh": 0.0,
+   "alice": null,
+   "co_alice": null,
+   "trang_thai": {
+    "1": "pending_anchor"
+   }
+  },
+  {
+   "buoc": "AnchorVN xử lý: thiếu đường tin cậy",
+   "ngan_hang": 1000000.0,
+   "luu_hanh": 0.0,
+   "alice": null,
+   "co_alice": null,
+   "trang_thai": {
+    "1": "pending_trust"
+   }
+  },
+  {
+   "buoc": "Alice mở đường tin cậy",
+   "ngan_hang": 1000000.0,
+   "luu_hanh": 0.0,
+   "alice": 0.0,
+   "co_alice": 4,
+   "trang_thai": {
+    "1": "pending_trust"
+   }
+  },
+  {
+   "buoc": "phê duyệt và phát hành",
+   "ngan_hang": 1000000.0,
+   "luu_hanh": 990000.0,
+   "alice": 990000.0,
+   "co_alice": 5,
+   "trang_thai": {
+    "1": "completed"
+   }
+  },
+  {
+   "buoc": "Alice trả quầy 300.000 kèm memo",
+   "ngan_hang": 1000000.0,
+   "luu_hanh": 990000.0,
+   "alice": 690000.0,
+   "co_alice": 5,
+   "trang_thai": {
+    "1": "completed",
+    "2": "pending_user_transfer_start"
+   }
+  },
+  {
+   "buoc": "hủy 300.000, trả 297.000 qua ngân hàng",
+   "ngan_hang": 703000.0,
+   "luu_hanh": 690000.0,
+   "alice": 690000.0,
+   "co_alice": 5,
+   "trang_thai": {
+    "1": "completed",
+    "2": "completed"
+   }
+  },
+  {
+   "buoc": "Alice trả quầy 50.000, quên memo",
+   "ngan_hang": 703000.0,
+   "luu_hanh": 690000.0,
+   "alice": 640000.0,
+   "co_alice": 5,
+   "trang_thai": {
+    "1": "completed",
+    "2": "completed"
+   }
+  },
+  {
+   "buoc": "quầy hoàn lại 50.000",
+   "ngan_hang": 703000.0,
+   "luu_hanh": 690000.0,
+   "alice": 690000.0,
+   "co_alice": 5,
+   "trang_thai": {
+    "1": "completed",
+    "2": "completed"
+   }
+  },
+  {
+   "buoc": "khóa và thu hồi 100.000",
+   "ngan_hang": 703000.0,
+   "luu_hanh": 590000.0,
+   "alice": 590000.0,
+   "co_alice": 6,
+   "trang_thai": {
+    "1": "completed",
+    "2": "completed"
+   }
+  }
+ ],
+ "giao_dich": {
+  "1": {
+   "id": "1",
+   "kind": "deposit",
+   "lich_su": [
+    "incomplete",
+    "pending_user_transfer_start",
+    "pending_anchor",
+    "pending_trust",
+    "pending_stellar",
+    "completed"
+   ],
+   "status": "completed",
+   "amount_in": "1000000",
+   "amount_fee": "10000.00",
+   "amount_out": "990000.00",
+   "stellar_transaction_id": "d199cf6b1701b10f60a0a5ed5a38061d950f15591b53ac1e5fe5250ed88265ab"
+  },
+  "2": {
+   "id": "2",
+   "kind": "withdrawal",
+   "lich_su": [
+    "incomplete",
+    "pending_user_transfer_start",
+    "pending_external",
+    "completed"
+   ],
+   "status": "completed",
+   "amount_in": "300000",
+   "amount_fee": "3000.00",
+   "amount_out": "297000.00",
+   "withdraw_anchor_account": "GCA7TSUPNFTTV4M4UD72JFDYKVLMGP52WMT5PTCYJ52UUK4UWUHU5PLH",
+   "withdraw_memo": "2",
+   "withdraw_memo_type": "id",
+   "stellar_transaction_id": "36940fce501570b06daf1388090e7c79f3492f0abb00a7243afd505bad64785a"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Hợp đồng Soroban của sách
 
-Workspace Rust các hợp đồng dùng ở Chương 11--13, phụ thuộc `soroban-sdk = "=30.0.0"`.
+Workspace Rust các hợp đồng dùng ở Chương 11--14, phụ thuộc `soroban-sdk = "=30.0.0"`.
 
 ```bash
 cargo test                 # chạy kiểm thử (môi trường giả lập của soroban-sdk)
@@ -19,3 +19,4 @@ stellar-cli 30.0.1 trở lên.
 | `luu-tru` | 12 | Ba loại lưu trữ, gia hạn TTL, sự kiện; nơi đặt `ConfigUpgradeSet` để nâng cấp cấu hình nút thử |
 | `uy-quyen` | 12 | Cây ủy quyền: ví, hoán đổi hai bên, tài khoản tùy biến có hạn mức (`__check_auth`) |
 | `escrow` | 13 | Hợp đồng ký quỹ hoàn chỉnh dùng token SAC; 7 kiểm thử, gồm khóa, thu hồi và mã lỗi lan |
+| `tai-khoan` | 14 | Tài khoản hợp đồng nhỏ nhất (một khóa Ed25519, `__check_auth`), dùng để đăng nhập theo SEP-45 |

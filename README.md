@@ -15,7 +15,7 @@ kho này.
 chNN/<tên>/        chương trình ví dụ của Chương NN
 chNN/ket-qua/      kết quả chạy thật (lantheo.txt: ngăn xếp của mục "Thực hành: lần theo")
 thuvien/           thư viện Python dùng chung: khóa mẫu Alice, Bob, Carol, AnchorVN; strkey; XDR; ký giao dịch
-hopdong/           workspace Rust các hợp đồng Soroban dùng ở Chương 11--13
+hopdong/           workspace Rust các hợp đồng Soroban dùng ở Chương 11--14
 thuchanh/          công cụ in ngăn xếp lời gọi tại một hàm của stellar-core hoặc Soroban
 phuluc/            chương trình của các phụ lục (kiểm mã trích, bảng tra)
 VERSIONS.md        phiên bản stellar-core, Soroban, các kho đặc tả và công cụ dùng trong sách

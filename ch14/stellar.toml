@@ -1,0 +1,20 @@
+# stellar.toml của AnchorVN, tổ chức neo giả tưởng của sách (SEP-1).
+VERSION = "2.7.0"
+NETWORK_PASSPHRASE = "Standalone Network ; February 2017"
+ACCOUNTS = ["GDWBOK4TVVPFMO7USMWHBYJEKA2MGVDH54XP2TLE5P4BS2BUM7RL6CL2"]
+SIGNING_KEY = "GCW3ZXNBP5SUYVZXX2ZTXFCF7M2SEXTQ57VLVZ7D65VH2VZWP4J3FKHG"
+WEB_AUTH_ENDPOINT = "http://127.0.0.1:12950/auth"
+TRANSFER_SERVER_SEP0024 = "http://127.0.0.1:12950/sep24"
+
+[DOCUMENTATION]
+ORG_NAME = "AnchorVN"
+ORG_DESCRIPTION = "Tổ chức neo giả tưởng, chỉ dùng để minh họa"
+
+[[CURRENCIES]]
+code = "VND"
+issuer = "GDWBOK4TVVPFMO7USMWHBYJEKA2MGVDH54XP2TLE5P4BS2BUM7RL6CL2"
+status = "test"
+is_asset_anchored = true
+anchor_asset_type = "fiat"
+anchor_asset = "VND"
+redemption_instructions = "Rút qua SEP-24; tiền về tài khoản ngân hàng đã khai"
