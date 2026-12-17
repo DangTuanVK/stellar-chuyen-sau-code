@@ -1,0 +1,54 @@
+# theo dõi stellar::HerderSCPDriver::combineCandidates, lần trúng 1
+===VET stellar::HerderSCPDriver::combineCandidates (lần trúng 1, luồng stellar-core)
+  #0   stellar::HerderSCPDriver::combineCandidates
+         src/herder/HerderSCPDriver.cpp:985
+  #1   stellar::NominationProtocol::processEnvelope
+         src/scp/NominationProtocol.cpp:516
+  #2   stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:176
+  #3   stellar::SCP::receiveEnvelope
+         src/scp/SCP.cpp:33
+  #4   stellar::HerderImpl::processSCPQueueUpToIndex
+         src/herder/HerderImpl.cpp:1177
+  #5   operator()
+         src/herder/HerderImpl.cpp:1135
+  #6   operator()
+         src/herder/HerderImpl.cpp:1130
+  #7   stellar::HerderImpl::processSCPQueue
+         src/herder/HerderImpl.cpp:1140
+  #8   stellar::HerderImpl::recvSCPEnvelope
+         src/herder/HerderImpl.cpp:942
+  #9   stellar::Peer::recvSCPMessage
+         src/overlay/Peer.cpp:1727
+  #10  stellar::Peer::recvRawMessage
+         src/overlay/Peer.cpp:1401
+  #11  stellar::Peer::recvMessage
+         src/overlay/Peer.cpp:1206
+  #12  operator()
+         src/overlay/Peer.cpp:1165
+      ... 4 khung thư viện
+  #17  stellar::Scheduler::ActionQueue::runNext
+         src/util/Scheduler.cpp:159
+  #18  stellar::Scheduler::runOne
+         src/util/Scheduler.cpp:323
+      ... 1 khung thư viện
+  #20  crankStep
+         src/util/Timer.cpp:349
+  #21  stellar::VirtualClock::crank
+         src/util/Timer.cpp:400
+  #22  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #23  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #25  runWithHelp
+         src/main/CommandLine.cpp:473
+  #26  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #28  run
+         src/main/CommandLine.cpp:525
+  #29  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET

@@ -1,0 +1,62 @@
+# theo dõi stellar::BallotProtocol::advanceSlot, lần trúng 1
+===VET stellar::BallotProtocol::advanceSlot (lần trúng 1, luồng stellar-core)
+  #0   stellar::BallotProtocol::advanceSlot
+         src/scp/BallotProtocol.cpp:2029
+  #1   stellar::BallotProtocol::processEnvelope
+         src/scp/BallotProtocol.cpp:250
+  #2   stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:180
+  #3   stellar::BallotProtocol::emitCurrentStateStatement
+         src/scp/BallotProtocol.cpp:710
+  #4   stellar::BallotProtocol::bumpState
+         src/scp/BallotProtocol.cpp:475
+  #5   stellar::NominationProtocol::processEnvelope
+         src/scp/NominationProtocol.cpp:522
+  #6   stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:176
+  #7   stellar::SCP::receiveEnvelope
+         src/scp/SCP.cpp:33
+  #8   stellar::HerderImpl::processSCPQueueUpToIndex
+         src/herder/HerderImpl.cpp:1177
+  #9   operator()
+         src/herder/HerderImpl.cpp:1135
+  #10  operator()
+         src/herder/HerderImpl.cpp:1130
+  #11  stellar::HerderImpl::processSCPQueue
+         src/herder/HerderImpl.cpp:1140
+  #12  stellar::HerderImpl::recvSCPEnvelope
+         src/herder/HerderImpl.cpp:942
+  #13  stellar::Peer::recvSCPMessage
+         src/overlay/Peer.cpp:1727
+  #14  stellar::Peer::recvRawMessage
+         src/overlay/Peer.cpp:1401
+  #15  stellar::Peer::recvMessage
+         src/overlay/Peer.cpp:1206
+  #16  operator()
+         src/overlay/Peer.cpp:1165
+      ... 4 khung thư viện
+  #21  stellar::Scheduler::ActionQueue::runNext
+         src/util/Scheduler.cpp:159
+  #22  stellar::Scheduler::runOne
+         src/util/Scheduler.cpp:323
+      ... 1 khung thư viện
+  #24  crankStep
+         src/util/Timer.cpp:349
+  #25  stellar::VirtualClock::crank
+         src/util/Timer.cpp:400
+  #26  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #27  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #29  runWithHelp
+         src/main/CommandLine.cpp:473
+  #30  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #32  run
+         src/main/CommandLine.cpp:525
+  #33  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET

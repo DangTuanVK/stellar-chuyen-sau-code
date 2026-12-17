@@ -1,0 +1,219 @@
+==========================================================================================
+KB1: 4 nut, cung gia tri x, mang dong bo FIFO
+start:A      A GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:B      B GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:C      C GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:D      D GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+5:C<-B       C      accept prepared (1,x)
+5:C<-B       C GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+6:D<-B       D      accept prepared (1,x)
+6:D<-B       D GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+7:A<-C       A      accept prepared (1,x)
+7:A<-C       A GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+8:B<-C       B      accept prepared (1,x)
+8:B<-C       B GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+16:A<-D      A      confirm prepared h=(1,x) c=(1,x)
+16:A<-D      A GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+17:B<-D      B      confirm prepared h=(1,x) c=(1,x)
+17:B<-D      B GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+20:C<-A      C      confirm prepared h=(1,x) c=(1,x)
+20:C<-A      C GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+21:D<-A      D      confirm prepared h=(1,x) c=(1,x)
+21:D<-A      D GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+29:C<-B      C      accept commit c=(1,x) h=(1,x) -> CONFIRM
+29:C<-B      C GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+30:D<-B      D      accept commit c=(1,x) h=(1,x) -> CONFIRM
+30:D<-B      D GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+31:A<-C      A      accept commit c=(1,x) h=(1,x) -> CONFIRM
+31:A<-C      A GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+32:B<-C      B      accept commit c=(1,x) h=(1,x) -> CONFIRM
+32:B<-C      B GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+40:A<-D      A      accept prepared (inf,x)
+40:A<-D      A      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+40:A<-D      A GUI  EXTERNALIZE c=(1,x) h.n=1
+41:B<-D      B      accept prepared (inf,x)
+41:B<-D      B      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+41:B<-D      B GUI  EXTERNALIZE c=(1,x) h.n=1
+44:C<-A      C      accept prepared (inf,x)
+44:C<-A      C      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+44:C<-A      C GUI  EXTERNALIZE c=(1,x) h.n=1
+45:D<-A      D      accept prepared (inf,x)
+45:D<-A      D      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+45:D<-A      D GUI  EXTERNALIZE c=(1,x) h.n=1
+Ket qua: {'A': ('EXTERNALIZE', 'x'), 'B': ('EXTERNALIZE', 'x'), 'C': ('EXTERNALIZE', 'x'), 'D': ('EXTERNALIZE', 'x')}
+==========================================================================================
+KB2: A,B -> x ; C,D -> y ; sau do hop thanh y ; het gio
+start:A      A GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:B      B GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:C      C GUI  PREPARE b=(1,y) p=- p'=- c.n=0 h.n=0
+start:D      D GUI  PREPARE b=(1,y) p=- p'=- c.n=0 h.n=0
+timeout1:A   A      accept prepared (1,y)
+timeout1:A   A GUI  PREPARE b=(2,y) p=(1,y) p'=- c.n=0 h.n=0
+timeout1:B   B      accept prepared (1,y)
+timeout1:B   B GUI  PREPARE b=(2,y) p=(1,y) p'=- c.n=0 h.n=0
+timeout1:C   C GUI  PREPARE b=(2,y) p=- p'=- c.n=0 h.n=0
+timeout1:D   D GUI  PREPARE b=(2,y) p=- p'=- c.n=0 h.n=0
+14:C<-A      C      accept prepared (1,y)
+14:C<-A      C GUI  PREPARE b=(2,y) p=(1,y) p'=- c.n=0 h.n=0
+15:D<-A      D      accept prepared (1,y)
+15:D<-A      D GUI  PREPARE b=(2,y) p=(1,y) p'=- c.n=0 h.n=0
+17:C<-B      C      accept prepared (2,y)
+17:C<-B      C      confirm prepared h=(1,y) c=-
+17:C<-B      C GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=0 h.n=1
+18:D<-B      D      accept prepared (2,y)
+18:D<-B      D      confirm prepared h=(1,y) c=-
+18:D<-B      D GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=0 h.n=1
+19:A<-C      A      accept prepared (2,y)
+19:A<-C      A GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=0 h.n=0
+20:B<-C      B      accept prepared (2,y)
+20:B<-C      B GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=0 h.n=0
+25:A<-C      A      confirm prepared h=(1,y) c=-
+25:A<-C      A GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=0 h.n=1
+26:B<-C      B      confirm prepared h=(1,y) c=-
+26:B<-C      B GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=0 h.n=1
+34:A<-D      A      confirm prepared h=(2,y) c=(2,y)
+34:A<-D      A GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=2 h.n=2
+35:B<-D      B      confirm prepared h=(2,y) c=(2,y)
+35:B<-D      B GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=2 h.n=2
+38:C<-A      C      confirm prepared h=(2,y) c=(2,y)
+38:C<-A      C GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=2 h.n=2
+39:D<-A      D      confirm prepared h=(2,y) c=(2,y)
+39:D<-A      D GUI  PREPARE b=(2,y) p=(2,y) p'=- c.n=2 h.n=2
+53:C<-B      C      accept commit c=(2,y) h=(2,y) -> CONFIRM
+53:C<-B      C GUI  CONFIRM b=(2,y) p.n=2 c.n=2 h.n=2
+54:D<-B      D      accept commit c=(2,y) h=(2,y) -> CONFIRM
+54:D<-B      D GUI  CONFIRM b=(2,y) p.n=2 c.n=2 h.n=2
+55:A<-C      A      accept commit c=(2,y) h=(2,y) -> CONFIRM
+55:A<-C      A GUI  CONFIRM b=(2,y) p.n=2 c.n=2 h.n=2
+56:B<-C      B      accept commit c=(2,y) h=(2,y) -> CONFIRM
+56:B<-C      B GUI  CONFIRM b=(2,y) p.n=2 c.n=2 h.n=2
+64:A<-D      A      accept prepared (inf,y)
+64:A<-D      A      confirm commit c=(2,y) h=(2,y) -> EXTERNALIZE y
+64:A<-D      A GUI  EXTERNALIZE c=(2,y) h.n=2
+65:B<-D      B      accept prepared (inf,y)
+65:B<-D      B      confirm commit c=(2,y) h=(2,y) -> EXTERNALIZE y
+65:B<-D      B GUI  EXTERNALIZE c=(2,y) h.n=2
+68:C<-A      C      accept prepared (inf,y)
+68:C<-A      C      confirm commit c=(2,y) h=(2,y) -> EXTERNALIZE y
+68:C<-A      C GUI  EXTERNALIZE c=(2,y) h.n=2
+69:D<-A      D      accept prepared (inf,y)
+69:D<-A      D      confirm commit c=(2,y) h=(2,y) -> EXTERNALIZE y
+69:D<-A      D GUI  EXTERNALIZE c=(2,y) h.n=2
+Ket qua: {'A': ('EXTERNALIZE', 'y'), 'B': ('EXTERNALIZE', 'y'), 'C': ('EXTERNALIZE', 'y'), 'D': ('EXTERNALIZE', 'y')}
+==========================================================================================
+KB3: D im lang, A,B,C du quorum 3/4
+start:A      A GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:B      B GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:C      C GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+4:C<-B       C      accept prepared (1,x)
+4:C<-B       C GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+5:A<-C       A      accept prepared (1,x)
+5:A<-C       A GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+6:B<-C       B      accept prepared (1,x)
+6:B<-C       B GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+9:B<-A       B      confirm prepared h=(1,x) c=(1,x)
+9:B<-A       B GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+11:A<-B      A      confirm prepared h=(1,x) c=(1,x)
+11:A<-B      A GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+12:C<-B      C      confirm prepared h=(1,x) c=(1,x)
+12:C<-B      C GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+16:C<-A      C      accept commit c=(1,x) h=(1,x) -> CONFIRM
+16:C<-A      C GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+17:A<-C      A      accept commit c=(1,x) h=(1,x) -> CONFIRM
+17:A<-C      A GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+18:B<-C      B      accept commit c=(1,x) h=(1,x) -> CONFIRM
+18:B<-C      B GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+21:B<-A      B      accept prepared (inf,x)
+21:B<-A      B      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+21:B<-A      B GUI  EXTERNALIZE c=(1,x) h.n=1
+23:A<-B      A      accept prepared (inf,x)
+23:A<-B      A      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+23:A<-B      A GUI  EXTERNALIZE c=(1,x) h.n=1
+24:C<-B      C      accept prepared (inf,x)
+24:C<-B      C      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+24:C<-B      C GUI  EXTERNALIZE c=(1,x) h.n=1
+Ket qua: {'A': ('EXTERNALIZE', 'x'), 'B': ('EXTERNALIZE', 'x'), 'C': ('EXTERNALIZE', 'x'), 'D': ('PREPARE', None)}
+==========================================================================================
+KB4: D tre, chi nhan EXTERNALIZE cua A,B,C
+start:A      A GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:B      B GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+start:C      C GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+4:C<-B       C      accept prepared (1,x)
+4:C<-B       C GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+5:A<-C       A      accept prepared (1,x)
+5:A<-C       A GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+6:B<-C       B      accept prepared (1,x)
+6:B<-C       B GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=0 h.n=0
+9:B<-A       B      confirm prepared h=(1,x) c=(1,x)
+9:B<-A       B GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+11:A<-B      A      confirm prepared h=(1,x) c=(1,x)
+11:A<-B      A GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+12:C<-B      C      confirm prepared h=(1,x) c=(1,x)
+12:C<-B      C GUI  PREPARE b=(1,x) p=(1,x) p'=- c.n=1 h.n=1
+16:C<-A      C      accept commit c=(1,x) h=(1,x) -> CONFIRM
+16:C<-A      C GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+17:A<-C      A      accept commit c=(1,x) h=(1,x) -> CONFIRM
+17:A<-C      A GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+18:B<-C      B      accept commit c=(1,x) h=(1,x) -> CONFIRM
+18:B<-C      B GUI  CONFIRM b=(1,x) p.n=1 c.n=1 h.n=1
+21:B<-A      B      accept prepared (inf,x)
+21:B<-A      B      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+21:B<-A      B GUI  EXTERNALIZE c=(1,x) h.n=1
+23:A<-B      A      accept prepared (inf,x)
+23:A<-B      A      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+23:A<-B      A GUI  EXTERNALIZE c=(1,x) h.n=1
+24:C<-B      C      accept prepared (inf,x)
+24:C<-B      C      confirm commit c=(1,x) h=(1,x) -> EXTERNALIZE x
+24:C<-B      C GUI  EXTERNALIZE c=(1,x) h.n=1
+---          D      (D bat dau nhan thong diep moi nhat cua A,B,C)
+32:D<-B      D      accept prepared (inf,x)
+32:D<-B      D      confirm prepared h=(inf,x) c=(inf,x)
+32:D<-B      D      accept commit c=(1,x) h=(inf,x) -> CONFIRM
+32:D<-B      D      confirm commit c=(1,x) h=(inf,x) -> EXTERNALIZE x
+32:D<-B      D GUI  EXTERNALIZE c=(1,x) h.n=4294967295
+Ket qua: {'A': ('EXTERNALIZE', 'x'), 'B': ('EXTERNALIZE', 'x'), 'C': ('EXTERNALIZE', 'x'), 'D': ('EXTERNALIZE', 'x')}
+==========================================================================================
+KB5: D o counter 1, v-blocking {A,B} o counter 3 -> attemptBump
+start:A      A GUI  PREPARE b=(3,x) p=- p'=- c.n=0 h.n=0
+start:B      B GUI  PREPARE b=(3,x) p=- p'=- c.n=0 h.n=0
+start:C      C GUI  PREPARE b=(3,x) p=- p'=- c.n=0 h.n=0
+start:D      D GUI  PREPARE b=(1,x) p=- p'=- c.n=0 h.n=0
+2:D<-B       D      accept prepared (1,x)
+2:D<-B       D      attemptBump -> counter 3
+2:D<-B       D      accept prepared (3,x)
+2:D<-B       D GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=0 h.n=0
+6:B<-A       B      accept prepared (3,x)
+6:B<-A       B GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=0 h.n=0
+7:C<-A       C      accept prepared (3,x)
+7:C<-A       C GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=0 h.n=0
+8:A<-B       A      accept prepared (3,x)
+8:A<-B       A GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=0 h.n=0
+16:A<-B      A      confirm prepared h=(3,x) c=(3,x)
+16:A<-B      A GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=3 h.n=3
+17:C<-B      C      confirm prepared h=(3,x) c=(3,x)
+17:C<-B      C GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=3 h.n=3
+20:B<-C      B      confirm prepared h=(3,x) c=(3,x)
+20:B<-C      B GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=3 h.n=3
+21:D<-C      D      confirm prepared h=(3,x) c=(3,x)
+21:D<-C      D GUI  PREPARE b=(3,x) p=(3,x) p'=- c.n=3 h.n=3
+29:B<-C      B      accept commit c=(3,x) h=(3,x) -> CONFIRM
+29:B<-C      B GUI  CONFIRM b=(3,x) p.n=3 c.n=3 h.n=3
+30:D<-C      D      accept commit c=(3,x) h=(3,x) -> CONFIRM
+30:D<-C      D GUI  CONFIRM b=(3,x) p.n=3 c.n=3 h.n=3
+31:A<-B      A      accept commit c=(3,x) h=(3,x) -> CONFIRM
+31:A<-B      A GUI  CONFIRM b=(3,x) p.n=3 c.n=3 h.n=3
+32:C<-B      C      accept commit c=(3,x) h=(3,x) -> CONFIRM
+32:C<-B      C GUI  CONFIRM b=(3,x) p.n=3 c.n=3 h.n=3
+40:A<-D      A      accept prepared (inf,x)
+40:A<-D      A      confirm commit c=(3,x) h=(3,x) -> EXTERNALIZE x
+40:A<-D      A GUI  EXTERNALIZE c=(3,x) h.n=3
+42:C<-D      C      accept prepared (inf,x)
+42:C<-D      C      confirm commit c=(3,x) h=(3,x) -> EXTERNALIZE x
+42:C<-D      C GUI  EXTERNALIZE c=(3,x) h.n=3
+43:B<-A      B      accept prepared (inf,x)
+43:B<-A      B      confirm commit c=(3,x) h=(3,x) -> EXTERNALIZE x
+43:B<-A      B GUI  EXTERNALIZE c=(3,x) h.n=3
+45:D<-A      D      accept prepared (inf,x)
+45:D<-A      D      confirm commit c=(3,x) h=(3,x) -> EXTERNALIZE x
+45:D<-A      D GUI  EXTERNALIZE c=(3,x) h.n=3
+Ket qua: {'A': ('EXTERNALIZE', 'x'), 'B': ('EXTERNALIZE', 'x'), 'C': ('EXTERNALIZE', 'x'), 'D': ('EXTERNALIZE', 'x')}

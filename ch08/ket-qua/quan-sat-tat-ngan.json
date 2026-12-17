@@ -1,0 +1,6867 @@
+{
+ "pha1_binh_thuong": [
+  {
+   "nut": "D",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 4.14
+  },
+  {
+   "nut": "A",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 4.14
+  },
+  {
+   "nut": "B",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 4.14
+  },
+  {
+   "nut": "A",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 4.14
+  },
+  {
+   "nut": "B",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "t": 4.14
+  },
+  {
+   "nut": "A",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "D",
+   "slot": 6,
+   "loai": "NOMINATE",
+   "X": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "Y": [
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "B",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "A",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "D",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "B",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "A",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "D",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 4.14
+  },
+  {
+   "nut": "B",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "A",
+   "slot": 6,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "D",
+   "slot": 6,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "B",
+   "slot": 6,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "D",
+   "slot": 6,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "A",
+   "slot": 6,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 6,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "B",
+   "slot": 6,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "D",
+   "slot": 6,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 6,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "5aa0407d@1797506033/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 4.14
+  },
+  {
+   "nut": "C",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 9.14
+  },
+  {
+   "nut": "A",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 9.14
+  },
+  {
+   "nut": "D",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 9.14
+  },
+  {
+   "nut": "A",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 9.14
+  },
+  {
+   "nut": "D",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "t": 9.14
+  },
+  {
+   "nut": "A",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "C",
+   "slot": 7,
+   "loai": "NOMINATE",
+   "X": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "Y": [
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "t": 9.14
+  },
+  {
+   "nut": "D",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "A",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "C",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "D",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "A",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "C",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 9.14
+  },
+  {
+   "nut": "D",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "A",
+   "slot": 7,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "C",
+   "slot": 7,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "D",
+   "slot": 7,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 7,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "A",
+   "slot": 7,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "C",
+   "slot": 7,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "D",
+   "slot": 7,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 7,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "C",
+   "slot": 7,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "45b8cd8c@1797506038/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 9.14
+  },
+  {
+   "nut": "B",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 14.14
+  },
+  {
+   "nut": "A",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 14.14
+  },
+  {
+   "nut": "D",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 14.14
+  },
+  {
+   "nut": "A",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "t": 14.14
+  },
+  {
+   "nut": "C",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 14.14
+  },
+  {
+   "nut": "B",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "t": 14.14
+  },
+  {
+   "nut": "C",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "t": 14.14
+  },
+  {
+   "nut": "A",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "D",
+   "slot": 8,
+   "loai": "NOMINATE",
+   "X": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "Y": [
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "t": 14.14
+  },
+  {
+   "nut": "B",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "D",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "A",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "C",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "B",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "D",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "A",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "C",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 14.14
+  },
+  {
+   "nut": "D",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "B",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "A",
+   "slot": 8,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "C",
+   "slot": 8,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "D",
+   "slot": 8,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "B",
+   "slot": 8,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "A",
+   "slot": 8,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "C",
+   "slot": 8,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "B",
+   "slot": 8,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "D",
+   "slot": 8,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "C",
+   "slot": 8,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "adef5fa7@1797506043/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 14.14
+  },
+  {
+   "nut": "B",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 19.14
+  },
+  {
+   "nut": "A",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 19.14
+  },
+  {
+   "nut": "C",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 19.14
+  },
+  {
+   "nut": "A",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "t": 19.14
+  },
+  {
+   "nut": "D",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 19.14
+  },
+  {
+   "nut": "D",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "t": 19.14
+  },
+  {
+   "nut": "C",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "t": 19.14
+  },
+  {
+   "nut": "A",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "B",
+   "slot": 9,
+   "loai": "NOMINATE",
+   "X": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "Y": [
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "t": 19.14
+  },
+  {
+   "nut": "B",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "C",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "A",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "D",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "B",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "C",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "A",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "D",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 19.14
+  },
+  {
+   "nut": "B",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "C",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "A",
+   "slot": 9,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "D",
+   "slot": 9,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "B",
+   "slot": 9,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "C",
+   "slot": 9,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "A",
+   "slot": 9,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "D",
+   "slot": 9,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "B",
+   "slot": 9,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "C",
+   "slot": 9,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "D",
+   "slot": 9,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b551141@1797506048/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 19.14
+  },
+  {
+   "nut": "B",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 24.14
+  },
+  {
+   "nut": "A",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 24.14
+  },
+  {
+   "nut": "C",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 24.14
+  },
+  {
+   "nut": "A",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "t": 24.14
+  },
+  {
+   "nut": "D",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 24.14
+  },
+  {
+   "nut": "D",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "t": 24.14
+  },
+  {
+   "nut": "B",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "t": 24.14
+  },
+  {
+   "nut": "A",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "C",
+   "slot": 10,
+   "loai": "NOMINATE",
+   "X": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "Y": [
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "t": 24.14
+  },
+  {
+   "nut": "B",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "D",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "A",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "C",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "B",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "C",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "A",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "D",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 24.14
+  },
+  {
+   "nut": "D",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "B",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "A",
+   "slot": 10,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "C",
+   "slot": 10,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "D",
+   "slot": 10,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "B",
+   "slot": 10,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "A",
+   "slot": 10,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "C",
+   "slot": 10,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "D",
+   "slot": 10,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "C",
+   "slot": 10,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 24.14
+  },
+  {
+   "nut": "B",
+   "slot": 10,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "987e99e6@1797506053/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 24.14
+  }
+ ],
+ "tat_D_luc": 25.14,
+ "pha2_tat_D": [
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 30.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 30.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "31d731bf@1797506058/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 30.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "31d731bf@1797506058/B/SIGNED_MS",
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 32.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "31d731bf@1797506058/B/SIGNED_MS",
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "Y": [
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "t": 32.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "31d731bf@1797506058/B/SIGNED_MS",
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "t": 32.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 32.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "Y": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 32.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "A",
+   "slot": 11,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 11,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "C",
+   "slot": 11,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 32.14
+  },
+  {
+   "nut": "B",
+   "slot": 12,
+   "loai": "NOMINATE",
+   "X": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 34.14
+  },
+  {
+   "nut": "A",
+   "slot": 12,
+   "loai": "NOMINATE",
+   "X": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 34.14
+  },
+  {
+   "nut": "C",
+   "slot": 12,
+   "loai": "NOMINATE",
+   "X": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 34.14
+  },
+  {
+   "nut": "A",
+   "slot": 12,
+   "loai": "NOMINATE",
+   "X": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "Y": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "t": 34.14
+  },
+  {
+   "nut": "C",
+   "slot": 12,
+   "loai": "NOMINATE",
+   "X": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "Y": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "t": 34.14
+  },
+  {
+   "nut": "B",
+   "slot": 12,
+   "loai": "NOMINATE",
+   "X": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "Y": [
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "t": 34.14
+  },
+  {
+   "nut": "A",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 34.14
+  },
+  {
+   "nut": "B",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 34.14
+  },
+  {
+   "nut": "C",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 34.14
+  },
+  {
+   "nut": "A",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 34.14
+  },
+  {
+   "nut": "C",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 34.14
+  },
+  {
+   "nut": "B",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 34.14
+  },
+  {
+   "nut": "A",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "B",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "C",
+   "slot": 12,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "A",
+   "slot": 12,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "B",
+   "slot": 12,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "C",
+   "slot": 12,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "A",
+   "slot": 12,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "C",
+   "slot": 12,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "B",
+   "slot": 12,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 34.14
+  },
+  {
+   "nut": "B",
+   "slot": 13,
+   "loai": "NOMINATE",
+   "X": [
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 40.14
+  },
+  {
+   "nut": "A",
+   "slot": 13,
+   "loai": "NOMINATE",
+   "X": [
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 40.14
+  },
+  {
+   "nut": "C",
+   "slot": 13,
+   "loai": "NOMINATE",
+   "X": [
+    "918e4edb@1797506068/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 40.14
+  },
+  {
+   "nut": "C",
+   "slot": 13,
+   "loai": "NOMINATE",
+   "X": [
+    "111badde@1797506068/B/SIGNED_MS",
+    "918e4edb@1797506068/C/SIGNED_MS"
+   ],
+   "Y": [
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "t": 42.14
+  },
+  {
+   "nut": "A",
+   "slot": 13,
+   "loai": "NOMINATE",
+   "X": [
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "Y": [
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "t": 42.14
+  },
+  {
+   "nut": "B",
+   "slot": 13,
+   "loai": "NOMINATE",
+   "X": [
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "Y": [
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "t": 42.14
+  },
+  {
+   "nut": "A",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 42.14
+  },
+  {
+   "nut": "B",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 42.14
+  },
+  {
+   "nut": "C",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 42.14
+  },
+  {
+   "nut": "A",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 42.14
+  },
+  {
+   "nut": "B",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 42.14
+  },
+  {
+   "nut": "C",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 42.14
+  },
+  {
+   "nut": "A",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "B",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "C",
+   "slot": 13,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "A",
+   "slot": 13,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "B",
+   "slot": 13,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "C",
+   "slot": 13,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "A",
+   "slot": 13,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "B",
+   "slot": 13,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "C",
+   "slot": 13,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 42.14
+  },
+  {
+   "nut": "A",
+   "slot": 14,
+   "loai": "NOMINATE",
+   "X": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 44.14
+  },
+  {
+   "nut": "B",
+   "slot": 14,
+   "loai": "NOMINATE",
+   "X": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 14,
+   "loai": "NOMINATE",
+   "X": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 44.14
+  },
+  {
+   "nut": "A",
+   "slot": 14,
+   "loai": "NOMINATE",
+   "X": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "Y": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "t": 44.14
+  },
+  {
+   "nut": "B",
+   "slot": 14,
+   "loai": "NOMINATE",
+   "X": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "Y": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 14,
+   "loai": "NOMINATE",
+   "X": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "Y": [
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "t": 44.14
+  },
+  {
+   "nut": "A",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 44.14
+  },
+  {
+   "nut": "B",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 44.14
+  },
+  {
+   "nut": "A",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 44.14
+  },
+  {
+   "nut": "B",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 44.14
+  },
+  {
+   "nut": "A",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "B",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 14,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "A",
+   "slot": 14,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "B",
+   "slot": 14,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 14,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "A",
+   "slot": 14,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 14,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "B",
+   "slot": 14,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 44.14
+  },
+  {
+   "nut": "C",
+   "slot": 15,
+   "loai": "NOMINATE",
+   "X": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 50.14
+  },
+  {
+   "nut": "A",
+   "slot": 15,
+   "loai": "NOMINATE",
+   "X": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 50.14
+  },
+  {
+   "nut": "B",
+   "slot": 15,
+   "loai": "NOMINATE",
+   "X": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 50.14
+  },
+  {
+   "nut": "A",
+   "slot": 15,
+   "loai": "NOMINATE",
+   "X": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "Y": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "t": 50.14
+  },
+  {
+   "nut": "B",
+   "slot": 15,
+   "loai": "NOMINATE",
+   "X": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "Y": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "t": 50.14
+  },
+  {
+   "nut": "C",
+   "slot": 15,
+   "loai": "NOMINATE",
+   "X": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "Y": [
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "t": 50.14
+  },
+  {
+   "nut": "A",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 50.14
+  },
+  {
+   "nut": "B",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 50.14
+  },
+  {
+   "nut": "C",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 50.14
+  },
+  {
+   "nut": "A",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 50.14
+  },
+  {
+   "nut": "B",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 50.14
+  },
+  {
+   "nut": "C",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 50.14
+  },
+  {
+   "nut": "A",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "C",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "B",
+   "slot": 15,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "A",
+   "slot": 15,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "B",
+   "slot": 15,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "C",
+   "slot": 15,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "A",
+   "slot": 15,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "C",
+   "slot": 15,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 50.14
+  },
+  {
+   "nut": "B",
+   "slot": 15,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 50.14
+  }
+ ],
+ "bat_lai_D_luc": 52.14,
+ "pha3_bat_lai_D": [
+  {
+   "nut": "D",
+   "slot": 11,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 53.46
+  },
+  {
+   "nut": "D",
+   "slot": 11,
+   "loai": "NOMINATE",
+   "X": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS",
+    "3887eb02@1797506081/D/SIGNED_MS"
+   ],
+   "Y": [
+    "1b50ee4e@1797506058/A/SIGNED_MS",
+    "4cf17ea7@1797506058/C/SIGNED_MS"
+   ],
+   "t": 53.46
+  },
+  {
+   "nut": "D",
+   "slot": 11,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1b50ee4e@1797506058/A/SIGNED_MS"
+   ],
+   "hn": 4294967295,
+   "t": 53.46
+  },
+  {
+   "nut": "D",
+   "slot": 12,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "55ae5879@1797506063/B/SIGNED_MS"
+   ],
+   "hn": 4294967295,
+   "t": 53.47
+  },
+  {
+   "nut": "D",
+   "slot": 13,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "111badde@1797506068/B/SIGNED_MS"
+   ],
+   "hn": 4294967295,
+   "t": 53.47
+  },
+  {
+   "nut": "D",
+   "slot": 14,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "338832c9@1797506073/A/SIGNED_MS"
+   ],
+   "hn": 4294967295,
+   "t": 53.47
+  },
+  {
+   "nut": "D",
+   "slot": 15,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "b3d72126@1797506078/C/SIGNED_MS"
+   ],
+   "hn": 4294967295,
+   "t": 53.47
+  },
+  {
+   "nut": "A",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 54.14
+  },
+  {
+   "nut": "D",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 54.14
+  },
+  {
+   "nut": "B",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 54.14
+  },
+  {
+   "nut": "A",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "t": 54.14
+  },
+  {
+   "nut": "C",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 54.14
+  },
+  {
+   "nut": "B",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "t": 54.14
+  },
+  {
+   "nut": "D",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "t": 54.14
+  },
+  {
+   "nut": "A",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "D",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "B",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "A",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "C",
+   "slot": 16,
+   "loai": "NOMINATE",
+   "X": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "Y": [
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "t": 54.14
+  },
+  {
+   "nut": "D",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "B",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "A",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "C",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "D",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "C",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 54.14
+  },
+  {
+   "nut": "B",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "A",
+   "slot": 16,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "C",
+   "slot": 16,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "D",
+   "slot": 16,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "B",
+   "slot": 16,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "A",
+   "slot": 16,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "C",
+   "slot": 16,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "D",
+   "slot": 16,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "B",
+   "slot": 16,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "C",
+   "slot": 16,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "bf83d926@1797506083/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 54.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "ec51e1d9@1797506088/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 59.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "7102f292@1797506088/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 59.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "d9885f05@1797506088/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 59.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 59.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "7102f292@1797506088/D/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "d9885f05@1797506088/B/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "7102f292@1797506088/D/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "d9885f05@1797506088/B/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "7102f292@1797506088/D/SIGNED_MS",
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "d9885f05@1797506088/B/SIGNED_MS",
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "NOMINATE",
+   "X": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "Y": [
+    "ec51e1d9@1797506088/A/SIGNED_MS",
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 17,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "D",
+   "slot": 17,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "B",
+   "slot": 17,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "C",
+   "slot": 17,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "602c323f@1797506088/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 60.14
+  },
+  {
+   "nut": "A",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 64.14
+  },
+  {
+   "nut": "B",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 64.14
+  },
+  {
+   "nut": "D",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 64.14
+  },
+  {
+   "nut": "A",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 64.14
+  },
+  {
+   "nut": "D",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "t": 64.14
+  },
+  {
+   "nut": "B",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "t": 64.14
+  },
+  {
+   "nut": "A",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 18,
+   "loai": "NOMINATE",
+   "X": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "Y": [
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "t": 64.14
+  },
+  {
+   "nut": "D",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "B",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "A",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "D",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "B",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "A",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 64.14
+  },
+  {
+   "nut": "D",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "B",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "A",
+   "slot": 18,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 18,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "D",
+   "slot": 18,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "B",
+   "slot": 18,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "A",
+   "slot": 18,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 18,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "D",
+   "slot": 18,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "B",
+   "slot": 18,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 18,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "1af82dd7@1797506093/A/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 64.14
+  },
+  {
+   "nut": "C",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 69.14
+  },
+  {
+   "nut": "A",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 69.14
+  },
+  {
+   "nut": "D",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 69.14
+  },
+  {
+   "nut": "A",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 69.14
+  },
+  {
+   "nut": "D",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "t": 69.14
+  },
+  {
+   "nut": "A",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "C",
+   "slot": 19,
+   "loai": "NOMINATE",
+   "X": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "Y": [
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "t": 69.14
+  },
+  {
+   "nut": "D",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "A",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "C",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "D",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "A",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "C",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "C",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "A",
+   "slot": 19,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "D",
+   "slot": 19,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 19,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "C",
+   "slot": 19,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "A",
+   "slot": 19,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "D",
+   "slot": 19,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "C",
+   "slot": 19,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 19,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "D",
+   "slot": 19,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "49850858@1797506098/C/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 69.14
+  },
+  {
+   "nut": "B",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 74.14
+  },
+  {
+   "nut": "A",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "c184ca3c@1797506103/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 74.14
+  },
+  {
+   "nut": "C",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 74.14
+  },
+  {
+   "nut": "A",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "Y": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "t": 74.14
+  },
+  {
+   "nut": "B",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "Y": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "c184ca3c@1797506103/D/SIGNED_MS",
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "Y": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "t": 74.14
+  },
+  {
+   "nut": "A",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "C",
+   "slot": 20,
+   "loai": "NOMINATE",
+   "X": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "Y": [
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "B",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "A",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "C",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "B",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "A",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "C",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "B",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "A",
+   "slot": 20,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "C",
+   "slot": 20,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 20,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "B",
+   "slot": 20,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "A",
+   "slot": 20,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "C",
+   "slot": 20,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 20,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "C",
+   "slot": 20,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "B",
+   "slot": 20,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "9b0850fa@1797506103/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 74.14
+  },
+  {
+   "nut": "D",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 79.14
+  },
+  {
+   "nut": "A",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 79.14
+  },
+  {
+   "nut": "C",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 79.14
+  },
+  {
+   "nut": "A",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "t": 79.14
+  },
+  {
+   "nut": "B",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 79.14
+  },
+  {
+   "nut": "B",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "t": 79.14
+  },
+  {
+   "nut": "C",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "t": 79.14
+  },
+  {
+   "nut": "A",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "D",
+   "slot": 21,
+   "loai": "NOMINATE",
+   "X": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "Y": [
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "t": 79.14
+  },
+  {
+   "nut": "B",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "D",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "A",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "C",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "B",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "D",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "A",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "C",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 79.14
+  },
+  {
+   "nut": "B",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "D",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "A",
+   "slot": 21,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "C",
+   "slot": 21,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "D",
+   "slot": 21,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "C",
+   "slot": 21,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "A",
+   "slot": 21,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "B",
+   "slot": 21,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "D",
+   "slot": 21,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "C",
+   "slot": 21,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "B",
+   "slot": 21,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "fe3eda37@1797506108/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 79.14
+  },
+  {
+   "nut": "D",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 84.14
+  },
+  {
+   "nut": "A",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 84.14
+  },
+  {
+   "nut": "C",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 84.14
+  },
+  {
+   "nut": "A",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "t": 84.14
+  },
+  {
+   "nut": "C",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "t": 84.14
+  },
+  {
+   "nut": "A",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "D",
+   "slot": 22,
+   "loai": "NOMINATE",
+   "X": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "Y": [
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "t": 84.14
+  },
+  {
+   "nut": "D",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "C",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "A",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "D",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "A",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "C",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 84.14
+  },
+  {
+   "nut": "D",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "A",
+   "slot": 22,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "C",
+   "slot": 22,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "D",
+   "slot": 22,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 22,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "A",
+   "slot": 22,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "C",
+   "slot": 22,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "D",
+   "slot": 22,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "C",
+   "slot": 22,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 22,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "eb34fa69@1797506113/D/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 84.14
+  },
+  {
+   "nut": "B",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 89.14
+  },
+  {
+   "nut": "A",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 89.14
+  },
+  {
+   "nut": "D",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 89.14
+  },
+  {
+   "nut": "A",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "t": 89.14
+  },
+  {
+   "nut": "C",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [],
+   "t": 89.14
+  },
+  {
+   "nut": "D",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "t": 89.14
+  },
+  {
+   "nut": "C",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "t": 89.14
+  },
+  {
+   "nut": "A",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "B",
+   "slot": 23,
+   "loai": "NOMINATE",
+   "X": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "Y": [
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "t": 89.14
+  },
+  {
+   "nut": "D",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "B",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "A",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "C",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": null,
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "D",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "B",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "A",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "C",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 0,
+   "hn": 0,
+   "t": 89.14
+  },
+  {
+   "nut": "D",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "B",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "A",
+   "slot": 23,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "C",
+   "slot": 23,
+   "loai": "PREPARE",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "p": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pp": null,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "D",
+   "slot": 23,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "B",
+   "slot": 23,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "A",
+   "slot": 23,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "C",
+   "slot": 23,
+   "loai": "CONFIRM",
+   "b": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "pn": 1,
+   "cn": 1,
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "D",
+   "slot": 23,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "C",
+   "slot": 23,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 89.14
+  },
+  {
+   "nut": "B",
+   "slot": 23,
+   "loai": "EXTERNALIZE",
+   "c": [
+    1,
+    "e62e7b02@1797506118/B/SIGNED_MS"
+   ],
+   "hn": 1,
+   "t": 89.14
+  }
+ ],
+ "scp_A": {
+  "queue": null,
+  "scp": {
+   "23": {
+    "ballotProtocol": {
+     "ballot": "(1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ])",
+     "heard": true,
+     "phase": "EXTERNALIZE",
+     "state": "i: 23 | EXTERNALIZE | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (4294967295,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | h: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | c: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | M: 4"
+    },
+    "nomination": {
+     "X": [
+      "[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]"
+     ],
+     "Y": [
+      "[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]"
+     ],
+     "Z": [
+      "[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]"
+     ],
+     "roundnumber": 1,
+     "started": false
+    },
+    "quorum_sets": {
+     "be7962": {
+      "t": 3,
+      "v": [
+       "D",
+       "B",
+       "A",
+       "C"
+      ]
+     }
+    },
+    "statements": [
+     [
+      1797506118,
+      "{ENV@B |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@D |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@C |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@D |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@C |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (<null_ballot>) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@B |  i: 23 | NOMINATE | D: be7962 | X: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} | Y: {'[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]'} }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@D |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (<null_ballot>) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@B |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (<null_ballot>) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@C |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (<null_ballot>) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@D |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@B |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@C |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 0 | h.n: 0 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@D |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@B |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | CONFIRM | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p.n: 1 | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@C |  i: 23 | PREPARE | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p': (<null_ballot>) | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@D |  i: 23 | CONFIRM | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p.n: 1 | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@B |  i: 23 | CONFIRM | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p.n: 1 | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | CONFIRM | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p.n: 4294967295 | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@A |  i: 23 | EXTERNALIZE | c: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | h.n: 1 | (lastD): be7962 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@C |  i: 23 | CONFIRM | D: be7962 | b: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | p.n: 1 | c.n: 1 | h.n: 1 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@D |  i: 23 | EXTERNALIZE | c: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | h.n: 1 | (lastD): be7962 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@C |  i: 23 | EXTERNALIZE | c: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | h.n: 1 | (lastD): be7962 }",
+      true
+     ],
+     [
+      1797506118,
+      "{ENV@B |  i: 23 | EXTERNALIZE | c: (1,[ SIGNED_MS@B txH: f7475a, ct: 1797506118.000, upgrades: [ ] ]) | h.n: 1 | (lastD): be7962 }",
+      true
+     ]
+    ],
+    "validated": true
+   }
+  },
+  "you": "A"
+ },
+ "info": {
+  "A": 23,
+  "B": 23,
+  "C": 23,
+  "D": 23
+ },
+ "nhat_ky_A": {
+  "dan_dau_theo_A": {
+   "6": [
+    "D"
+   ],
+   "7": [
+    "C"
+   ],
+   "8": [
+    "B"
+   ],
+   "9": [
+    "B"
+   ],
+   "10": [
+    "B"
+   ],
+   "11": [
+    "D",
+    "A",
+    "C"
+   ],
+   "12": [
+    "B"
+   ],
+   "13": [
+    "D",
+    "B",
+    "A"
+   ],
+   "14": [
+    "A"
+   ],
+   "15": [
+    "D",
+    "C"
+   ],
+   "16": [
+    "A"
+   ],
+   "17": [
+    "A",
+    "C"
+   ],
+   "18": [
+    "A"
+   ],
+   "19": [
+    "C"
+   ],
+   "20": [
+    "B"
+   ],
+   "21": [
+    "D"
+   ],
+   "22": [
+    "D"
+   ],
+   "23": [
+    "B"
+   ]
+  },
+  "het_gio_de_cu": [
+   {
+    "slot": 2,
+    "so_lan": 1,
+    "dan_dau": "[B, C]"
+   },
+   {
+    "slot": 3,
+    "so_lan": 1,
+    "dan_dau": "[D, A]"
+   },
+   {
+    "slot": 11,
+    "so_lan": 2,
+    "dan_dau": "[D, A, C]"
+   },
+   {
+    "slot": 13,
+    "so_lan": 2,
+    "dan_dau": "[D, B, A]"
+   },
+   {
+    "slot": 15,
+    "so_lan": 1,
+    "dan_dau": "[D, C]"
+   },
+   {
+    "slot": 17,
+    "so_lan": 1,
+    "dan_dau": "[A, C]"
+   }
+  ]
+ }
+}

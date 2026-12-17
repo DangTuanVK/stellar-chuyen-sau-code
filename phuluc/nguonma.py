@@ -44,6 +44,18 @@ TAY = {
     # Phần đầu thân isQuorum trùng với isVBlocking (bản nhận map) ngay phía trên.
     (7, "auto qSetPtr = qfun(map.find(nodeID)->second->getStatement());"): [
         ("core", "src/scp/LocalNode.cpp", "LocalNode::isQuorum(", 7)],
+    # Dòng mã đầu "for (auto const& v : nom.votes)" trùng với applyAll ở phía trên.
+    (8, "// attempts to promote some of the votes to accepted"): [
+        ("core", "src/scp/NominationProtocol.cpp",
+         "// attempts to promote some of the votes to accepted", 0)],
+    # Dòng đầu "mRoundNumber++;" trùng với updateRoundLeaders ở phía trên.
+    (8, "mRoundNumber, /*isNomination=*/true);"): [
+        ("core", "src/scp/NominationProtocol.cpp",
+         "std::chrono::milliseconds timeout = mSlot.getSCPDriver().computeTimeout(", -3)],
+    # Dòng đầu (boundaries = ...) trùng với attemptAcceptCommit ở phía trên.
+    (8, "throwIfValueInvalidForConfirmCommit(c.value);"): [
+        ("core", "src/scp/BallotProtocol.cpp",
+         "BallotProtocol::setConfirmCommit(SCPBallot const& c, SCPBallot const& h)", -21)],
 }
 da_dung = set()
 DU_PHONG = ("proto", "docs")  # kho tài liệu: chỉ dò khi các kho mã không khớp đủ
