@@ -1,0 +1,63 @@
+# theo dõi soroban_env_host::auth::AuthorizationManager::require_auth, lần trúng 1
+===VET soroban_env_host::auth::AuthorizationManager::require_auth (lần trúng 1, luồng tests::auth::au)
+  #0   soroban_env_host::auth::AuthorizationManager::require_auth
+         soroban-env-host-30.0.1/src/auth.rs:1158
+  #1   soroban_env_host::host::{impl#5}::require_auth
+         soroban-env-host-30.0.1/src/host.rs:3592
+  #2   soroban_env_common::vmcaller_env::{impl#1}::require_auth<soroban_env_host::host::Host>
+         soroban-env-common-30.0.1/src/vmcaller_env.rs:196
+  #3   soroban_sdk::env::{impl#22}::require_auth
+         rs-soroban-sdk/soroban-sdk/src/env.rs:2397
+  #4   soroban_sdk::env::Env::require_auth
+         rs-soroban-sdk/soroban-sdk/src/env.rs:453
+  #5   soroban_sdk::address::Address::require_auth
+         rs-soroban-sdk/soroban-sdk/src/address.rs:263
+  #6   soroban_sdk::tests::auth::auth_10_one::Contract::add
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:17
+  #7   soroban_sdk::tests::auth::auth_10_one::__Contract__add__invoke_raw
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:14
+  #8   soroban_sdk::tests::auth::auth_10_one::__Contract__add__invoke_raw_slice
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:14
+      ... 1 khung thư viện
+  #10  soroban_sdk::tests::auth::auth_10_one::__contract_fn_set_registry::call::{closure#1}
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:11
+      ... 1 khung thư viện
+  #12  soroban_sdk::tests::auth::auth_10_one::__contract_fn_set_registry::call
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:11
+  #13  soroban_sdk::tests::auth::auth_10_one::{impl#2}::call
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:11
+  #14  soroban_sdk::env::{impl#7}::call<soroban_sdk::tests::auth::auth_10_one::Contract>
+         rs-soroban-sdk/soroban-sdk/src/env.rs:276
+  #15  soroban_env_host::host::frame::{impl#4}::call_test_contract_fn::{closure#0}::{closure#0}
+         soroban-env-host-30.0.1/src/host/frame.rs:826
+      ... 6 khung thư viện
+  #22  soroban_env_host::testutils::call_with_suppressed_panic_hook<core::panic::unwind_safe::AssertUnwindSafe<soroban_env_host::host::frame::{impl#4}::call_test_contract_fn::{closure#0}::{closure_env#0}>, core::option::Option<soroban_env_common::val::Val>>
+         soroban-env-host-30.0.1/src/testutils.rs:58
+  #23  soroban_env_host::host::frame::{impl#4}::call_test_contract_fn::{closure#0}
+         soroban-env-host-30.0.1/src/host/frame.rs:828
+  #24  soroban_env_host::host::Host::with_frame_and_initial_mem_charge<soroban_env_host::host::frame::{impl#4}::call_test_contract_fn::{closure_env#0}>
+         soroban-env-host-30.0.1/src/host/frame.rs:517
+  #25  soroban_env_host::host::Host::with_frame<soroban_env_host::host::frame::{impl#4}::call_test_contract_fn::{closure_env#0}>
+         soroban-env-host-30.0.1/src/host/frame.rs:459
+  #26  soroban_env_host::host::Host::call_test_contract_fn
+         soroban-env-host-30.0.1/src/host/frame.rs:806
+  #27  soroban_env_host::host::Host::call_contract_fn
+         soroban-env-host-30.0.1/src/host/frame.rs:950
+  #28  soroban_env_host::host::Host::call_n_internal
+         soroban-env-host-30.0.1/src/host/frame.rs:1187
+  #29  soroban_env_host::host::{impl#5}::call
+         soroban-env-host-30.0.1/src/host.rs:2498
+  #30  soroban_env_common::vmcaller_env::{impl#1}::call<soroban_env_host::host::Host>
+         soroban-env-common-30.0.1/src/vmcaller_env.rs:196
+  #31  soroban_sdk::env::{impl#22}::call
+         rs-soroban-sdk/soroban-sdk/src/env.rs:2397
+  #32  soroban_sdk::env::Env::invoke_contract<i32>
+         rs-soroban-sdk/soroban-sdk/src/env.rs:478
+  #33  soroban_sdk::tests::auth::auth_10_one::ContractClient::add
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:14
+  #34  soroban_sdk::tests::auth::auth_10_one::test
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:40
+  #35  soroban_sdk::tests::auth::auth_10_one::test::{closure#0}
+         rs-soroban-sdk/soroban-sdk/src/tests/auth/auth_10_one.rs:23
+      ... 23 khung thư viện
+===HET

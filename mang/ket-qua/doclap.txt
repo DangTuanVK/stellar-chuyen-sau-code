@@ -1,0 +1,48 @@
+ngày chạy: 2026-12-17 05:19 UTC
+stellar-core: v30.0.0
+PID 2490003 HTTP 11700 query 11701
+nâng cấp: 
+sổ cái 3, giao thức 30, trạng thái Synced!, sau 5.1 s
+root: GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI
+root GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI seq 0 (sổ cái 3); CreateAccount 100 XLM -> GDS64ABUFVB6WQ642VP4MCBZZVZTNG73FNJPC7CK2ARBLZA26FTV4WVI
+{
+ "hash": "ff1ea071df78972a0f68ace2a1af65493c08c661b325a091dbc6681c64598c47",
+ "nguon": "GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI",
+ "seq": 1,
+ "tx": {
+  "status": "PENDING"
+ },
+ "so_cai": 4,
+ "giay": 4.51,
+ "so_du_dich_stroop": 1000000000
+}
+root GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI seq 1 (sổ cái 4); Payment 100 XLM -> GDS64ABUFVB6WQ642VP4MCBZZVZTNG73FNJPC7CK2ARBLZA26FTV4WVI
+{
+ "hash": "595f607f76a65cc31015d33b95aacd0bc78c5c42d6bc2a08ce92228c85e56057",
+ "nguon": "GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI",
+ "seq": 2,
+ "tx": {
+  "status": "PENDING"
+ },
+ "so_cai": 5,
+ "giay": 4.51,
+ "so_du_dich_stroop": 2000000000
+}
+{
+ "build": "v30.0.0",
+ "protocol_version": 30,
+ "state": "Synced!",
+ "ledger": {
+  "age": 0,
+  "baseFee": 100,
+  "baseReserve": 100000000,
+  "closeTime": 1797484794,
+  "closeTimeMs": 1797484794000,
+  "hash": "cc77c97e9f49e4009599620083d2e55b891623b65267a9cea58ce97acb8a168b",
+  "maxSorobanTxSetSize": 1,
+  "maxTxSetSize": 100,
+  "num": 5,
+  "version": 30
+ }
+}
+$THU_MUC/doclap 2490003 dừng sau 0.2 s

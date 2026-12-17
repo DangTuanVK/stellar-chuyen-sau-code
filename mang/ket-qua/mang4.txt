@@ -1,0 +1,21 @@
+ngày chạy: 2026-12-17 05:19 UTC
+nút A: GCLCI5MMYGWP6OFQP25RLQCBGKXXS4ZEHUWG3NUHT2NP76JQ7GM75VEY PID 2492055 HTTP 11710 peer 11730
+nút B: GARCECB5BW36AMDO6U76DJI7EDX2GP76BF3ZBM3TF76NA2ZG3GLRIBVT PID 2492056 HTTP 11711 peer 11731
+nút C: GDXLLSIDNSLRB4MQJFISMSJCLIQXQREHU7K5FVWYCFVZVJEFF4QKWFKV PID 2492057 HTTP 11712 peer 11732
+nút D: GAE6LOENBLFE2UME3NP34DES5VSBBOZGDFXQSFSG3E6FPRVKRTNUBB4U PID 2492058 HTTP 11713 peer 11733
+  ll SCP: {'SCP': 'Trace'}
+  ll SCP: {'SCP': 'Trace'}
+  ll SCP: {'SCP': 'Trace'}
+  ll SCP: {'SCP': 'Trace'}
+đồng bộ sau 9.5 s, sổ cái 3
+nút A: sổ cái 9 hash dabdb0185dec6669 giao thức 30 Synced!
+nút B: sổ cái 9 hash dabdb0185dec6669 giao thức 30 Synced!
+nút C: sổ cái 9 hash dabdb0185dec6669 giao thức 30 Synced!
+nút D: sổ cái 9 hash dabdb0185dec6669 giao thức 30 Synced!
+6 sổ cái trong 28.0 s (4.67 s/sổ cái)
+quorum nút A: {"agree": ["D", "B", "A", "C"], "delayed": null, "disagree": null, "fail_at": 2, "fail_with": ["D", "B"], "hash": "be7962", "lag_ms": {"B": 1, "C": 1, "D": 1}, "ledger": 9, "missing": null, "phase": "EXTERNALIZE", "validated": true, "value": {"t": 3, "v": ["D", "B", "A", "C"]}}
+nhật ký SCP slot 6 của nút A: scp-A-slot6.log
+$THU_MUC/mang4/A 2492055 dừng sau 0.2 s
+$THU_MUC/mang4/B 2492056 dừng sau 0.2 s
+$THU_MUC/mang4/C 2492057 dừng sau 0.2 s
+$THU_MUC/mang4/D 2492058 dừng sau 0.2 s

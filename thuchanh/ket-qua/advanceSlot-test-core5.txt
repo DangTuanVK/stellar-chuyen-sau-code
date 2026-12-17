@@ -1,0 +1,35 @@
+# theo dõi stellar::BallotProtocol::advanceSlot, lần trúng 3
+===VET stellar::BallotProtocol::advanceSlot (lần trúng 3, luồng stellar-core)
+  #0   stellar::BallotProtocol::advanceSlot
+         src/scp/BallotProtocol.cpp:2029
+  #1   stellar::BallotProtocol::processEnvelope
+         src/scp/BallotProtocol.cpp:250
+  #2   stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:180
+  #3   stellar::SCP::receiveEnvelope
+         src/scp/SCP.cpp:33
+  #4   stellar::TestSCP::receiveEnvelope
+         src/scp/test/SCPTests.cpp:356
+  #5   operator()
+         src/scp/test/SCPTests.cpp:901
+      ... 4 khung thư viện
+  #10  operator()
+         src/scp/test/SCPTests.cpp:1048
+      ... 1 khung thư viện
+  #12  testTimeouts
+         src/scp/test/SCPTests.cpp:804
+  #13  C_A_T_C_H_T_E_S_T_7
+         src/scp/test/SCPTests.cpp:2699
+      ... 5 khung thư viện
+  #19  execute
+         lib/catch.hpp:13352
+      ... 2 khung thư viện
+  #22  stellar::runTest
+         src/test/test.cpp:1075
+      ... 1 khung thư viện
+  #24  run
+         src/main/CommandLine.cpp:525
+  #25  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET

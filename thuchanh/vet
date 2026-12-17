@@ -1,0 +1,243 @@
+#!/usr/bin/env python3
+"""vet -- lần theo mã: in ngăn xếp lời gọi tại lần thứ N một hàm C++/Rust được chạy.
+
+Công cụ không sửa mã nguồn. Nó chạy gdb ở chế độ batch, đặt điểm dừng tại hàm cần
+theo dõi, đếm số lần trúng, và ở lần thứ N in ngăn xếp gọn (bỏ các khung thuộc thư
+viện chuẩn C++/Rust, asio, libc). Sau đó gỡ điểm dừng và để chương trình chạy tiếp
+(hoặc kết thúc chương trình, với --sau thoat).
+
+Hai cách dùng:
+
+  # (1) Gắn vào một tiến trình đang chạy, ví dụ nút stellar-core độc lập:
+  vet --pid PID -f stellar::TransactionQueue::tryAdd \\
+      --kich-hoat 'python ../mang/thanh_toan.py'
+
+  # (2) Chạy một chương trình dưới gdb, ví dụ một kiểm thử của stellar-core
+  #     hoặc binary kiểm thử Rust:
+  vet -f stellar::BallotProtocol::advanceSlot -- \\
+      "$STELLAR_CORE" test "standalone"
+
+Tùy chọn chính:
+  -f HAM[@N]     hàm cần theo dõi (tên đầy đủ, vd. stellar::HerderImpl::recvSCPEnvelope,
+                 hoặc đường dẫn hàm Rust soroban_env_host::host::Host::call_n_internal);
+                 lặp lại -f để theo dõi nhiều hàm, hậu tố @N chọn lần trúng riêng
+  -n N           in ở lần trúng thứ N (mặc định 1)
+  --in BT        in thêm giá trị biểu thức BT ở khung trên cùng (lặp lại được)
+  --day          in cả các khung thư viện
+  --kich-hoat L  lệnh shell chạy sau khi điểm dừng đã đặt (vd. gửi một giao dịch)
+  --cho GIAY     hết thời gian chờ (mặc định 120)
+  -o TEP         ghi ngăn xếp vào TEP (đường dẫn đã rút gọn, không chứa đường dẫn máy)
+
+gdb lấy từ biến GDB (mặc định gdb trong PATH).
+"""
+
+import argparse
+import os
+import shutil
+import signal
+import subprocess
+import sys
+import tempfile
+import time
+
+# Kịch bản chạy bên trong gdb (Python của gdb). Tham số truyền qua biến môi trường.
+GDB_PY = r'''
+import gdb, os, re, json
+
+cfg = json.loads(os.environ["VET_CFG"])
+out = open(cfg["out"], "a")
+
+def ghi(s):
+    out.write(s + "\n"); out.flush()
+
+THU_VIEN = re.compile(
+    r"^(std::|__gnu_cxx::|__cxxabi|asio::|__libc|__GI_|_start|start_thread|clone|"
+    r"__pthread|core::|alloc::|std\[|<std::|<core::|<alloc::|__rust|rust_begin_unwind|"
+    r"backtrace::|_ZN|operator new|__static_initialization|Catch::)")
+
+def rut_gon(p):
+    if not p:
+        return "?"
+    for goc in ("/stellar-core/", "/rs-soroban-env/", "/rs-soroban-sdk/", "/rs-stellar-xdr/"):
+        if goc in p:
+            ten = goc.strip("/")
+            sau = p.split(goc)[-1]
+            return sau if ten == "stellar-core" else ten + "/" + sau
+    if "/registry/src/" in p:
+        return p.split("/registry/src/")[-1].split("/", 1)[-1]
+    if "/rustc/" in p and "/library/" in p:
+        return "rustc/library/" + p.split("/library/")[-1]
+    if p.startswith("/"):
+        return "/".join(p.split("/")[-2:])
+    return "src/" + p  # stellar-core biên dịch trong src/
+
+def la_thu_vien(ten, tep):
+    if ten is None:
+        return True
+    if THU_VIEN.match(ten):
+        return True
+    t = tep or ""
+    return any(s in t for s in ("/include/c++/", "/asio/", "/rustc/", "/libstdc++", "/glibc"))
+
+def ngan_xep():
+    f = gdb.newest_frame()
+    dong, bo = [], 0
+    i = 0
+    while f is not None:
+        sal = f.find_sal()
+        tep = sal.symtab.fullname() if sal.symtab else None
+        ten = f.name()
+        if cfg["day"] or not la_thu_vien(ten, tep):
+            if bo:
+                dong.append("      ... %d khung thư viện" % bo); bo = 0
+            dong.append("  #%-3d %s\n         %s:%s" % (i, ten or "??", rut_gon(tep), sal.line))
+        else:
+            bo += 1
+        f = f.older(); i += 1
+    if bo:
+        dong.append("      ... %d khung thư viện" % bo)
+    return dong
+
+class Diem(gdb.Breakpoint):
+    def __init__(self, ham, lan):
+        super().__init__(ham, internal=False)
+        self.ham, self.lan, self.dem, self.xong = ham, lan, 0, False
+    def stop(self):
+        self.dem += 1
+        if self.xong or self.dem != self.lan:
+            return False
+        self.xong = True
+        th = gdb.selected_thread()
+        ghi("===VET %s (lần trúng %d, luồng %s)" % (self.ham, self.dem, th.name or th.num))
+        for d in ngan_xep():
+            ghi(d)
+        for bt in cfg["in"]:
+            try:
+                ghi("  %s = %s" % (bt, gdb.parse_and_eval(bt)))
+            except gdb.error as e:
+                ghi("  %s: lỗi %s" % (bt, e))
+        ghi("===HET")
+        self.enabled = False
+        return all(d.xong for d in DIEM)
+
+gdb.execute("set pagination off")
+gdb.execute("set confirm off")
+gdb.execute("set breakpoint pending on")
+gdb.execute("set print thread-events off")
+gdb.execute("set print inferior-events off")
+gdb.execute("handle SIGPIPE nostop noprint pass")
+DIEM = []
+for ham, lan in cfg["ham"]:
+    DIEM.append(Diem(ham, lan))
+    ghi("# theo dõi %s, lần trúng %d" % (ham, lan))
+if cfg["pid"]:
+    gdb.execute("attach %d" % cfg["pid"])
+    open(cfg["san_sang"], "w").close()
+    try:
+        gdb.execute("continue")
+    except (gdb.error, KeyboardInterrupt) as e:
+        ghi("# dừng chờ: %s" % e)
+    for d in DIEM:
+        d.delete()
+    gdb.execute("detach")
+else:
+    gdb.execute("starti")  # dừng ở lệnh đầu tiên: lúc này điểm dừng đã sẵn sàng
+    open(cfg["san_sang"], "w").close()
+    try:
+        gdb.execute("continue")
+        if all(d.xong for d in DIEM):
+            for d in DIEM:
+                d.delete()
+            if cfg["sau"] == "tiep":
+                gdb.execute("continue")
+            else:
+                gdb.execute("kill")
+    except (gdb.error, KeyboardInterrupt) as e:
+        ghi("# dừng chờ: %s" % e)
+        try:
+            gdb.execute("kill")
+        except gdb.error:
+            pass
+for d in DIEM:
+    if not d.xong:
+        ghi("# %s: chỉ trúng %d lần, chưa tới lần %d" % (d.ham, d.dem, d.lan))
+'''
+
+
+def main():
+    p = argparse.ArgumentParser(usage=__doc__)
+    p.add_argument("-f", "--ham", action="append", required=True)
+    p.add_argument("-n", "--lan", type=int, default=1)
+    p.add_argument("--pid", type=int)
+    p.add_argument("--in", dest="bieu_thuc", action="append", default=[])
+    p.add_argument("--day", action="store_true")
+    p.add_argument("--kich-hoat")
+    p.add_argument("--cho", type=float, default=120)
+    p.add_argument("--sau", choices=["tiep", "thoat"], default="tiep")
+    p.add_argument("-o", "--ra")
+    p.add_argument("lenh", nargs="*")
+    a = p.parse_args()
+    if bool(a.pid) == bool(a.lenh):
+        p.error("cần đúng một trong hai: --pid PID hoặc -- LỆNH ...")
+
+    gdb_bin = os.environ.get("GDB") or shutil.which("gdb") or "gdb"
+    tmp = tempfile.mkdtemp(prefix="vet")
+    ra = os.path.join(tmp, "ra.txt")
+    san_sang = os.path.join(tmp, "san-sang")
+    ham = []
+    for h in a.ham:
+        n = a.lan
+        if "@" in h:
+            h, s = h.rsplit("@", 1)
+            n = int(s)
+        ham.append((h, n))
+    cfg = {"out": ra, "san_sang": san_sang, "ham": ham, "pid": a.pid, "day": a.day,
+           "in": a.bieu_thuc, "sau": a.sau}
+    kich_ban = os.path.join(tmp, "vet.py")
+    with open(kich_ban, "w") as f:
+        f.write(GDB_PY)
+    import json
+    env = dict(os.environ, VET_CFG=json.dumps(cfg))
+    lenh = [gdb_bin, "-nx", "-batch", "-x", kich_ban]
+    if a.lenh:
+        lenh += ["--args"] + a.lenh
+    nhat_ky = open(os.path.join(tmp, "gdb.log"), "w")
+    g = subprocess.Popen(lenh, env=env, stdout=nhat_ky, stderr=subprocess.STDOUT)
+    t0 = time.time()
+    kh = None
+    try:
+        while g.poll() is None and not os.path.exists(san_sang):
+            if time.time() - t0 > a.cho:
+                break
+            time.sleep(0.1)
+        if a.kich_hoat and os.path.exists(san_sang):
+            print("# điểm dừng đã đặt sau %.1f s; chạy: %s" % (time.time() - t0, a.kich_hoat),
+                  file=sys.stderr)
+            kh = subprocess.Popen(a.kich_hoat, shell=True)
+        while g.poll() is None and time.time() - t0 < a.cho:
+            time.sleep(0.2)
+        if g.poll() is None:
+            # Hết giờ: ngắt gdb (SIGINT) để kịch bản gỡ điểm dừng, tách khỏi tiến trình.
+            g.send_signal(signal.SIGINT)
+            try:
+                g.wait(30)
+            except subprocess.TimeoutExpired:
+                g.kill()
+        if kh is not None:
+            kh.wait(60)
+    finally:
+        if g.poll() is None:
+            g.kill()
+    kq = open(ra).read() if os.path.exists(ra) else ""
+    sys.stdout.write(kq)
+    if a.ra:
+        with open(a.ra, "w") as f:
+            f.write(kq)
+    if "===VET" not in kq:
+        sys.stderr.write("# không trúng điểm dừng; nhật ký gdb: %s\n" % os.path.join(tmp, "gdb.log"))
+        sys.exit(1)
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,64 @@
+ngày chạy: 2026-12-17 05:19 UTC
+stellar-core: v30.0.0
+PID 2490351 HTTP 11700 query 11701
+nâng cấp: 
+manualclose: Manually closed ledger with sequence number 2 and closeTime 183060
+sổ cái 2, giao thức 30, trạng thái Synced!, sau 0.6 s
+root: GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI
+root GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI seq 0 (sổ cái 2); CreateAccount 100 XLM -> GDS64ABUFVB6WQ642VP4MCBZZVZTNG73FNJPC7CK2ARBLZA26FTV4WVI
+{
+ "hash": "ff1ea071df78972a0f68ace2a1af65493c08c661b325a091dbc6681c64598c47",
+ "nguon": "GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI",
+ "seq": 1,
+ "tx": {
+  "status": "PENDING"
+ },
+ "manualclose": "Manually closed ledger with sequence number 3 and closeTime 312240",
+ "so_cai": 3,
+ "giay": 0.01,
+ "so_du_dich_stroop": 1000000000
+}
+đồng hồ ảo 426390 -> closeTime 426690: Manually closed ledger with sequence number 4 and closeTime 426690
+đồng hồ ảo 426790 -> closeTime 427090: Manually closed ledger with sequence number 5 and closeTime 427090
+đồng hồ ảo 427170 -> closeTime 427470: Manually closed ledger with sequence number 6 and closeTime 427470
+đồng hồ ảo 455983 -> closeTime 456284: Manually closed ledger with sequence number 101 and closeTime 456284
+đồng hồ ảo 456284 -> closeTime 456585: Manually closed ledger with sequence number 102 and closeTime 456585
+đồng hồ ảo 456585 -> closeTime 456886: Manually closed ledger with sequence number 103 and closeTime 456886
+Manually closed ledger with sequence number 104 and closeTime 1797484797
+Manually closed ledger with sequence number 105 and closeTime 1797484857
+Manually closed ledger with sequence number 106 and closeTime 1797484907
+Manually closed ledger with sequence number 201 and closeTime 1797490557
+Manually closed ledger with sequence number 202 and closeTime 1797490617
+Manually closed ledger with sequence number 203 and closeTime 1797490677
+root GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI seq 1 (sổ cái 203); Payment 100 XLM -> GDS64ABUFVB6WQ642VP4MCBZZVZTNG73FNJPC7CK2ARBLZA26FTV4WVI
+{
+ "hash": "595f607f76a65cc31015d33b95aacd0bc78c5c42d6bc2a08ce92228c85e56057",
+ "nguon": "GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI",
+ "seq": 2,
+ "tx": {
+  "status": "PENDING"
+ },
+ "manualclose": "Manually closed ledger with sequence number 204 and closeTime 1797577377",
+ "so_cai": 204,
+ "giay": 0.01,
+ "so_du_dich_stroop": 2000000000
+}
+{
+ "build": "v30.0.0",
+ "protocol_version": 30,
+ "state": "Synced!",
+ "ledger": {
+  "age": 86640,
+  "baseFee": 100,
+  "baseReserve": 100000000,
+  "closeTime": 1797577377,
+  "closeTimeMs": 1797577377000,
+  "hash": "395f448e8ea83b0817167396e712b185a5970704156bbb474386475c0679d638",
+  "maxSorobanTxSetSize": 1,
+  "maxTxSetSize": 100,
+  "num": 204,
+  "version": 30
+ }
+}
+assert trong nhật ký: 0
+$THU_MUC/dongtay 2490351 dừng sau 0.2 s

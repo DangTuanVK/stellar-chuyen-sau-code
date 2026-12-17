@@ -1,0 +1,38 @@
+# theo dõi stellar::TransactionQueue::tryAdd, lần trúng 1
+===VET stellar::TransactionQueue::tryAdd (lần trúng 1, luồng stellar-core)
+      ... 3 khung thư viện
+  #3   stellar::TransactionQueue::tryAdd
+         src/herder/TransactionQueue.cpp:665
+  #4   stellar::HerderImpl::recvTransaction
+         src/herder/HerderImpl.cpp:685
+  #5   stellar::CommandHandler::tx
+         src/main/CommandHandler.cpp:1089
+      ... 1 khung thư viện
+  #7   stellar::CommandHandler::safeRouter
+         src/main/CommandHandler.cpp:199
+      ... 8 khung thư viện
+  #16  http::server::server::handle_request
+         lib/http/server.cpp:127
+  #17  operator()
+         lib/http/connection.cpp:67
+      ... 10 khung thư viện
+  #28  crankStep
+         src/util/Timer.cpp:349
+  #29  stellar::VirtualClock::crank
+         src/util/Timer.cpp:391
+  #30  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #31  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #33  runWithHelp
+         src/main/CommandLine.cpp:473
+  #34  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #36  run
+         src/main/CommandLine.cpp:525
+  #37  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET
