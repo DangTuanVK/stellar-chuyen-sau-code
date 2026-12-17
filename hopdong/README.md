@@ -16,3 +16,5 @@ stellar-cli 30.0.1 trở lên.
 | `chao` | 11 | Hợp đồng nhỏ nhất: kiểm môi trường build và kiểm thử |
 | `do-luong` | 11 | Tách riêng từng loại chi phí: rỗng, vòng lặp Wasm, gọi máy chủ, băm |
 | `goi-nhau` | 11 | Gọi giữa các hợp đồng: `try_call`, hoàn tác, tái nhập, hết ngân sách, bộ nhớ đỉnh |
+| `luu-tru` | 12 | Ba loại lưu trữ, gia hạn TTL, sự kiện; nơi đặt `ConfigUpgradeSet` để nâng cấp cấu hình nút thử |
+| `uy-quyen` | 12 | Cây ủy quyền: ví, hoán đổi hai bên, tài khoản tùy biến có hạn mức (`__check_auth`) |

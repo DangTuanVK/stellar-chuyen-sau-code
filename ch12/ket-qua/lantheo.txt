@@ -1,0 +1,166 @@
+# theo dõi soroban_env_host::host::Host::consume_nonce, lần trúng 1
+# theo dõi stellar::buildSurgePricedParallelSorobanPhase, lần trúng 1
+===VET stellar::buildSurgePricedParallelSorobanPhase (lần trúng 1, luồng stellar-core)
+  #0   stellar::buildSurgePricedParallelSorobanPhase
+         src/herder/ParallelTxSetBuilder.cpp:709
+  #1   applySurgePricing
+         src/herder/TxSetFrame.cpp:624
+  #2   stellar::makeTxSetFromTransactions
+         src/herder/TxSetFrame.cpp:910
+  #3   stellar::HerderImpl::triggerNextLedger
+         src/herder/HerderImpl.cpp:1759
+  #4   stellar::ApplicationImpl::manualClose[abi:cxx11](std::optional<unsigned int> const&, std::optional<unsigned long> const&)
+         src/main/ApplicationImpl.cpp:1004
+  #5   stellar::CommandHandler::manualClose
+         src/main/CommandHandler.cpp:356
+      ... 1 khung thư viện
+  #7   stellar::CommandHandler::safeRouter
+         src/main/CommandHandler.cpp:199
+      ... 8 khung thư viện
+  #16  http::server::server::handle_request
+         lib/http/server.cpp:127
+  #17  operator()
+         lib/http/connection.cpp:67
+      ... 10 khung thư viện
+  #28  crankStep
+         src/util/Timer.cpp:349
+  #29  stellar::VirtualClock::crank
+         src/util/Timer.cpp:391
+  #30  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #31  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #33  runWithHelp
+         src/main/CommandLine.cpp:473
+  #34  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #36  run
+         src/main/CommandLine.cpp:525
+  #37  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET
+===VET soroban_env_host::host::Host::consume_nonce (lần trúng 1, luồng stellar-core)
+  #0   soroban_env_host::host::Host::consume_nonce
+         src/rust/soroban/p30/soroban-env-host/src/auth.rs:2964
+  #1   soroban_env_host::auth::AccountAuthorizationTracker::verify_and_consume_nonce
+         src/rust/soroban/p30/soroban-env-host/src/auth.rs:2618
+  #2   soroban_env_host::auth::{impl#15}::maybe_authorize_invocation::{closure#1}
+         src/rust/soroban/p30/soroban-env-host/src/auth.rs:2513
+      ... 1 khung thư viện
+  #4   soroban_env_host::auth::AccountAuthorizationTracker::maybe_authorize_invocation
+         src/rust/soroban/p30/soroban-env-host/src/auth.rs:2513
+  #5   soroban_env_host::auth::AuthorizationManager::require_auth_enforcing
+         src/rust/soroban/p30/soroban-env-host/src/auth.rs:1272
+  #6   soroban_env_host::auth::AuthorizationManager::require_auth_internal
+         src/rust/soroban/p30/soroban-env-host/src/auth.rs:1449
+  #7   soroban_env_host::auth::AuthorizationManager::require_auth
+         src/rust/soroban/p30/soroban-env-host/src/auth.rs:1138
+  #8   soroban_env_host::host::{impl#5}::require_auth
+         src/rust/soroban/p30/soroban-env-host/src/host.rs:3592
+  #9   soroban_env_host::vm::dispatch::require_auth
+         src/rust/soroban/p30/soroban-env-host/src/vm/dispatch.rs:254
+      ... 1 khung thư viện
+  #11  soroban_wasmi::func::into_func::{impl#6}::into_func::{closure#0}<soroban_env_host::host::Host, fn(soroban_wasmi::func::caller::Caller<soroban_env_host::host::Host>, i64) -> core::result::Result<(i64), wasmi_core::trap::Trap>, i64, core::result::Result<(i64), wasmi_core::trap::Trap>>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/func/into_func.rs:81
+  #12  soroban_wasmi::func::TrampolineEntity<soroban_env_host::host::Host>::call<soroban_env_host::host::Host, soroban_wasmi::store::StoreContextMut<soroban_env_host::host::Host>>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/func/mod.rs:280
+  #13  soroban_wasmi::engine::stack::Stack::call_host_impl<soroban_env_host::host::Host>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/engine/stack/mod.rs:216
+  #14  soroban_wasmi::engine::EngineExecutor::execute_wasm_func<soroban_env_host::host::Host>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/engine/mod.rs:749
+  #15  soroban_wasmi::engine::EngineExecutor::execute_func<soroban_env_host::host::Host, &mut [soroban_wasmi::value::Value], &[soroban_wasmi::value::Value]>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/engine/mod.rs:657
+  #16  soroban_wasmi::engine::EngineInner::execute_func<soroban_env_host::host::Host, &mut [soroban_wasmi::value::Value], &[soroban_wasmi::value::Value]>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/engine/mod.rs:462
+  #17  soroban_wasmi::engine::Engine::execute_func<soroban_env_host::host::Host, &mut [soroban_wasmi::value::Value], &[soroban_wasmi::value::Value]>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/engine/mod.rs:240
+  #18  soroban_wasmi::func::Func::call<soroban_env_host::host::Host, &mut soroban_wasmi::store::Store<soroban_env_host::host::Host>>
+         soroban-wasmi-0.31.1-soroban.29.0.0/src/func/mod.rs:400
+  #19  soroban_env_host::vm::Vm::metered_func_call
+         src/rust/soroban/p30/soroban-env-host/src/vm.rs:333
+  #20  soroban_env_host::vm::Vm::invoke_function_raw
+         src/rust/soroban/p30/soroban-env-host/src/vm.rs:406
+  #21  soroban_env_host::host::frame::{impl#2}::call_contract_fn::{closure#1}
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:977
+  #22  soroban_env_host::host::Host::with_frame_and_initial_mem_charge<soroban_env_host::host::frame::{impl#2}::call_contract_fn::{closure_env#1}>
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:517
+  #23  soroban_env_host::host::Host::call_contract_fn
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:968
+  #24  soroban_env_host::host::Host::call_n_internal
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:1187
+  #25  soroban_env_host::host::frame::{impl#2}::invoke_function_and_return_val::{closure#0}
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:1215
+  #26  soroban_env_host::host::Host::with_frame_and_initial_mem_charge<soroban_env_host::host::frame::{impl#2}::invoke_function_and_return_val::{closure_env#0}>
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:517
+  #27  soroban_env_host::host::Host::with_frame<soroban_env_host::host::frame::{impl#2}::invoke_function_and_return_val::{closure_env#0}>
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:459
+  #28  soroban_env_host::host::Host::invoke_function_and_return_val
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:1203
+  #29  soroban_env_host::host::Host::invoke_function
+         src/rust/soroban/p30/soroban-env-host/src/host/frame.rs:1265
+  #30  soroban_env_host::e2e_invoke::invoke_host_function<&rust_stellar_core::bridge::rust_bridge::CxxBuf, core::slice::iter::Iter<rust_stellar_core::bridge::rust_bridge::CxxBuf>, core::iter::adapters::map::Map<core::slice::iter::Iter<rust_stellar_core::bridge::rust_bridge::CxxLedgerEntryWithTtlMeta>, rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2_or_maybe_panic::{closure#0}::{closure_env#0}>>
+         src/rust/soroban/p30/soroban-env-host/src/e2e_invoke.rs:540
+  #31  rust_stellar_core::soroban_proto_all::p30::invoke_host_function_v2_with_trace_hook_and_module_cache<&rust_stellar_core::bridge::rust_bridge::CxxBuf, core::slice::iter::Iter<rust_stellar_core::bridge::rust_bridge::CxxBuf>, core::iter::adapters::map::Map<core::slice::iter::Iter<rust_stellar_core::bridge::rust_bridge::CxxLedgerEntryWithTtlMeta>, rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2_or_maybe_panic::{closure#0}::{closure_env#0}>>
+         src/rust/src/soroban_proto_all.rs:255
+  #32  rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2_or_maybe_panic::{closure#0}
+         src/rust/src/soroban_proto_any.rs:661
+  #33  rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::run_invoke_and_build_output<rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2_or_maybe_panic::{closure_env#0}>
+         src/rust/src/soroban_proto_any.rs:468
+  #34  rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2_or_maybe_panic
+         src/rust/src/soroban_proto_any.rs:639
+  #35  rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2::{closure#0}
+         src/rust/src/soroban_proto_any.rs:368
+      ... 4 khung thư viện
+  #40  rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::catch_invoke_panic<rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2::{closure_env#0}>
+         src/rust/src/soroban_proto_any.rs:288
+  #41  rust_stellar_core::soroban_proto_all::p30::soroban_proto_any::invoke_host_function_v2
+         src/rust/src/soroban_proto_any.rs:367
+  #42  rust_stellar_core::soroban_invoke::invoke_host_function_v2
+         src/rust/src/soroban_invoke.rs:80
+  #43  rust_stellar_core::bridge::rust_bridge::_::__invoke_host_function_v2::__invoke_host_function_v2
+         src/rust/src/bridge.rs:265
+  #44  rust_stellar_core::bridge::rust_bridge::_::__invoke_host_function_v2::{closure#0}
+         src/rust/src/bridge.rs:3
+  #45  cxx::unwind::prevent_unwind<rust_stellar_core::bridge::rust_bridge::_::__invoke_host_function_v2::{closure_env#0}, cxx::result::Result>
+         cxx-1.0.97/src/unwind.rs:23
+  #46  rust_stellar_core::bridge::rust_bridge::_::__invoke_host_function_v2
+         src/rust/src/bridge.rs:279
+  #47  stellar::rust_bridge::invoke_host_function_v2
+         src/rust/RustBridge.cpp:1578
+  #48  stellar::InvokeHostFunctionApplyHelper::invokeHostFunction
+         src/transactions/InvokeHostFunctionOpFrame.cpp:685
+  #49  stellar::InvokeHostFunctionApplyHelper::doApply
+         src/transactions/InvokeHostFunctionOpFrame.cpp:1053
+  #50  stellar::InvokeHostFunctionApplyHelper::apply
+         src/transactions/InvokeHostFunctionOpFrame.cpp:1083
+  #51  stellar::InvokeHostFunctionOpFrame::doParallelApply
+         src/transactions/InvokeHostFunctionOpFrame.cpp:1437
+  #52  stellar::OperationFrame::parallelApply
+         src/transactions/OperationFrame.cpp:188
+  #53  stellar::TransactionFrame::parallelApply
+         src/transactions/TransactionFrame.cpp:2230
+  #54  stellar::LedgerManagerImpl::applyThread
+         src/ledger/LedgerManagerImpl.cpp:2641
+  #55  operator()
+         src/ledger/LedgerManagerImpl.cpp:2703
+      ... 4 khung thư viện
+  #60  stellar::BatchExecutor::executeBatch<std::unique_ptr<stellar::ThreadParallelApplyLedgerState, std::default_delete<stellar::ThreadParallelApplyLedgerState> > >
+         src/util/BatchExecutor.h:159
+  #61  stellar::LedgerManagerImpl::applySorobanStageClustersInParallel
+         src/ledger/LedgerManagerImpl.cpp:2709
+  #62  stellar::LedgerManagerImpl::applySorobanStage
+         src/ledger/LedgerManagerImpl.cpp:2769
+  #63  stellar::LedgerManagerImpl::applySorobanStages
+         src/ledger/LedgerManagerImpl.cpp:2815
+  #64  stellar::LedgerManagerImpl::applyTransactions
+         src/ledger/LedgerManagerImpl.cpp:2952
+  #65  stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1876
+      ... 1 khung thư viện
+  #67  operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

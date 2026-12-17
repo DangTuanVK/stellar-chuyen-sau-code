@@ -1,0 +1,50 @@
+{
+ "giao_dich": {
+  "thanh_phan": {
+   "lenh": 10000,
+   "doc_muc": 10000,
+   "ghi_muc": 20000,
+   "doc_byte": 2000,
+   "ghi_byte": 1750,
+   "lich_su": 88,
+   "bang_thong": 1172
+  },
+  "khong_hoan": 45010,
+  "su_kien_200_byte": 40
+ },
+ "thue_1kb": {
+  "0": 1000,
+  "1": 1000,
+  "2": 1000,
+  "2.5": 5500,
+  "3": 10000,
+  "4.5": 23500
+ },
+ "thue_1kb_he_so_5000": {
+  "3": 10000,
+  "3.1": 4510000
+ },
+ "muc_100_byte_4096_so_cai": {
+  "ben_vung": 1811,
+  "tam_thoi": 906,
+  "ma": 604,
+  "ghi_ttl": 20165,
+  "tong_ben_vung": 21976
+ },
+ "muc_co_san": {
+  "gia_han": 1769,
+  "lon_len": 886,
+  "ca_hai": 6191,
+  "nho_di": 0
+ },
+ "giao_hoan": {
+  "A_truoc": [
+   20181,
+   20204
+  ],
+  "B_truoc": [
+   0,
+   20219
+  ]
+ }
+}

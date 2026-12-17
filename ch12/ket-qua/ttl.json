@@ -1,0 +1,883 @@
+{
+ "hai_gia_han_cung_so_cai": {
+  "truoc": {
+   "so_cai": 113,
+   "trang_thai": "live",
+   "ttl": 122,
+   "byte": 172
+  },
+  "sau": {
+   "so_cai": 114,
+   "trang_thai": "live",
+   "ttl": 264,
+   "byte": 172
+  },
+  "so_cai": 114,
+  "thue": [
+   20171,
+   20185
+  ],
+  "tinh_lai": [
+   20171,
+   20185
+  ]
+ },
+ "gioi_han": {
+  "txMaxInstructions": 250000000,
+  "ledgerMaxInstructions": 25000000000,
+  "txMemoryLimit": 200000000,
+  "txMaxDiskReadEntries": 300,
+  "txMaxWriteLedgerEntries": 200,
+  "txMaxDiskReadBytes": 3200000,
+  "txMaxWriteBytes": 3200000,
+  "txMaxFootprintEntries": 300,
+  "txMaxSizeBytes": 500000,
+  "ledgerMaxTxCount": 100,
+  "ledgerMaxDependentTxClusters": 1,
+  "maxEntryTTL": 6307200,
+  "minTemporaryTTL": 16,
+  "minPersistentTTL": 10,
+  "trang_thai_soroban_byte": 0
+ },
+ "phi_thue_1kb": 1000,
+ "truc_xuat_lan_1": {
+  "P1": 17,
+  "T1": 24,
+  "T2": 30
+ },
+ "truc_xuat_lan_2": {
+  "P1": 68,
+  "T1": 76,
+  "T2": 30
+ },
+ "buoc": [
+  {
+   "ten": "ExtendFootprintTTL instance, 3000",
+   "so_cai": 5,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "EXTEND_FOOTPRINT_TTL_SUCCESS"
+   ],
+   "phi_thu": 608963,
+   "tra_ve": null,
+   "phi": {
+    "khong_hoan": 588447,
+    "hoan_duoc": 20416,
+    "thue": 20416,
+    "tinh_lai_khong_hoan": 588447
+   },
+   "so_do": {},
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 4,
+    "trang_thai": "live",
+    "ttl": 13,
+    "byte": 104
+   },
+   "sau": {
+    "so_cai": 5,
+    "trang_thai": "live",
+    "ttl": 3005,
+    "byte": 104
+   },
+   "thue_tinh_lai": 20416
+  },
+  {
+   "ten": "ExtendFootprintTTL mã, 3000",
+   "so_cai": 6,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "EXTEND_FOOTPRINT_TTL_SUCCESS"
+   ],
+   "phi_thu": 659172,
+   "tra_ve": null,
+   "phi": {
+    "khong_hoan": 588423,
+    "hoan_duoc": 70649,
+    "thue": 70649,
+    "tinh_lai_khong_hoan": 588423
+   },
+   "so_do": {},
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 5,
+    "trang_thai": "live",
+    "ttl": 12,
+    "byte": 2340
+   },
+   "sau": {
+    "so_cai": 6,
+    "trang_thai": "live",
+    "ttl": 3006,
+    "byte": 2340
+   }
+  },
+  {
+   "ten": "ghi P1 100 byte",
+   "so_cai": 7,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 629043,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608775,
+    "hoan_duoc": 20168,
+    "thue": 20167,
+    "tinh_lai_khong_hoan": 608775
+   },
+   "so_do": {
+    "cpu_insn": 606910,
+    "mem_byte": 1211933,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 6,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   },
+   "sau": {
+    "so_cai": 7,
+    "trang_thai": "live",
+    "ttl": 16,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20167
+  },
+  {
+   "ten": "ghi T1 100 byte",
+   "so_cai": 8,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 629043,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608775,
+    "hoan_duoc": 20168,
+    "thue": 20167,
+    "tinh_lai_khong_hoan": 608775
+   },
+   "so_do": {
+    "cpu_insn": 606910,
+    "mem_byte": 1211933,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 7,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   },
+   "sau": {
+    "so_cai": 8,
+    "trang_thai": "live",
+    "ttl": 23,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20167
+  },
+  {
+   "ten": "ghi P2 100 byte",
+   "so_cai": 9,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 629043,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608775,
+    "hoan_duoc": 20168,
+    "thue": 20167,
+    "tinh_lai_khong_hoan": 608775
+   },
+   "so_do": {
+    "cpu_insn": 606910,
+    "mem_byte": 1211933,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 8,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   },
+   "sau": {
+    "so_cai": 9,
+    "trang_thai": "live",
+    "ttl": 18,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20167
+  },
+  {
+   "ten": "P2 extend_ttl(5, 30)",
+   "so_cai": 10,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 588901,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 588800,
+    "hoan_duoc": 1,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 588800
+   },
+   "so_do": {
+    "cpu_insn": 601160,
+    "mem_byte": 1211345,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 9,
+    "trang_thai": "live",
+    "ttl": 18,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 10,
+    "trang_thai": "live",
+    "ttl": 18,
+    "byte": 172
+   },
+   "thue_tinh_lai": 0
+  },
+  {
+   "ten": "P2 extend_ttl(20, 30)",
+   "so_cai": 11,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 609070,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 588800,
+    "hoan_duoc": 20170,
+    "thue": 20169,
+    "tinh_lai_khong_hoan": 588800
+   },
+   "so_do": {
+    "cpu_insn": 602153,
+    "mem_byte": 1211565,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 10,
+    "trang_thai": "live",
+    "ttl": 18,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 11,
+    "trang_thai": "live",
+    "ttl": 41,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20169
+  },
+  {
+   "ten": "P2 lớn lên 400 byte",
+   "so_cai": 12,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 608884,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608775,
+    "hoan_duoc": 9,
+    "thue": 8,
+    "tinh_lai_khong_hoan": 608775
+   },
+   "so_do": {
+    "cpu_insn": 674345,
+    "mem_byte": 1213705,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 472
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 11,
+    "trang_thai": "live",
+    "ttl": 41,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 12,
+    "trang_thai": "live",
+    "ttl": 41,
+    "byte": 472
+   },
+   "thue_tinh_lai": 8
+  },
+  {
+   "ten": "P2 extend_ttl vượt trần",
+   "so_cai": 13,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 3001833,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 588800,
+    "hoan_duoc": 2412933,
+    "thue": 2412932,
+    "tinh_lai_khong_hoan": 588800
+   },
+   "so_do": {
+    "cpu_insn": 602229,
+    "mem_byte": 1211865,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 12,
+    "trang_thai": "live",
+    "ttl": 41,
+    "byte": 472
+   },
+   "sau": {
+    "so_cai": 13,
+    "trang_thai": "live",
+    "ttl": 6307212,
+    "byte": 472
+   },
+   "thue_tinh_lai": 2412932
+  },
+  {
+   "ten": "ghi T2 100 byte",
+   "so_cai": 14,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 629043,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608775,
+    "hoan_duoc": 20168,
+    "thue": 20167,
+    "tinh_lai_khong_hoan": 608775
+   },
+   "so_do": {
+    "cpu_insn": 606910,
+    "mem_byte": 1211933,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 13,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   },
+   "sau": {
+    "so_cai": 14,
+    "trang_thai": "live",
+    "ttl": 29,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20167
+  },
+  {
+   "ten": "T2 extend_ttl vượt trần",
+   "so_cai": 15,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 588900,
+   "tra_ve": null,
+   "phi": {
+    "khong_hoan": 588800,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 588800
+   },
+   "so_do": {
+    "cpu_insn": 575786,
+    "mem_byte": 1211345,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_STORAGE/SCEC_INVALID_ACTION",
+     "trying to extend temporary entry past max TTL allowed by network: {} > {}"
+    ],
+    [
+     "SCE_STORAGE/SCEC_INVALID_ACTION",
+     "escalating error to VM trap from failed host function call: extend_contract_data_ttl"
+    ]
+   ],
+   "truoc": {
+    "so_cai": 14,
+    "trang_thai": "live",
+    "ttl": 29,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 15,
+    "trang_thai": "live",
+    "ttl": 29,
+    "byte": 172
+   }
+  },
+  {
+   "ten": "đọc P1 ngay sau khi hết hạn",
+   "so_cai": 17,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_ENTRY_ARCHIVED"
+   ],
+   "phi_thu": 588859,
+   "tra_ve": null,
+   "phi": {
+    "khong_hoan": 588759,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 588759
+   },
+   "so_do": {
+    "cpu_insn": 0,
+    "mem_byte": 0,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_VALUE/SCEC_INVALID_INPUT",
+     "trying to access an archived contract data entry"
+    ]
+   ],
+   "truoc": {
+    "so_cai": 16,
+    "trang_thai": "live",
+    "ttl": 16,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 17,
+    "trang_thai": "archived",
+    "ttl": 0,
+    "byte": 172
+   }
+  },
+  {
+   "ten": "đọc T1 sau khi hết hạn",
+   "so_cai": 24,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 588860,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 588759,
+    "hoan_duoc": 1,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 588759
+   },
+   "so_do": {
+    "cpu_insn": 600579,
+    "mem_byte": 1210953,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 23,
+    "trang_thai": "live",
+    "ttl": 23,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 24,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   }
+  },
+  {
+   "ten": "đọc P1 sau khi trục xuất",
+   "so_cai": 57,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_ENTRY_ARCHIVED"
+   ],
+   "phi_thu": 608859,
+   "tra_ve": null,
+   "phi": {
+    "khong_hoan": 608759,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 608759
+   },
+   "so_do": {
+    "cpu_insn": 0,
+    "mem_byte": 0,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_VALUE/SCEC_INVALID_INPUT",
+     "trying to access an archived contract data entry"
+    ]
+   ],
+   "truoc": {
+    "so_cai": 56,
+    "trang_thai": "archived",
+    "ttl": 0,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 57,
+    "trang_thai": "archived",
+    "ttl": 0,
+    "byte": 172
+   }
+  },
+  {
+   "ten": "RestoreFootprint P1",
+   "so_cai": 58,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "RESTORE_FOOTPRINT_SUCCESS"
+   ],
+   "phi_thu": 633714,
+   "tra_ve": null,
+   "phi": {
+    "khong_hoan": 613447,
+    "hoan_duoc": 20167,
+    "thue": 20167,
+    "tinh_lai_khong_hoan": 613447
+   },
+   "so_do": {},
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 57,
+    "trang_thai": "archived",
+    "ttl": 0,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 58,
+    "trang_thai": "live",
+    "ttl": 67,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20167
+  },
+  {
+   "ten": "đọc P1 đã khôi phục",
+   "so_cai": 59,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 588861,
+   "tra_ve": "100",
+   "phi": {
+    "khong_hoan": 588759,
+    "hoan_duoc": 2,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 588759
+   },
+   "so_do": {
+    "cpu_insn": 670216,
+    "mem_byte": 1212397,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 58,
+    "trang_thai": "live",
+    "ttl": 67,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 59,
+    "trang_thai": "live",
+    "ttl": 67,
+    "byte": 172
+   },
+   "thue_tinh_lai": 0
+  },
+  {
+   "ten": "ghi lại T1",
+   "so_cai": 60,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 629042,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608775,
+    "hoan_duoc": 20167,
+    "thue": 20166,
+    "tinh_lai_khong_hoan": 608775
+   },
+   "so_do": {
+    "cpu_insn": 607105,
+    "mem_byte": 1211833,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 124
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 59,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   },
+   "sau": {
+    "so_cai": 60,
+    "trang_thai": "live",
+    "ttl": 75,
+    "byte": 124
+   },
+   "thue_tinh_lai": 20166
+  },
+  {
+   "ten": "gọi kèm tự khôi phục P1",
+   "so_cai": 108,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 634044,
+   "tra_ve": "100",
+   "phi": {
+    "khong_hoan": 613775,
+    "hoan_duoc": 20169,
+    "thue": 20167,
+    "tinh_lai_khong_hoan": 613775
+   },
+   "so_do": {
+    "cpu_insn": 673964,
+    "mem_byte": 1212437,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 172,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 107,
+    "trang_thai": "archived",
+    "ttl": 0,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 108,
+    "trang_thai": "live",
+    "ttl": 117,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20167
+  },
+  {
+   "ten": "đánh dấu thừa: P1 đang sống",
+   "so_cai": 109,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 613877,
+   "tra_ve": "100",
+   "phi": {
+    "khong_hoan": 613775,
+    "hoan_duoc": 2,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 613775
+   },
+   "so_do": {
+    "cpu_insn": 673055,
+    "mem_byte": 1212397,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 108,
+    "trang_thai": "live",
+    "ttl": 117,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 109,
+    "trang_thai": "live",
+    "ttl": 117,
+    "byte": 172
+   },
+   "thue_tinh_lai": 0
+  },
+  {
+   "ten": "như trên, không đánh dấu",
+   "so_cai": 110,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 608861,
+   "tra_ve": "100",
+   "phi": {
+    "khong_hoan": 608759,
+    "hoan_duoc": 2,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 608759
+   },
+   "so_do": {
+    "cpu_insn": 673055,
+    "mem_byte": 1212397,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 109,
+    "trang_thai": "live",
+    "ttl": 117,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 110,
+    "trang_thai": "live",
+    "ttl": 117,
+    "byte": 172
+   },
+   "thue_tinh_lai": 0
+  },
+  {
+   "ten": "xóa P1",
+   "so_cai": 111,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 608860,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608759,
+    "hoan_duoc": 1,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 608759
+   },
+   "so_do": {
+    "cpu_insn": 600229,
+    "mem_byte": 1211409,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 110,
+    "trang_thai": "live",
+    "ttl": 117,
+    "byte": 172
+   },
+   "sau": {
+    "so_cai": 111,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   }
+  },
+  {
+   "ten": "ghi P3 100 byte",
+   "so_cai": 113,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 629043,
+   "tra_ve": "None",
+   "phi": {
+    "khong_hoan": 608775,
+    "hoan_duoc": 20168,
+    "thue": 20167,
+    "tinh_lai_khong_hoan": 608775
+   },
+   "so_do": {
+    "cpu_insn": 606910,
+    "mem_byte": 1211933,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 172
+   },
+   "loi_chan_doan": [],
+   "truoc": {
+    "so_cai": 112,
+    "trang_thai": "not-found",
+    "ttl": null,
+    "byte": 0
+   },
+   "sau": {
+    "so_cai": 113,
+    "trang_thai": "live",
+    "ttl": 122,
+    "byte": 172
+   },
+   "thue_tinh_lai": 20167
+  }
+ ]
+}

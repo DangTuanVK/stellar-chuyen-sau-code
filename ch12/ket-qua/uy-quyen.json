@@ -1,0 +1,440 @@
+{
+ "nonce_sau": {
+  "Alice": {
+   "so_cai": 11,
+   "trang_thai": "live",
+   "ttl": 111,
+   "byte": 76
+  },
+  "Bob": {
+   "so_cai": 11,
+   "trang_thai": "live",
+   "ttl": 111,
+   "byte": 76
+  }
+ },
+ "nonce_2_sau_that_bai": "not-found",
+ "buoc": [
+  {
+   "ten": "đủ chữ ký, nonce 1",
+   "so_cai": 11,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 804656,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 3043146,
+    "mem_byte": 2604401,
+    "read_entry": 12,
+    "write_entry": 6,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 632
+   },
+   "loi_chan_doan": [],
+   "phi": {
+    "khong_hoan": 723098,
+    "hoan_duoc": 81458,
+    "thue": 81457,
+    "tinh_lai_khong_hoan": 723098
+   },
+   "so_du": [
+    90,
+    10,
+    50,
+    450
+   ],
+   "han_ky": 111
+  },
+  {
+   "ten": "gửi lại đúng hai chữ ký cũ",
+   "so_cai": 12,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 723198,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 1407067,
+    "mem_byte": 1266229,
+    "read_entry": 12,
+    "write_entry": 0,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_AUTH/SCEC_EXISTING_VALUE",
+     "nonce already exists for address"
+    ],
+    [
+     "SCE_AUTH/SCEC_EXISTING_VALUE",
+     "escalating error to VM trap from failed host function call: require_auth"
+    ]
+   ],
+   "phi": {
+    "khong_hoan": 723098,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 723098
+   },
+   "so_du": [
+    90,
+    10,
+    50,
+    450
+   ]
+  },
+  {
+   "ten": "Alice ký thiếu nút con",
+   "so_cai": 13,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 722854,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 2325078,
+    "mem_byte": 2490938,
+    "read_entry": 12,
+    "write_entry": 0,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "Unauthorized function call for address"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "escalating error to VM trap from failed host function call: require_auth"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "contract call failed"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "escalating error to VM trap from failed host function call: call"
+    ]
+   ],
+   "phi": {
+    "khong_hoan": 722754,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 722754
+   },
+   "so_du": [
+    90,
+    10,
+    50,
+    450
+   ],
+   "han_ky": 113
+  },
+  {
+   "ten": "chữ ký đã hết hạn",
+   "so_cai": 14,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 723198,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 1403919,
+    "mem_byte": 1265781,
+    "read_entry": 12,
+    "write_entry": 0,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_AUTH/SCEC_INVALID_INPUT",
+     "signature has expired"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_INPUT",
+     "escalating error to VM trap from failed host function call: require_auth"
+    ]
+   ],
+   "phi": {
+    "khong_hoan": 723098,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 723098
+   },
+   "so_du": [
+    90,
+    10,
+    50,
+    450
+   ],
+   "han_ky": 13
+  },
+  {
+   "ten": "hạn chữ ký quá xa",
+   "so_cai": 15,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 723198,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 1403919,
+    "mem_byte": 1265781,
+    "read_entry": 12,
+    "write_entry": 0,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_AUTH/SCEC_INVALID_INPUT",
+     "signature expiration is too late"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_INPUT",
+     "escalating error to VM trap from failed host function call: require_auth"
+    ]
+   ],
+   "phi": {
+    "khong_hoan": 723098,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 723098
+   },
+   "so_du": [
+    90,
+    10,
+    50,
+    450
+   ],
+   "han_ky": 6307215
+  },
+  {
+   "ten": "vết truy cập thiếu nonce",
+   "so_cai": 16,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 682953,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 1392363,
+    "mem_byte": 1262306,
+    "read_entry": 10,
+    "write_entry": 0,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_STORAGE/SCEC_EXCEEDED_LIMIT",
+     "trying to access nonce outside of the footprint"
+    ],
+    [
+     "SCE_STORAGE/SCEC_EXCEEDED_LIMIT",
+     "trying to access nonce outside of footprint for address"
+    ],
+    [
+     "SCE_STORAGE/SCEC_EXCEEDED_LIMIT",
+     "escalating error to VM trap from failed host function call: require_auth"
+    ]
+   ],
+   "phi": {
+    "khong_hoan": 682853,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 682853
+   },
+   "so_du": [
+    90,
+    10,
+    50,
+    450
+   ],
+   "han_ky": 116
+  },
+  {
+   "ten": "sai khóa của Alice",
+   "so_cai": 17,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 723198,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 1403766,
+    "mem_byte": 1265781,
+    "read_entry": 12,
+    "write_entry": 0,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_CRYPTO/SCEC_INVALID_INPUT",
+     "failed ED25519 verification"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "failed account authentication with error"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "escalating error to VM trap from failed host function call: require_auth"
+    ]
+   ],
+   "phi": {
+    "khong_hoan": 723098,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 723098
+   },
+   "so_du": [
+    90,
+    10,
+    50,
+    450
+   ],
+   "han_ky": 117
+  },
+  {
+   "ten": "chứng thực ADDRESS_V2",
+   "so_cai": 18,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 763536,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 3185852,
+    "mem_byte": 2608125,
+    "read_entry": 12,
+    "write_entry": 6,
+    "ledger_read_byte": 184,
+    "ledger_write_byte": 632
+   },
+   "loi_chan_doan": [],
+   "phi": {
+    "khong_hoan": 723098,
+    "hoan_duoc": 40338,
+    "thue": 40337,
+    "tinh_lai_khong_hoan": 723098
+   },
+   "so_du": [
+    80,
+    20,
+    100,
+    400
+   ],
+   "han_ky": 118
+  },
+  {
+   "ten": "Alice là nguồn giao dịch",
+   "so_cai": 19,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 717696,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 2595052,
+    "mem_byte": 2581966,
+    "read_entry": 10,
+    "write_entry": 5,
+    "ledger_read_byte": 92,
+    "ledger_write_byte": 556
+   },
+   "loi_chan_doan": [],
+   "phi": {
+    "khong_hoan": 697426,
+    "hoan_duoc": 20170,
+    "thue": 20169,
+    "tinh_lai_khong_hoan": 697426
+   },
+   "so_du": [
+    70,
+    30,
+    150,
+    350
+   ]
+  }
+ ],
+ "tai_khoan_tuy_bien": [
+  {
+   "ten": "H chuyển 20",
+   "so_cai": 22,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 670267,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 1803380,
+    "mem_byte": 2449994,
+    "read_entry": 6,
+    "write_entry": 3,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 308
+   },
+   "loi_chan_doan": [],
+   "phi": {
+    "khong_hoan": 649998,
+    "hoan_duoc": 20169,
+    "thue": 20168,
+    "tinh_lai_khong_hoan": 649998
+   }
+  },
+  {
+   "ten": "H chuyển 21",
+   "so_cai": 23,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 650098,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 1576489,
+    "mem_byte": 2449994,
+    "read_entry": 6,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_CONTRACT/",
+     "escalating Ok(ScErrorType::Contract) frame-exit to Err"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "failed account authentication with error"
+    ],
+    [
+     "SCE_AUTH/SCEC_INVALID_ACTION",
+     "escalating error to VM trap from failed host function call: require_auth"
+    ]
+   ],
+   "phi": {
+    "khong_hoan": 649998,
+    "hoan_duoc": 0,
+    "thue": 0,
+    "tinh_lai_khong_hoan": 649998
+   }
+  }
+ ]
+}
