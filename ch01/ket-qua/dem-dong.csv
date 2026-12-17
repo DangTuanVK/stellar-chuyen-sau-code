@@ -1,0 +1,20 @@
+thu_muc,so_tep,so_dong
+ledger,44,33771
+transactions,92,27078
+herder,37,20480
+main,29,14706
+overlay,49,13335
+bucket,42,12442
+util,83,11673
+simulation,10,9480
+scp,14,6649
+rust,21,5416
+protocol-curr/xdr (*.x),13,5365
+invariant,27,5274
+catchup,27,5100
+historywork,46,3513
+history,17,3442
+crypto,25,2496
+work,14,1825
+process,5,1209
+database,7,1184

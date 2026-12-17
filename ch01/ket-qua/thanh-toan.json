@@ -1,0 +1,56 @@
+{
+ "tao_tai_khoan": {
+  "hash": "edffa1cfd567b48c63e125d94f03d886fa40013acd7d97240ed0f749e499f768",
+  "so_cai": 3
+ },
+ "t_pay": {
+  "hash": "6ca6074294f16037119fb8add4e07aec2df86d49358fe6ca3e6c8b61a105185e",
+  "bytes_phong_bi": 208,
+  "seq": 12884901889,
+  "phan_hoi_tx": {
+   "status": "PENDING"
+  },
+  "so_cai": 4,
+  "manualclose": "Manually closed ledger with sequence number 4 and closeTime 226800"
+ },
+ "truoc": {
+  "info": {
+   "build": "v30.0.0",
+   "protocol_version": 30,
+   "state": "Synced!",
+   "ledger": {
+    "num": 3,
+    "version": 30,
+    "baseFee": 100,
+    "baseReserve": 100000000,
+    "maxTxSetSize": 100,
+    "closeTime": 225600,
+    "hash": "a2bbd1fd28429c8cfb4ec80fd51f332db8c237c992ef86f7290700da44da11a2"
+   }
+  },
+  "alice": 10000000000,
+  "bob": 10000000000,
+  "seq_alice": 12884901888
+ },
+ "sau": {
+  "info": {
+   "build": "v30.0.0",
+   "protocol_version": 30,
+   "state": "Synced!",
+   "ledger": {
+    "num": 4,
+    "version": 30,
+    "baseFee": 100,
+    "baseReserve": 100000000,
+    "maxTxSetSize": 100,
+    "closeTime": 226800,
+    "hash": "b4c1b47185d4e70ddb68aa90a1bf82905cdd966bfb9adeada142721a1f7bad59"
+   }
+  },
+  "alice": 9899999900,
+  "bob": 10100000000,
+  "seq_alice": 12884901889
+ },
+ "bob_nhan_stroop": 100000000,
+ "phi_thu_stroop": 100
+}
