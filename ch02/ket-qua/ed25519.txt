@@ -1,0 +1,6 @@
+TEST 1     khóa công khai khớp, chữ ký khớp, xác minh đúng, sửa thông điệp bị từ chối đúng
+           khóa công khai d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a, gợi ý 4 byte cuối f707511a
+TEST 2     khóa công khai khớp, chữ ký khớp, xác minh đúng, sửa thông điệp bị từ chối đúng
+TEST 3     khóa công khai khớp, chữ ký khớp, xác minh đúng, sửa thông điệp bị từ chối đúng
+TEST SHA(abc) khóa công khai khớp, chữ ký khớp, xác minh đúng, sửa thông điệp bị từ chối đúng
+Tổng: 4/4 véc-tơ đạt

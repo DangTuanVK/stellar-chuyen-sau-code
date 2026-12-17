@@ -1,0 +1,37 @@
+# theo dõi stellar::TransactionFrame::getContentsHash, lần trúng 1
+===VET stellar::TransactionFrame::getContentsHash (lần trúng 1, luồng stellar-core)
+  #0   stellar::TransactionFrame::getContentsHash
+         src/transactions/TransactionFrame.cpp:163
+  #1   stellar::HerderImpl::recvTransaction
+         src/herder/HerderImpl.cpp:656
+  #2   stellar::CommandHandler::tx
+         src/main/CommandHandler.cpp:1089
+      ... 1 khung thư viện
+  #4   stellar::CommandHandler::safeRouter
+         src/main/CommandHandler.cpp:199
+      ... 8 khung thư viện
+  #13  http::server::server::handle_request
+         lib/http/server.cpp:127
+  #14  operator()
+         lib/http/connection.cpp:67
+      ... 10 khung thư viện
+  #25  crankStep
+         src/util/Timer.cpp:349
+  #26  stellar::VirtualClock::crank
+         src/util/Timer.cpp:391
+  #27  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #28  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #30  runWithHelp
+         src/main/CommandLine.cpp:473
+  #31  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #33  run
+         src/main/CommandLine.cpp:525
+  #34  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET

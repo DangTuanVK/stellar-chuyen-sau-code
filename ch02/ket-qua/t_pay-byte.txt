@@ -1,0 +1,18 @@
+vị trí dài  trường                               hex
+0      4    sourceAccount: KEY_TYPE_ED25519      00000000
+4      32   sourceAccount: khóa Alice            d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a
+36     4    fee                                  00000064
+40     8    seqNum                               0000000000000001
+48     4    cond: PRECOND_NONE                   00000000
+52     4    memo: MEMO_TEXT                      00000001
+56     4    memo: text (độ dài)                  00000002
+60     4    memo: text                           68690000
+64     4    operations (số phần tử)              00000001
+68     4    op.sourceAccount: không có           00000000
+72     4    op.body: PAYMENT                     00000001
+76     4    destination: KEY_TYPE_ED25519        00000000
+80     32   destination: khóa Bob                3d4017c3e843895a92b70aa74d1b7ebc9c982ccf2ec4968cc0cd55f12af4660c
+112    4    asset: ASSET_TYPE_NATIVE             00000000
+116    8    amount (stroop)                      0000000005f5e100
+124    4    ext: v = 0                           00000000
+Transaction: 128 byte

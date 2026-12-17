@@ -1,0 +1,9 @@
+chuỗi          theo SEP-23                                  stellar-core convert-id
+GA7QYNF7SOWQ…  hợp lệ                                       chấp nhận
+GAAAAAAAACGC…  không hợp lệ: khóa 5 byte, loại G cần 32     từ chối (Unknown key type)
+GA7QYNF7SOWQ…  không hợp lệ: độ dài 57 đồng dư 1 mod 8      từ chối (Unknown key type)
+GA7QYNF7SOWQ…  không hợp lệ: khóa 33 byte, loại G cần 32    từ chối (Unknown key type)
+G47QYNF7SOWQ…  không hợp lệ: 3 bit thuật toán = 7, khác 0   chấp nhận, đổi thành GA7QYNF7SOWQ…
+GA6UAF6D5BBY…  không hợp lệ: có ký tự đệm '='               không nhận là khóa; giải mã thô ra STRKEY_PUBKEY_ED25519
+MA6UAF6D5BBY…7TO hợp lệ                                       từ chối (Unknown key type)
+MA6UAF6D5BBY…=== không hợp lệ: có ký tự đệm '='               ngoại lệ (unexpected StrKey type STRKEY_MUXED_ACCOUNT_ED25519)

@@ -1,0 +1,68 @@
+# theo dõi stellar::PubKeyUtils::verifySig, lần trúng 1
+===VET stellar::PubKeyUtils::verifySig (lần trúng 1, luồng stellar-core)
+  #0   stellar::PubKeyUtils::verifySig
+         src/crypto/SecretKey.cpp:452
+  #1   stellar::SignatureUtils::verify
+         src/transactions/SignatureUtils.cpp:45
+  #2   stellar::SignatureUtils::verify
+         src/transactions/SignatureUtils.cpp:39
+  #3   stellar::SignatureUtils::verify
+         src/transactions/SignatureUtils.cpp:35
+  #4   operator()
+         src/transactions/SignatureChecker.cpp:137
+      ... 4 khung thư viện
+  #9   operator()
+         src/transactions/SignatureChecker.cpp:97
+  #10  stellar::SignatureChecker::checkSignature
+         src/transactions/SignatureChecker.cpp:131
+  #11  stellar::TransactionFrame::checkSignature
+         src/transactions/TransactionFrame.cpp:443
+  #12  stellar::TransactionFrame::checkAllTransactionSignatures
+         src/transactions/TransactionFrame.cpp:514
+  #13  operator()
+         src/transactions/TransactionFrame.cpp:1683
+  #14  stellar::TransactionFrame::commonValid
+         src/transactions/TransactionFrame.cpp:1725
+  #15  stellar::TransactionFrame::checkValidWithOptionallyChargedFee
+         src/transactions/TransactionFrame.cpp:1877
+  #16  stellar::TransactionFrame::checkValidImpl
+         src/transactions/TransactionFrame.cpp:1941
+  #17  stellar::TransactionFrame::checkValidForOverlay
+         src/transactions/TransactionFrame.cpp:1972
+  #18  stellar::TransactionQueue::canAdd
+         src/herder/TransactionQueue.cpp:466
+  #19  stellar::TransactionQueue::tryAdd
+         src/herder/TransactionQueue.cpp:679
+  #20  stellar::HerderImpl::recvTransaction
+         src/herder/HerderImpl.cpp:685
+  #21  stellar::CommandHandler::tx
+         src/main/CommandHandler.cpp:1089
+      ... 1 khung thư viện
+  #23  stellar::CommandHandler::safeRouter
+         src/main/CommandHandler.cpp:199
+      ... 8 khung thư viện
+  #32  http::server::server::handle_request
+         lib/http/server.cpp:127
+  #33  operator()
+         lib/http/connection.cpp:67
+      ... 10 khung thư viện
+  #44  crankStep
+         src/util/Timer.cpp:349
+  #45  stellar::VirtualClock::crank
+         src/util/Timer.cpp:391
+  #46  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #47  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #49  runWithHelp
+         src/main/CommandLine.cpp:473
+  #50  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #52  run
+         src/main/CommandLine.cpp:525
+  #53  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET

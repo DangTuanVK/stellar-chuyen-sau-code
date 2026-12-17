@@ -1,0 +1,18 @@
+{
+ "phi_nang": {
+  "fee": 400,
+  "do_dai_FeeBumpTransaction": 256,
+  "do_dai_payload": 292,
+  "do_dai_phong_bi": 336,
+  "dinh_danh": "e29ac982680966b3392578df9819a052f3cff53b6f961b269ab581fad79fd396",
+  "dinh_danh_sdk_trung": true,
+  "dinh_danh_ben_trong": "d3902a8e0b609266835fffb4d366c91419462aa75fef2bdf58ada62aa084aa25",
+  "goi_y_carol": "48908025",
+  "stellar_core_sign_transaction_trung": true
+ },
+ "signed_payload": {
+  "khoa_4_byte_cuoi": "f707511a",
+  "payload_4_byte_cuoi": "1d1e1f20",
+  "goi_y_xor": "ea194e3a"
+ }
+}

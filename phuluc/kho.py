@@ -19,7 +19,7 @@ CORE = os.path.join(NGUON, "stellar-core")
 # Tên kho khớp với các macro \nguonma@<kho> trong preamble.tex.
 # Tệp .x của XDR thuộc submodule stellar-xdr: kho xdr, đường dẫn tính từ gốc submodule.
 REPOS = {
-    "core": (CORE, ["src/**/*.cpp", "src/**/*.h", "src/rust/src/**/*.rs"],
+    "core": (CORE, ["src/**/*.cpp", "src/**/*.h", "src/rust/src/**/*.rs", "lib/util/*.cpp", "lib/util/*.h"],
              ("src/protocol-curr/", "src/protocol-next/", "src/rust/soroban/", "src/testdata/")),
     "xdr": (os.path.join(CORE, "src/protocol-curr/xdr"), ["*.x"], ()),
     "env": (os.path.join(NGUON, "rs-soroban-env"), ["**/*.rs", "**/*.toml", "soroban-env-common/env.json"], ()),
