@@ -1,0 +1,25 @@
+# Kiểm thử của stellar-core v30.0.0 với hai bản vá (Phụ lục C). Chạy ngày 18/12/2026.
+
+$ stellar-core (goc) test 'replace by fee'
+All tests passed (1690 assertions in 1 test case)
+
+$ stellar-core (goc) test '[tx]'
+All tests passed (343182 assertions in 144 test cases)
+
+$ stellar-core (goc) test 'fee bump transactions'
+All tests passed (396 assertions in 1 test case)
+
+$ stellar-core (phi-nang-2) test 'replace by fee'
+test cases:    1 |    0 passed |  1 failed
+assertions: 1360 | 1348 passed | 12 failed
+     12 herder/test/TransactionQueueTests.cpp
+
+$ stellar-core (phi-toi-da) test 'fee bump transactions'
+All tests passed (396 assertions in 1 test case)
+
+$ stellar-core (phi-toi-da) test '[tx]'
+test cases:    144 |    132 passed | 12 failed
+assertions: 327042 | 327021 passed | 21 failed
+      2 transactions/test/InvokeHostFunctionTests.cpp
+     19 transactions/test/SorobanTxTestUtils.cpp
+
