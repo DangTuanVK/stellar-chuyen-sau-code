@@ -1,0 +1,5 @@
+Chương 5, khớp hai lệnh:        khớp 200000 bộ (thuong 66875, gui 66682, nhan 66443)
+Chương 6, chọn giao dịch:       khớp 20000 bộ
+Chương 7, kiểm giao quorum:     khớp 3000 mạng ngẫu nhiên 3-7 nút, cả với vét cạn (có giao: 1526, không giao: 1474)
+Chương 8, khoảng cam kết:       khớp 20000 bộ
+Chương 10, hợp nhất bucket:     khớp 50000 cặp bucket (trong đó 5421 cặp dị dạng, cả hai cùng báo lỗi)

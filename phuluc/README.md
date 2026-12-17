@@ -10,6 +10,7 @@ trong sách khớp với mã nguồn ở đúng phiên bản ghi trong `code-ste
 | `tranguoc.py` | Sinh bảng tra hàm, phương thức, lớp (C++, Rust) → nơi định nghĩa → mục của sách |
 | `cautruc.py` | Sinh bảng tra cấu trúc dữ liệu (XDR struct/union/enum/typedef, lớp C++, kiểu Rust) → mục của sách |
 | `bangchiphi.py` | Sinh bảng 95 loại chi phí của Soroban và bảng nhãn của `Val` (phụ lục D) |
+| `kiem_gia_ma.py` | Dịch từng dòng năm giả mã của sách sang Python và so với các mô phỏng của từng chương trên dữ liệu ngẫu nhiên |
 | `kho.py` | Phần dùng chung: bảng kho, ngôn ngữ, cách bỏ chú thích |
 
 ## Thư mục và biến môi trường
