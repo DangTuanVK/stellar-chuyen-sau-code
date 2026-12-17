@@ -33,6 +33,10 @@ TAY = {
     (4, "in older versions, the account's sequence number is updated when"): [
         ("core", "src/transactions/TransactionFrame.cpp",
          "in older versions, the account's sequence number is updated when", 0)],
+    # Dòng đầu "static bool" trùng với exchangeWithPool bản sổ cái.
+    (5, "shouldConvertWithOffers(std::optional<ExchangedQuantities> const& poolExchange,"): [
+        ("core", "src/transactions/OfferExchange.cpp",
+         "shouldConvertWithOffers(std::optional<ExchangedQuantities> const& poolExchange,", -1)],
 }
 da_dung = set()
 DU_PHONG = ("proto", "docs")  # kho tài liệu: chỉ dò khi các kho mã không khớp đủ

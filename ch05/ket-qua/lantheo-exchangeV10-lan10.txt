@@ -1,0 +1,2 @@
+# theo dõi stellar::exchangeV10WithoutPriceErrorThresholds, lần trúng 10
+# stellar::exchangeV10WithoutPriceErrorThresholds: chỉ trúng 9 lần, chưa tới lần 10

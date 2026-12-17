@@ -1,0 +1,716 @@
+{
+ "so_lenh": {
+  "bob_ban_100_X": {
+   "buoc": "Bob bán 100 X giá 3/2",
+   "so_cai": 8,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [],
+   "hieu_ung": "MANAGE_OFFER_CREATED",
+   "lenh_tao": {
+    "offerID": 1,
+    "ban": "X",
+    "mua": "Y",
+    "amount": 100,
+    "gia": [
+     3,
+     2
+    ],
+    "co": 0
+   }
+  },
+  "alice_ban_10_Y": {
+   "buoc": "Alice bán 10 Y giá 1/2",
+   "so_cai": 9,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [
+    {
+     "loai": "lệnh",
+     "nguoi_ban": "Bob",
+     "offerID": 1,
+     "ban": "X",
+     "ban_luong": 6,
+     "nhan": "Y",
+     "nhan_luong": 9
+    }
+   ],
+   "hieu_ung": "MANAGE_OFFER_DELETED",
+   "alice_doi": {
+    "X": 6,
+    "Y": -9
+   }
+  },
+  "lenh_bob_sau_10": {
+   "amount": 94,
+   "gia": [
+    3,
+    2
+   ],
+   "co": 0
+  },
+  "alice_ban_11_Y": {
+   "buoc": "Alice bán 11 Y giá 1/2",
+   "so_cai": 10,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [
+    {
+     "loai": "lệnh",
+     "nguoi_ban": "Bob",
+     "offerID": 1,
+     "ban": "X",
+     "ban_luong": 0,
+     "nhan": "Y",
+     "nhan_luong": 0
+    }
+   ],
+   "hieu_ung": "MANAGE_OFFER_DELETED"
+  },
+  "lenh_bob_sau_11": {
+   "amount": 94,
+   "gia": [
+    3,
+    2
+   ],
+   "co": 0
+  },
+  "carol_ban_1_X": {
+   "buoc": "Carol bán 1 X giá 1/50000",
+   "so_cai": 11,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [],
+   "hieu_ung": "MANAGE_OFFER_DELETED"
+  },
+  "alice_ban_100_Y": {
+   "buoc": "Alice bán 100 Y giá 1/2",
+   "so_cai": 12,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [
+    {
+     "loai": "lệnh",
+     "nguoi_ban": "Bob",
+     "offerID": 1,
+     "ban": "X",
+     "ban_luong": 66,
+     "nhan": "Y",
+     "nhan_luong": 99
+    }
+   ],
+   "hieu_ung": "MANAGE_OFFER_DELETED"
+  },
+  "lenh_bob_sau_100": {
+   "amount": 28,
+   "gia": [
+    3,
+    2
+   ],
+   "co": 0
+  },
+  "carol_bi_dong": {
+   "buoc": "Carol đặt lệnh bị động bán 100 Y giá 2/3",
+   "so_cai": 13,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [],
+   "hieu_ung": "MANAGE_OFFER_CREATED",
+   "lenh_tao": {
+    "offerID": 2,
+    "ban": "Y",
+    "mua": "X",
+    "amount": 99,
+    "gia": [
+     2,
+     3
+    ],
+    "co": 1
+   }
+  },
+  "lenh_bob_sau_bi_dong": {
+   "amount": 28,
+   "gia": [
+    3,
+    2
+   ],
+   "co": 0
+  },
+  "alice_thuong_cung_gia": {
+   "buoc": "Alice bán 30 Y giá 2/3 (lệnh thường)",
+   "so_cai": 14,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [
+    {
+     "loai": "lệnh",
+     "nguoi_ban": "Bob",
+     "offerID": 1,
+     "ban": "X",
+     "ban_luong": 20,
+     "nhan": "Y",
+     "nhan_luong": 30
+    }
+   ],
+   "hieu_ung": "MANAGE_OFFER_DELETED"
+  },
+  "lenh_bob_sau_thuong": {
+   "amount": 8,
+   "gia": [
+    3,
+    2
+   ],
+   "co": 0
+  }
+ },
+ "luong_luu": {
+  "alice_ban_100_Y_gia_1_3": {
+   "buoc": "Alice bán 100 Y lấy XLM giá 1/3",
+   "so_cai": 15,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_SELL_OFFER_SUCCESS",
+   "nguyen_tu": [],
+   "hieu_ung": "MANAGE_OFFER_CREATED",
+   "lenh_tao": {
+    "offerID": 3,
+    "ban": "Y",
+    "mua": "XLM",
+    "amount": 99,
+    "gia": [
+     1,
+     3
+    ],
+    "co": 0
+   }
+  },
+  "duong_tin_cay_Y_alice": {
+   "so_du": 999862,
+   "nghia_vu_ban": 99,
+   "nghia_vu_mua": 0
+  },
+  "carol_mua_100_X": {
+   "buoc": "Carol mua 100 X trả XLM giá 3/2",
+   "so_cai": 16,
+   "ma": "txSUCCESS",
+   "thao_tac": "MANAGE_BUY_OFFER_SUCCESS",
+   "nguyen_tu": [],
+   "hieu_ung": "MANAGE_OFFER_CREATED",
+   "lenh_tao": {
+    "offerID": 4,
+    "ban": "XLM",
+    "mua": "X",
+    "amount": 150,
+    "gia": [
+     2,
+     3
+    ],
+    "co": 0
+   }
+  },
+  "duong_tin_cay_X_carol": {
+   "so_du": 1000000,
+   "nghia_vu_ban": 0,
+   "nghia_vu_mua": 166
+  }
+ },
+ "nhom": {
+  "ma_nhom_XLM_VND": "dd3c224e990e280ad5d12ffb4c9801214765519f75dfa5074c0ae8e2690056a8",
+  "truoc": {
+   "du_tru_A": 10000,
+   "du_tru_B": 20000,
+   "tong_co_phan": 14142
+  },
+  "strict_send_1000": {
+   "buoc": "Alice gửi đúng 1000 XLM lấy VND",
+   "so_cai": 22,
+   "ma": "txSUCCESS",
+   "thao_tac": "PATH_PAYMENT_STRICT_SEND_SUCCESS",
+   "nguyen_tu": [
+    {
+     "loai": "nhóm",
+     "nhom_ban": "VND",
+     "nhom_ban_luong": 1813,
+     "nhom_nhan": "XLM",
+     "nhom_nhan_luong": 1000
+    }
+   ],
+   "dich_nhan": 1813
+  },
+  "sau_strict_send": {
+   "du_tru_A": 11000,
+   "du_tru_B": 18187,
+   "tong_co_phan": 14142
+  },
+  "strict_receive_1000": {
+   "buoc": "Alice nhận đúng 1000 USD trả XLM",
+   "so_cai": 23,
+   "ma": "txSUCCESS",
+   "thao_tac": "PATH_PAYMENT_STRICT_RECEIVE_SUCCESS",
+   "nguyen_tu": [
+    {
+     "loai": "nhóm",
+     "nhom_ban": "USD",
+     "nhom_ban_luong": 1000,
+     "nhom_nhan": "XLM",
+     "nhom_nhan_luong": 528
+    }
+   ],
+   "dich_nhan": 1000
+  },
+  "sau_strict_receive": {
+   "du_tru_A": 10528,
+   "du_tru_B": 19000,
+   "tong_co_phan": 14142
+  },
+  "co_phan_carol_dau": {
+   "so_du": 14142,
+   "nghia_vu_ban": 0,
+   "nghia_vu_mua": 0
+  },
+  "nap_them": {
+   "buoc": "Carol nạp thêm tối đa 1000/3000 vào XLM/EUR",
+   "so_cai": 24,
+   "ma": "txSUCCESS",
+   "thao_tac": "LIQUIDITY_POOL_DEPOSIT_SUCCESS"
+  },
+  "sau_nap_them": {
+   "du_tru_A": 11000,
+   "du_tru_B": 22000,
+   "tong_co_phan": 15556
+  },
+  "co_phan_carol_sau_nap": {
+   "so_du": 15556,
+   "nghia_vu_ban": 0,
+   "nghia_vu_mua": 0
+  },
+  "rut": {
+   "buoc": "Carol rút 1414 cổ phần",
+   "so_cai": 25,
+   "ma": "txSUCCESS",
+   "thao_tac": "LIQUIDITY_POOL_WITHDRAW_SUCCESS"
+  },
+  "sau_rut": {
+   "du_tru_A": 10001,
+   "du_tru_B": 20001,
+   "tong_co_phan": 14142
+  },
+  "carol_nhan_EUR": 1999
+ },
+ "chon_san": [
+  {
+   "gia": [
+    1,
+    2
+   ],
+   "ket_qua": {
+    "buoc": "Alice gửi đúng 1000 XLM lấy JPY (lệnh giá 1/2)",
+    "so_cai": 27,
+    "ma": "txSUCCESS",
+    "thao_tac": "PATH_PAYMENT_STRICT_SEND_SUCCESS",
+    "nguyen_tu": [
+     {
+      "loai": "lệnh",
+      "nguoi_ban": "Bob",
+      "offerID": 5,
+      "ban": "JPY",
+      "ban_luong": 2000,
+      "nhan": "XLM",
+      "nhan_luong": 1000
+     }
+    ],
+    "dich_nhan": 2000
+   },
+   "nhom_sau": {
+    "du_tru_A": 10000,
+    "du_tru_B": 20000,
+    "tong_co_phan": 14142
+   }
+  },
+  {
+   "gia": [
+    11,
+    20
+   ],
+   "ket_qua": {
+    "buoc": "Alice gửi đúng 1000 XLM lấy JPY (lệnh giá 11/20)",
+    "so_cai": 29,
+    "ma": "txSUCCESS",
+    "thao_tac": "PATH_PAYMENT_STRICT_SEND_SUCCESS",
+    "nguyen_tu": [
+     {
+      "loai": "lệnh",
+      "nguoi_ban": "Bob",
+      "offerID": 5,
+      "ban": "JPY",
+      "ban_luong": 1818,
+      "nhan": "XLM",
+      "nhan_luong": 1000
+     }
+    ],
+    "dich_nhan": 1818
+   },
+   "nhom_sau": {
+    "du_tru_A": 10000,
+    "du_tru_B": 20000,
+    "tong_co_phan": 14142
+   }
+  },
+  {
+   "gia": [
+    5,
+    9
+   ],
+   "ket_qua": {
+    "buoc": "Alice gửi đúng 1000 XLM lấy JPY (lệnh giá 5/9)",
+    "so_cai": 31,
+    "ma": "txSUCCESS",
+    "thao_tac": "PATH_PAYMENT_STRICT_SEND_SUCCESS",
+    "nguyen_tu": [
+     {
+      "loai": "nhóm",
+      "nhom_ban": "JPY",
+      "nhom_ban_luong": 1813,
+      "nhom_nhan": "XLM",
+      "nhom_nhan_luong": 1000
+     }
+    ],
+    "dich_nhan": 1813
+   },
+   "nhom_sau": {
+    "du_tru_A": 11000,
+    "du_tru_B": 18187,
+    "tong_co_phan": 14142
+   }
+  }
+ ],
+ "nhat_ky": [
+  {
+   "buoc": "tạo tài khoản",
+   "hash": "6cb4ccf23335a7c8f2c212562a1abf375b7f7f0d6fd280d6a069e555a8e09297",
+   "so_cai": 3,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS"
+   ],
+   "phi_thu": 400
+  },
+  {
+   "buoc": "đường tin cậy",
+   "hash": "812d19a1c6a900f6eb27e05c0c0f6fbb7c852332c1c9c8be57d0f6d948d28f98",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS"
+   ],
+   "phi_thu": 600
+  },
+  {
+   "buoc": "đường tin cậy",
+   "hash": "02a165bd6f6f5f9aca026af01bba996bacc3e34a9bcfba2c49b090da4bf35179",
+   "so_cai": 5,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS"
+   ],
+   "phi_thu": 600
+  },
+  {
+   "buoc": "đường tin cậy",
+   "hash": "ae96be5d1edb7bd5ddc600727f07e87a90f100189ef866d20145f0502faefc63",
+   "so_cai": 6,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS"
+   ],
+   "phi_thu": 600
+  },
+  {
+   "buoc": "phát hành",
+   "hash": "cdc87600c540fa098c38fde9221a8507e0daae2b05ea8e32359eebe4146640ae",
+   "so_cai": 7,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 1800
+  },
+  {
+   "buoc": "Bob bán 100 X giá 3/2",
+   "hash": "8b6a7801ca0b809a4bb8c89709883ea752028f10d9445552562b0ed5d11116b2",
+   "so_cai": 8,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice bán 10 Y giá 1/2",
+   "hash": "1c688d6dee0e0ce9c81d404b3e6ec91487e023cd9590b3cc19586aa2fac90a6d",
+   "so_cai": 9,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice bán 11 Y giá 1/2",
+   "hash": "a8a39c0efac649d03be9075e3ebb4e25db52cc7631f29ab9ffb7086b2330f906",
+   "so_cai": 10,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol bán 1 X giá 1/50000",
+   "hash": "5e1d2a94a7ee7ef1974353a8b33adbda2056c99b289fbf0e6f6efc93a6545380",
+   "so_cai": 11,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice bán 100 Y giá 1/2",
+   "hash": "d9fa22aa3fde0a3f5880c929d66575309a1a1b5b304f7297b3e6d4087cf5913a",
+   "so_cai": 12,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol đặt lệnh bị động bán 100 Y giá 2/3",
+   "hash": "248fae8a21e3babba7c543afae00e878fb0d150654be320fa6b90cee9ac51298",
+   "so_cai": 13,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice bán 30 Y giá 2/3 (lệnh thường)",
+   "hash": "5f84204dd914a432711eb222c74c03cba8541e00a2d0ab769dc559a8a17a5b0b",
+   "so_cai": 14,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice bán 100 Y lấy XLM giá 1/3",
+   "hash": "e1eae24d6554acb6ef29463f7798adcf37b63955c2d0144b86fde8ba582bea31",
+   "so_cai": 15,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol mua 100 X trả XLM giá 3/2",
+   "hash": "573304c07c24eac2c5581b2071209c5b460ab8bbbda2e122da3814c38ebeb9ff",
+   "so_cai": 16,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_BUY_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "đường tin cậy cổ phần",
+   "hash": "4527214791ad11267df1bed19e59e5b8a2d279c0b1376d019d0c913e6fd381fd",
+   "so_cai": 17,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS"
+   ],
+   "phi_thu": 400
+  },
+  {
+   "buoc": "Carol nạp 10000/20000 vào XLM/VND",
+   "hash": "55fa5b99af34902899d070ea1492f10edb468446e9bebf637bdc73edccac7925",
+   "so_cai": 18,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "LIQUIDITY_POOL_DEPOSIT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol nạp 10000/20000 vào XLM/USD",
+   "hash": "60f8032e240dc7888d469c174b4d6e645535bd11bece809f14e4315fecc2456e",
+   "so_cai": 19,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "LIQUIDITY_POOL_DEPOSIT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol nạp 10000/20000 vào XLM/EUR",
+   "hash": "36afb054638aa549c7c0f4274bfabf9990d4727a2e17732a1bf519a8fa43ab6a",
+   "so_cai": 20,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "LIQUIDITY_POOL_DEPOSIT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol nạp 10000/20000 vào XLM/JPY",
+   "hash": "dd8fa5c6df7dd688510efb9458a60ea5c771b5f0b04379ed1f96d27dd0e7084e",
+   "so_cai": 21,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "LIQUIDITY_POOL_DEPOSIT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice gửi đúng 1000 XLM lấy VND",
+   "hash": "a214e85d5b5087f73996db79471f1793f45b7bb96aabdcb12fa3cbeffa71e770",
+   "so_cai": 22,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PATH_PAYMENT_STRICT_SEND_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice nhận đúng 1000 USD trả XLM",
+   "hash": "a5d338d48145ece031d663ccc77b49491e57b035bccc89dc0003e180329a05ea",
+   "so_cai": 23,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PATH_PAYMENT_STRICT_RECEIVE_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol nạp thêm tối đa 1000/3000 vào XLM/EUR",
+   "hash": "d22e41d248e227cfc27b0d2574a5ded2940ffa00574da772aaae8548c58393e2",
+   "so_cai": 24,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "LIQUIDITY_POOL_DEPOSIT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol rút 1414 cổ phần",
+   "hash": "b74695172bf86534596c6e905d75856b393950c32aa781acc74d02f7c69530e0",
+   "so_cai": 25,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "LIQUIDITY_POOL_WITHDRAW_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Bob bán 5000 JPY giá 1/2",
+   "hash": "d51ff92dced2d9c95c0f39c69557bdcb591a3d7c08021d70a8ae619cd71892cd",
+   "so_cai": 26,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice gửi đúng 1000 XLM lấy JPY (lệnh giá 1/2)",
+   "hash": "7eef46c04aad68bc4ab9d66e459594aed9afb1f49c54b154611d2102ba435111",
+   "so_cai": 27,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PATH_PAYMENT_STRICT_SEND_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Bob đổi lệnh: 5000 JPY giá 11/20",
+   "hash": "c0055f06547a79341966981fc454514e305a9098f395ef5fce370bd3a8787b78",
+   "so_cai": 28,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice gửi đúng 1000 XLM lấy JPY (lệnh giá 11/20)",
+   "hash": "745d593885bf464818bfa3cd8a010c85efac4afa67a6c473069acf7d70e311fb",
+   "so_cai": 29,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PATH_PAYMENT_STRICT_SEND_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Bob đổi lệnh: 5000 JPY giá 5/9",
+   "hash": "55c9fdba367063cac0519ce4839d60a30c22fbb75e04440182b166e53237817d",
+   "so_cai": 30,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "MANAGE_SELL_OFFER_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice gửi đúng 1000 XLM lấy JPY (lệnh giá 5/9)",
+   "hash": "436806d83a991e121acb27f4d07b53d6c0fc88b294be5cc3471627f71ee5d5a8",
+   "so_cai": 31,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PATH_PAYMENT_STRICT_SEND_SUCCESS"
+   ],
+   "phi_thu": 100
+  }
+ ]
+}

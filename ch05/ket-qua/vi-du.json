@@ -1,0 +1,141 @@
+{
+ "alice_ban_10_Y": {
+  "truoc_nguong": [
+   6,
+   9
+  ],
+  "wheatStays": true,
+  "lhs": 1800,
+  "rhs": 1800,
+  "cap": 18,
+  "sau_nguong": [
+   6,
+   9
+  ]
+ },
+ "alice_ban_11_Y": {
+  "truoc_nguong": [
+   7,
+   11
+  ],
+  "wheatStays": true,
+  "lhs": 2100,
+  "rhs": 2200,
+  "cap": 21,
+  "sau_nguong": [
+   0,
+   0
+  ]
+ },
+ "bi_chan_1_200": [
+  1,
+  2,
+  5,
+  8,
+  11,
+  14,
+  17,
+  20,
+  23,
+  26,
+  29,
+  32,
+  35,
+  38,
+  41,
+  44,
+  47,
+  50
+ ],
+ "lenh_1_stroop": [
+  0,
+  0,
+  false
+ ],
+ "adjust_100_gia_1_3": 99,
+ "ba_che_do": {
+  "NORMAL": [
+   100,
+   67
+  ],
+  "PATH_PAYMENT_STRICT_RECEIVE": [
+   101,
+   68
+  ],
+  "PATH_PAYMENT_STRICT_SEND (maxSheepSend 70)": [
+   105,
+   70
+  ]
+ },
+ "lenh_mua": {
+  "gia_luu": [
+   2,
+   3
+  ],
+  "luong_luu": 150
+ },
+ "nhom": {
+  "strict_send_1000": 1813,
+  "strict_send_1000_khong_phi": 1818,
+  "bat_bien_co_phi": 2000024390000,
+  "XY_nhan_10000": 2000000000000,
+  "tich_moi": 200057000,
+  "strict_receive_1000": 528,
+  "strict_receive_1000_khong_phi": 527
+ },
+ "nap_rut": {
+  "co_phan_dau": 14142,
+  "nap_them": [
+   1414,
+   1000,
+   2000
+  ],
+  "du_tru": [
+   11000,
+   22000
+  ],
+  "tong_co_phan": 15556,
+  "rut": [
+   999,
+   1999
+  ]
+ },
+ "chon_san": [
+  {
+   "gia": [
+    1,
+    2
+   ],
+   "so_lenh": 2000,
+   "nhom": 1813,
+   "chon": "sổ lệnh"
+  },
+  {
+   "gia": [
+    11,
+    20
+   ],
+   "so_lenh": 1818,
+   "nhom": 1813,
+   "chon": "sổ lệnh"
+  },
+  {
+   "gia": [
+    5,
+    9
+   ],
+   "so_lenh": 1800,
+   "nhom": 1813,
+   "chon": "nhóm"
+  },
+  {
+   "gia": [
+    3,
+    5
+   ],
+   "so_lenh": 1666,
+   "nhom": 1813,
+   "chon": "nhóm"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+# theo dõi stellar::exchangeV10WithoutPriceErrorThresholds, lần trúng 1
+===VET stellar::exchangeV10WithoutPriceErrorThresholds (lần trúng 1, luồng stellar-core)
+  #0   stellar::exchangeV10WithoutPriceErrorThresholds
+         src/transactions/OfferExchange.cpp:674
+  #1   stellar::ManageSellOfferOpFrame::getOfferBuyingLiabilities
+         src/transactions/ManageSellOfferOpFrame.cpp:60
+  #2   stellar::ManageOfferOpFrameBase::computeOfferExchangeParameters
+         src/transactions/ManageOfferOpFrameBase.cpp:174
+  #3   stellar::ManageOfferOpFrameBase::doApply
+         src/transactions/ManageOfferOpFrameBase.cpp:335
+  #4   stellar::OperationFrame::apply
+         src/transactions/OperationFrame.cpp:166
+  #5   stellar::TransactionFrame::applyOperations
+         src/transactions/TransactionFrame.cpp:2357
+  #6   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2532
+  #7   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2568
+  #8   stellar::LedgerManagerImpl::applySequentialPhase
+         src/ledger/LedgerManagerImpl.cpp:3099
+  #9   stellar::LedgerManagerImpl::applyTransactions
+         src/ledger/LedgerManagerImpl.cpp:2970
+  #10  stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1876
+      ... 1 khung thư viện
+  #12  operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

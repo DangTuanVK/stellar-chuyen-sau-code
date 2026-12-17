@@ -35,6 +35,15 @@ def _giao_dich(lcm):
         yield seq, t.result
 
 
+def ket_qua_tho(thu_muc, ma_bam):
+    """(số sổ cái, TransactionResult) của giao dịch có mã băm ma_bam, hoặc None."""
+    for lcm in doc(thu_muc):
+        for seq, cap in _giao_dich(lcm):
+            if cap.transaction_hash.hash.hex() == ma_bam:
+                return seq, cap.result
+    return None
+
+
 def ket_qua(thu_muc, ma_bam):
     for lcm in doc(thu_muc):
         for seq, cap in _giao_dich(lcm):

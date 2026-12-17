@@ -1,0 +1,79 @@
+# Đối chiếu dex.py với ExchangeTests.cpp (stellar-core v30.0.0)
+exchangeV10: 51/51 khớp; exchangeWithPool: 24/24 khớp
+
+ExchangeTests.cpp:543  Price{3,2} exchangeV10(3000, MAX, 4501, MAX, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:544  Price{3,2} exchangeV10(3000, MAX, 4500, MAX, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:545  Price{3,2} exchangeV10(3000, MAX, 4499, MAX, NORMAL) = (2999, 4499)  mong đợi (2999, 4499)  khớp
+ExchangeTests.cpp:548  Price{3,2} exchangeV10(2999, MAX, 4499, MAX, NORMAL) = (2999, 4498)  mong đợi (2999, 4498)  khớp
+ExchangeTests.cpp:549  Price{3,2} exchangeV10(2999, MAX, 4498, MAX, NORMAL) = (2998, 4497)  mong đợi (2998, 4497)  khớp
+ExchangeTests.cpp:555  Price{2,3} exchangeV10(3000, MAX, 2001, MAX, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:556  Price{2,3} exchangeV10(3000, MAX, 2000, MAX, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:557  Price{2,3} exchangeV10(3000, MAX, 1999, MAX, NORMAL) = (2998, 1999)  mong đợi (2998, 1999)  khớp
+ExchangeTests.cpp:560  Price{2,3} exchangeV10(2999, MAX, 2000, MAX, NORMAL) = (2999, 1999)  mong đợi (2999, 1999)  khớp
+ExchangeTests.cpp:561  Price{2,3} exchangeV10(2999, MAX, 1999, MAX, NORMAL) = (2998, 1999)  mong đợi (2998, 1999)  khớp
+ExchangeTests.cpp:592  Price{3,2} exchangeV10(MAX, 3000, MAX, 4501, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:593  Price{3,2} exchangeV10(MAX, 3000, MAX, 4500, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:594  Price{3,2} exchangeV10(MAX, 3000, MAX, 4499, NORMAL) = (2999, 4498)  mong đợi (2999, 4498)  khớp
+ExchangeTests.cpp:597  Price{3,2} exchangeV10(MAX, 2999, MAX, 4499, NORMAL) = (2999, 4499)  mong đợi (2999, 4499)  khớp
+ExchangeTests.cpp:602  Price{3,2} exchangeV10(MAX, 2999, MAX, 4498, NORMAL, V_28) = (2998, 4497)  mong đợi (2998, 4497)  khớp
+ExchangeTests.cpp:604  Price{3,2} exchangeV10(MAX, 2999, MAX, 4498, NORMAL) = (2999, 4498)  mong đợi (2999, 4498)  khớp
+ExchangeTests.cpp:611  Price{2,3} exchangeV10(MAX, 3000, MAX, 2001, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:612  Price{2,3} exchangeV10(MAX, 3000, MAX, 2000, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:613  Price{2,3} exchangeV10(MAX, 3000, MAX, 1999, NORMAL) = (2999, 1999)  mong đợi (2999, 1999)  khớp
+ExchangeTests.cpp:616  Price{2,3} exchangeV10(MAX, 2999, MAX, 2000, NORMAL) = (2998, 1999)  mong đợi (2998, 1999)  khớp
+ExchangeTests.cpp:617  Price{2,3} exchangeV10(MAX, 2999, MAX, 1999, NORMAL) = (2999, 1999)  mong đợi (2999, 1999)  khớp
+ExchangeTests.cpp:645  Price{3,2} exchangeV10(3000, 3001, MAX, MAX, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:646  Price{3,2} exchangeV10(3000, 3000, MAX, MAX, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:647  Price{3,2} exchangeV10(3000, 2999, MAX, MAX, NORMAL) = (2999, 4499)  mong đợi (2999, 4499)  khớp
+ExchangeTests.cpp:653  Price{2,3} exchangeV10(3000, 3001, MAX, MAX, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:654  Price{2,3} exchangeV10(3000, 3000, MAX, MAX, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:655  Price{2,3} exchangeV10(3000, 2999, MAX, MAX, NORMAL) = (2998, 1999)  mong đợi (2998, 1999)  khớp
+ExchangeTests.cpp:683  Price{3,2} exchangeV10(MAX, MAX, 4500, 4501, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:684  Price{3,2} exchangeV10(MAX, MAX, 4500, 4500, NORMAL) = (3000, 4500)  mong đợi (3000, 4500)  khớp
+ExchangeTests.cpp:685  Price{3,2} exchangeV10(MAX, MAX, 4500, 4499, NORMAL) = (2999, 4498)  mong đợi (2999, 4498)  khớp
+ExchangeTests.cpp:691  Price{2,3} exchangeV10(MAX, MAX, 2000, 2001, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:692  Price{2,3} exchangeV10(MAX, MAX, 2000, 2000, NORMAL) = (3000, 2000)  mong đợi (3000, 2000)  khớp
+ExchangeTests.cpp:693  Price{2,3} exchangeV10(MAX, MAX, 2000, 1999, NORMAL) = (2999, 1999)  mong đợi (2999, 1999)  khớp
+ExchangeTests.cpp:719  Price{3,2} exchangeV10(28, 27, MAX, MAX, NORMAL) = (0, 0)  mong đợi (0, 0)  khớp
+ExchangeTests.cpp:720  Price{3,2} exchangeV10(28, 26, MAX, MAX, NORMAL) = (26, 39)  mong đợi (26, 39)  khớp
+ExchangeTests.cpp:723  Price{3,2} exchangeV10(52, 51, MAX, MAX, NORMAL) = (51, 77)  mong đợi (51, 77)  khớp
+ExchangeTests.cpp:724  Price{3,2} exchangeV10(52, 50, MAX, MAX, NORMAL) = (50, 75)  mong đợi (50, 75)  khớp
+ExchangeTests.cpp:742  Price{3,2} exchangeV10(28, 27, MAX, MAX, NORMAL) = (0, 0)  mong đợi (0, 0)  khớp
+ExchangeTests.cpp:743  Price{3,2} exchangeV10(28, 27, MAX, MAX, PATH_PAYMENT_STRICT_RECEIVE) = (27, 41)  mong đợi (27, 41)  khớp
+ExchangeTests.cpp:749  Price{3,2} exchangeV10(150, 101, MAX, MAX, NORMAL) = (101, 152)  mong đợi (101, 152)  khớp
+ExchangeTests.cpp:750  Price{3,2} exchangeV10(150, 101, MAX, MAX, PATH_PAYMENT_STRICT_RECEIVE) = (101, 152)  mong đợi (101, 152)  khớp
+ExchangeTests.cpp:756  Price{2,3} exchangeV10(150, 101, MAX, MAX, NORMAL) = (100, 67)  mong đợi (100, 67)  khớp
+ExchangeTests.cpp:757  Price{2,3} exchangeV10(150, 101, MAX, MAX, PATH_PAYMENT_STRICT_RECEIVE) = (101, 68)  mong đợi (101, 68)  khớp
+ExchangeTests.cpp:790  Price{3,2} exchangeV10(28, MAX, 41, MAX, NORMAL) = (0, 0)  mong đợi (0, 0)  khớp
+ExchangeTests.cpp:791  Price{3,2} exchangeV10(28, MAX, 41, MAX, PATH_PAYMENT_STRICT_SEND) = (27, 41)  mong đợi (27, 41)  khớp
+ExchangeTests.cpp:799  Price{3,2} exchangeV10(97, MAX, 145, MAX, NORMAL) = (96, 144)  mong đợi (96, 144)  khớp
+ExchangeTests.cpp:801  Price{3,2} exchangeV10(97, MAX, 145, MAX, PATH_PAYMENT_STRICT_SEND) = (96, 145)  mong đợi (96, 145)  khớp
+ExchangeTests.cpp:807  Price{2,3} exchangeV10(97, 95, MAX, MAX, NORMAL) = (94, 63)  mong đợi (94, 63)  khớp
+ExchangeTests.cpp:808  Price{2,3} exchangeV10(97, 95, MAX, MAX, PATH_PAYMENT_STRICT_SEND) = (95, 9223372036854775807)  mong đợi (95, 9223372036854775807)  khớp
+ExchangeTests.cpp:814  Price{2,1} exchangeV10(1, MAX, 1, MAX, NORMAL) = (0, 0)  mong đợi (0, 0)  khớp
+ExchangeTests.cpp:815  Price{2,1} exchangeV10(1, MAX, 1, MAX, PATH_PAYMENT_STRICT_SEND) = (0, 1)  mong đợi (0, 1)  khớp
+
+ExchangeTests.cpp:1042  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (True, 9223372036854775707, 99)  mong đợi (True, 9223372036854775707, 99)  khớp
+ExchangeTests.cpp:1044  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1048  nhóm X=9223372036854775707 Y=9223372036854775707 phí=0 PATH_PAYMENT_STRICT_SEND -> (True, 100, 99)  mong đợi (True, 100, 99)  khớp
+ExchangeTests.cpp:1050  nhóm X=9223372036854775708 Y=9223372036854775707 phí=0 PATH_PAYMENT_STRICT_SEND -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1056  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (True, 2, 1)  mong đợi (True, 2, 1)  khớp
+ExchangeTests.cpp:1057  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1064  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (True, 9900, 99)  mong đợi (True, 9900, 99)  khớp
+ExchangeTests.cpp:1065  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1069  nhóm X=100 Y=92233720368547758 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (True, 9223372036854775700, 92233720368547757)  mong đợi (True, 9223372036854775700, 92233720368547757)  khớp
+ExchangeTests.cpp:1071  nhóm X=100 Y=92233720368547758 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1080  nhóm X=92233720368547758 Y=1010001 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1087  nhóm X=92233720368547758 Y=10001 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1091  nhóm X=9223372036854775707 Y=4611686018427387903 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (True, 98, 49)  mong đợi (True, 98, 49)  khớp
+ExchangeTests.cpp:1093  nhóm X=9223372036854775707 Y=4611686018427387903 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1102  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (True, 100, 50)  mong đợi (True, 100, 50)  khớp
+ExchangeTests.cpp:1105  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (True, 50, 33)  mong đợi (True, 50, 33)  khớp
+ExchangeTests.cpp:1108  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1111  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_SEND -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1117  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (True, 100, 50)  mong đợi (True, 100, 50)  khớp
+ExchangeTests.cpp:1120  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (True, 50, 33)  mong đợi (True, 50, 33)  khớp
+ExchangeTests.cpp:1123  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (True, 0, 0)  mong đợi (True, 0, 0)  khớp
+ExchangeTests.cpp:1126  nhóm X=100 Y=100 phí=0 PATH_PAYMENT_STRICT_RECEIVE -> (False,)  mong đợi (False,)  khớp
+ExchangeTests.cpp:1142  nhóm X=10000 Y=20000 phí=30 PATH_PAYMENT_STRICT_SEND -> (True, 10031, 10000)  mong đợi (True, 10031, 10000)  khớp
+ExchangeTests.cpp:1150  nhóm X=10000 Y=20000 phí=30 PATH_PAYMENT_STRICT_RECEIVE -> (True, 10031, 10000)  mong đợi (True, 10031, 10000)  khớp
