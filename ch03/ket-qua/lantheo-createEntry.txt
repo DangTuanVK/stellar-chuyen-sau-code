@@ -1,0 +1,25 @@
+# theo dõi stellar::createEntryWithPossibleSponsorship, lần trúng 1
+===VET stellar::createEntryWithPossibleSponsorship (lần trúng 1, luồng stellar-core)
+  #0   stellar::createEntryWithPossibleSponsorship
+         src/transactions/SponsorshipUtils.cpp:756
+  #1   stellar::ChangeTrustOpFrame::doApply
+         src/transactions/ChangeTrustOpFrame.cpp:283
+  #2   stellar::OperationFrame::apply
+         src/transactions/OperationFrame.cpp:166
+  #3   stellar::TransactionFrame::applyOperations
+         src/transactions/TransactionFrame.cpp:2357
+  #4   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2532
+  #5   stellar::TransactionFrame::apply
+         src/transactions/TransactionFrame.cpp:2568
+  #6   stellar::LedgerManagerImpl::applySequentialPhase
+         src/ledger/LedgerManagerImpl.cpp:3099
+  #7   stellar::LedgerManagerImpl::applyTransactions
+         src/ledger/LedgerManagerImpl.cpp:2970
+  #8   stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1876
+      ... 1 khung thư viện
+  #10  operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

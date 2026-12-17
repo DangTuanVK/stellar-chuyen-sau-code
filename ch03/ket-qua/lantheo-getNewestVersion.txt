@@ -1,0 +1,37 @@
+# theo dõi stellar::LedgerTxnRoot::Impl::getNewestVersion, lần trúng 1
+===VET stellar::LedgerTxnRoot::Impl::getNewestVersion (lần trúng 1, luồng stellar-core)
+  #0   stellar::LedgerTxnRoot::Impl::getNewestVersion
+         src/ledger/LedgerTxn.cpp:3615
+  #1   stellar::LedgerTxnRoot::getNewestVersion
+         src/ledger/LedgerTxn.cpp:3607
+  #2   stellar::LedgerTxn::Impl::getNewestVersion
+         src/ledger/LedgerTxn.cpp:1738
+  #3   stellar::LedgerTxn::getNewestVersion
+         src/ledger/LedgerTxn.cpp:1727
+  #4   stellar::LedgerTxn::Impl::getNewestVersion
+         src/ledger/LedgerTxn.cpp:1738
+  #5   stellar::LedgerTxn::getNewestVersion
+         src/ledger/LedgerTxn.cpp:1727
+  #6   stellar::LedgerTxn::Impl::getNewestVersionEntryMap
+         src/ledger/LedgerTxn.cpp:1751
+  #7   stellar::LedgerTxn::Impl::load
+         src/ledger/LedgerTxn.cpp:1893
+  #8   stellar::LedgerTxn::load
+         src/ledger/LedgerTxn.cpp:1879
+  #9   stellar::loadAccount
+         src/transactions/TransactionUtils.cpp:360
+  #10  stellar::TransactionFrame::loadAccount
+         src/transactions/TransactionFrame.cpp:582
+  #11  stellar::TransactionFrame::loadSourceAccount
+         src/transactions/TransactionFrame.cpp:535
+  #12  stellar::TransactionFrame::processFeeSeqNum
+         src/transactions/TransactionFrame.cpp:1739
+  #13  stellar::LedgerManagerImpl::processFeesSeqNums
+         src/ledger/LedgerManagerImpl.cpp:2503
+  #14  stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1874
+      ... 1 khung thư viện
+  #16  operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

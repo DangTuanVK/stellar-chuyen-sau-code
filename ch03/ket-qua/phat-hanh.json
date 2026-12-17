@@ -1,0 +1,319 @@
+{
+ "baseReserve": 100000000,
+ "baseFee": 100,
+ "duong_tin_cay_moi": {
+  "so_du": 0,
+  "co": 4
+ },
+ "duong_tin_cay_sau": {
+  "so_du": 7000000000,
+  "co": 5
+ },
+ "anchorvn_co_duong_tin_cay_voi_chinh_minh": null,
+ "alice": {
+  "so_du": 9999999400,
+  "numSubEntries": 6,
+  "nghia_vu_ban": 500000000,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 0,
+  "numSponsored": 0,
+  "co": 0
+ },
+ "alice_tinh": {
+  "du_tru_toi_thieu": 800000000,
+  "kha_dung": 8699999400
+ },
+ "dave_truoc": {
+  "so_du": 200000000,
+  "numSubEntries": 0,
+  "nghia_vu_ban": 0,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 0,
+  "numSponsored": 0,
+  "co": 0
+ },
+ "dave_sau": {
+  "so_du": 200000000,
+  "numSubEntries": 0,
+  "nghia_vu_ban": 0,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 0,
+  "numSponsored": 0,
+  "co": 0
+ },
+ "eve_truoc": {
+  "so_du": 210000000,
+  "numSubEntries": 0,
+  "nghia_vu_ban": 0,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 0,
+  "numSponsored": 0,
+  "co": 0
+ },
+ "eve_sau": {
+  "so_du": 209999900,
+  "numSubEntries": 0,
+  "nghia_vu_ban": 0,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 0,
+  "numSponsored": 0,
+  "co": 0
+ },
+ "carol_sau_tai_tro": {
+  "so_du": 9999999500,
+  "numSubEntries": 0,
+  "nghia_vu_ban": 0,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 1,
+  "numSponsored": 0,
+  "co": 0
+ },
+ "bob_sau_tai_tro": {
+  "so_du": 10000000000,
+  "numSubEntries": 1,
+  "nghia_vu_ban": 0,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 0,
+  "numSponsored": 1,
+  "co": 0
+ },
+ "alice_so_du_cho_nhan": {
+  "truoc": {
+   "so_du": 9999999400,
+   "numSubEntries": 6,
+   "nghia_vu_ban": 500000000,
+   "nghia_vu_mua": 0,
+   "numSponsoring": 0,
+   "numSponsored": 0,
+   "co": 0
+  },
+  "sau": {
+   "so_du": 9899999300,
+   "numSubEntries": 6,
+   "nghia_vu_ban": 500000000,
+   "nghia_vu_mua": 0,
+   "numSponsoring": 2,
+   "numSponsored": 0,
+   "co": 0
+  }
+ },
+ "alice_sau_khi_bob_nhan": {
+  "so_du": 9899999300,
+  "numSubEntries": 6,
+  "nghia_vu_ban": 500000000,
+  "nghia_vu_mua": 0,
+  "numSponsoring": 0,
+  "numSponsored": 0,
+  "co": 0
+ },
+ "vi_tu": {
+  "closeTime_tao": 250858,
+  "absBefore_1": 10250858,
+  "absBefore_2": 60250858,
+  "nhan_tai_absBefore_1": {
+   "buoc": "Carol nhận số dư 1 tại absBefore",
+   "closeTime": 10250858,
+   "manualclose": "Manually closed ledger with sequence number 17 and closeTime 10250858",
+   "tx": "PENDING",
+   "so_cai": 17,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "CLAIM_CLAIMABLE_BALANCE_CANNOT_CLAIM"
+   ],
+   "phi_thu": 100
+  },
+  "nhan_tai_absBefore_2_tru_1": {
+   "buoc": "Carol nhận số dư 2 tại absBefore - 1",
+   "closeTime": 60250857,
+   "manualclose": "Manually closed ledger with sequence number 18 and closeTime 60250857",
+   "tx": "PENDING",
+   "so_cai": 18,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CLAIM_CLAIMABLE_BALANCE_SUCCESS"
+   ],
+   "phi_thu": 100
+  }
+ },
+ "nhat_ky": [
+  {
+   "buoc": "tạo tài khoản",
+   "hash": "7808ab04c6d20da6943b2a0d89a595e49cfe6dd9414a8d3c6e97654bdd7bc768",
+   "so_cai": 3,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS"
+   ],
+   "phi_thu": 600
+  },
+  {
+   "buoc": "AnchorVN đặt cờ",
+   "hash": "fde9d2eae72c43a1fc5e52ade98d8319c7ac7a667f7a8fd4d5b71591f7d18ff4",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "SET_OPTIONS_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice mở đường tin cậy VND",
+   "hash": "f0ec4a8b1382f92ec204b05eff3c340e87437e99de429521bda274629d5c428b",
+   "so_cai": 5,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CHANGE_TRUST_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "AnchorVN trả 1000 VND (chưa cấp quyền)",
+   "hash": "e4cbe10781727f335cf31c3e8b639c1b6aa06115e0e0a9847df9dcab0c3c7726",
+   "so_cai": 6,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "PAYMENT_NOT_AUTHORIZED"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "AnchorVN cấp quyền",
+   "hash": "3f13893be96cede25a5a1f933091e0e184047ed331599da5d210ffa2571fc14a",
+   "so_cai": 7,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "SET_TRUST_LINE_FLAGS_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "AnchorVN trả 1000 VND",
+   "hash": "25de1d20e834ca100e5cf1c0a005026554683e18ccef1d2476aa7783f1462cbf",
+   "so_cai": 8,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "AnchorVN thu hồi 300 VND",
+   "hash": "050908b6195c2f1e336c46c95f3364f8b5ab760a3fbb5f259fde1173c634d0c2",
+   "so_cai": 9,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CLAWBACK_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice: 2 đường tin cậy, 1 lệnh, 2 người ký",
+   "hash": "9c64ead74f3451ccd0fa37fd4ad1fb9e8c86ca9ca37616a9658c89723492ab76",
+   "so_cai": 10,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CHANGE_TRUST_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "MANAGE_SELL_OFFER_SUCCESS",
+    "SET_OPTIONS_SUCCESS",
+    "SET_OPTIONS_SUCCESS"
+   ],
+   "phi_thu": 500
+  },
+  {
+   "buoc": "Dave thêm mục dữ liệu",
+   "ma": "txINSUFFICIENT_BALANCE",
+   "vao_so_cai": false
+  },
+  {
+   "buoc": "Eve thêm mục dữ liệu",
+   "hash": "a17bec3b9c739dbc922b95efb4dfebb8a531fcd3f0488346078e06feee05f79c",
+   "so_cai": 11,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "MANAGE_DATA_LOW_RESERVE"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol tài trợ đường tin cậy của Bob",
+   "hash": "441e77c16a87f2fc10a1f86ff0275c91c5fbeefb621e42b0e7fa110c4e4aadc0",
+   "so_cai": 12,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "BEGIN_SPONSORING_FUTURE_RESERVES_SUCCESS",
+    "CHANGE_TRUST_SUCCESS",
+    "END_SPONSORING_FUTURE_RESERVES_SUCCESS"
+   ],
+   "phi_thu": 300
+  },
+  {
+   "buoc": "quên END_SPONSORING",
+   "hash": "7bef2bf1e4593af7230daebd1fb27524f24b251ac62a654b2e86d34358f93ff8",
+   "so_cai": 13,
+   "ma": "txBAD_SPONSORSHIP",
+   "thao_tac": [],
+   "phi_thu": 200
+  },
+  {
+   "buoc": "Alice tạo số dư chờ nhận",
+   "hash": "bb7167c97fc37e933eabbdb064e35c21c2eb2845acf49dbbe753a8900c807995",
+   "so_cai": 14,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CREATE_CLAIMABLE_BALANCE_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Bob nhận số dư chờ nhận",
+   "hash": "8e2f1611f1e0db5347824fef8eeeb3c333aab92a1644b1b94846d435f42a32d8",
+   "so_cai": 15,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CLAIM_CLAIMABLE_BALANCE_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Alice tạo hai số dư cho Carol (trước 10^7 và 6 x 10^7 giây)",
+   "hash": "ca14d8633f36379dd2825ada9045ab5f5525868d0bcde6ed780579267f57ea72",
+   "so_cai": 16,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CREATE_CLAIMABLE_BALANCE_SUCCESS",
+    "CREATE_CLAIMABLE_BALANCE_SUCCESS"
+   ],
+   "phi_thu": 200
+  },
+  {
+   "buoc": "Carol nhận số dư 1 tại absBefore",
+   "closeTime": 10250858,
+   "manualclose": "Manually closed ledger with sequence number 17 and closeTime 10250858",
+   "tx": "PENDING",
+   "so_cai": 17,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "CLAIM_CLAIMABLE_BALANCE_CANNOT_CLAIM"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "Carol nhận số dư 2 tại absBefore - 1",
+   "closeTime": 60250857,
+   "manualclose": "Manually closed ledger with sequence number 18 and closeTime 60250857",
+   "tx": "PENDING",
+   "so_cai": 18,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CLAIM_CLAIMABLE_BALANCE_SUCCESS"
+   ],
+   "phi_thu": 100
+  }
+ ]
+}

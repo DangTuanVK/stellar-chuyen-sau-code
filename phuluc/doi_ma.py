@@ -11,13 +11,25 @@ import re
 import sys
 
 
+def camel(raw):
+    """Tên CamelCase không có ký tự ngắt: \\texttt kèm \\allowbreak ở ranh giới chữ thường--hoa."""
+    return "\\texttt{" + re.sub(r"(?<=[a-z0-9])(?=[A-Z])", r"\\allowbreak ", raw) + "}"
+
+
 def doi(m):
     raw = m.group(1).replace("\\_", "_").replace("\\&", "&")
     if any(c in raw for c in " \\{}$%#~^"):
         return m.group(0)
     if len(raw) < 14 and not any(c in raw for c in "_/:"):
         return m.group(0)
+    if re.fullmatch(r"[A-Za-z0-9]+", raw):
+        return camel(raw)
     return "\\ma{" + raw + "}"
+
+
+def doi_ma_camel(m):
+    raw = m.group(1)
+    return camel(raw) if re.fullmatch(r"[A-Za-z0-9]{14,}", raw) else m.group(0)
 
 
 def vung_cam(van):
@@ -60,8 +72,11 @@ def xu_ly(van):
     vung = vung_cam(van)
     def ngoai(i):
         return not any(a <= i < b for a, b in vung)
-    return re.sub(r"\\texttt\{([^{}]*)\}",
-                  lambda m: doi(m) if ngoai(m.start()) else m.group(0), van)
+    van = re.sub(r"\\texttt\{([^{}]*)\}",
+                 lambda m: doi(m) if ngoai(m.start()) else m.group(0), van)
+    vung = vung_cam(van)
+    return re.sub(r"\\ma\{([^{}]*)\}",
+                  lambda m: doi_ma_camel(m) if ngoai(m.start()) else m.group(0), van)
 
 
 if __name__ == "__main__":

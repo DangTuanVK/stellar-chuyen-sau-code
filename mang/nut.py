@@ -121,7 +121,10 @@ def cfg_nut(ten, http_port, peer_port, query_port, doc_lap, manual_close=False,
         # Cổng truy vấn (/getledgerentryraw) chỉ được bật trên nút độc lập hoặc nút
         # không xác thực; nút xác thực trong mạng thật bị từ chối khi khởi động.
         d.insert(4, "HTTP_QUERY_PORT=%d" % query_port)
-        d += ["RUN_STANDALONE=true", "UNSAFE_QUORUM=true", "FAILURE_SAFETY=0"]
+        d += ["RUN_STANDALONE=true", "UNSAFE_QUORUM=true", "FAILURE_SAFETY=0",
+              # Luồng siêu dữ liệu đóng sổ cái (kết quả từng giao dịch, thao tác); chỉ
+              # được bật khi nút không phải trình xác thực nối mạng. Đọc bằng meta.py.
+              'METADATA_OUTPUT_STREAM="meta.xdr"']
         if manual_close:
             # Bộ hẹn giờ đòi giao dịch (TxDemandsManager) lặp mỗi 200 ms làm đồng hồ ảo
             # dừng ở phần lẻ của giây; manualclose không kèm closeTime khi đó vấp
