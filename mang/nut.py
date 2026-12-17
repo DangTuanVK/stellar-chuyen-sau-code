@@ -39,6 +39,7 @@ import time
 import urllib.parse
 import urllib.request
 
+from stellar_sdk import FeeBumpTransactionEnvelope, parse_transaction_envelope_from_xdr
 from stellar_sdk import Keypair, TransactionEnvelope, xdr
 
 PASSPHRASE = "Standalone Network ; February 2017"
@@ -366,8 +367,11 @@ def gui_tx(cong, cong_query, blob, han=60, dong_thu_cong=False):
 
     dong_thu_cong=True: nút chạy MANUAL_CLOSE, nên tự đóng một sổ cái sau khi gửi.
     """
-    env = TransactionEnvelope.from_xdr(blob, PASSPHRASE)
+    env = parse_transaction_envelope_from_xdr(blob, PASSPHRASE)
     tx = env.transaction
+    if isinstance(env, FeeBumpTransactionEnvelope):
+        # Phí nâng: số thứ tự và tài khoản nguồn lấy từ giao dịch bên trong.
+        tx = tx.inner_transaction_envelope.transaction
     nguon = tx.source.account_id
     kq = {"hash": env.hash_hex(), "nguon": nguon, "seq": tx.sequence}
     t0 = time.time()
@@ -375,7 +379,14 @@ def gui_tx(cong, cong_query, blob, han=60, dong_thu_cong=False):
     kq["tx"] = tl
     if tl.get("status") != "PENDING":
         if "error" in tl:
-            kq["loi"] = xdr.TransactionResult.from_xdr(tl["error"]).result.code.name
+            tr = xdr.TransactionResult.from_xdr(tl["error"])
+            kq["loi"] = tr.result.code.name
+            kq["fee_charged_bao_loi"] = tr.fee_charged.int64
+            if tr.result.results:
+                kq["thao_tac_loi"] = [o.code.name if o.tr is None else
+                                      next(getattr(o.tr, k).code.name for k in vars(o.tr)
+                                           if k != "type" and getattr(o.tr, k) is not None)
+                                      for o in tr.result.results]
         return kq
     if dong_thu_cong:
         kq["manualclose"] = dong_tay(cong)[0]

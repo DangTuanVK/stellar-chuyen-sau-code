@@ -29,6 +29,10 @@ CHECK = "--kiem" in sys.argv
 # Ví dụ:
 #     (8, "void\nBallotProtocol::bumpToBallot("): [("core", "src/scp/BallotProtocol.cpp", "BallotProtocol::bumpToBallot(", -1)],
 TAY = {
+    # Dòng đầu (if ... V_10) trùng với processSeqNum ở phía trên cùng tệp.
+    (4, "in older versions, the account's sequence number is updated when"): [
+        ("core", "src/transactions/TransactionFrame.cpp",
+         "in older versions, the account's sequence number is updated when", 0)],
 }
 da_dung = set()
 DU_PHONG = ("proto", "docs")  # kho tài liệu: chỉ dò khi các kho mã không khớp đủ

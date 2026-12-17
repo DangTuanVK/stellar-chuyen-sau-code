@@ -1,0 +1,367 @@
+{
+ "ba_thao_tac": {
+  "ket_qua": {
+   "buoc": "ba thao tác, thao tác 2 thiếu số dư",
+   "hash": "ea1c1db4338bd3a1855dada415c6d69777b13fde3341d5210585686ebae9b315",
+   "so_cai": 4,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "PAYMENT_SUCCESS",
+    "PAYMENT_UNDERFUNDED",
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 300
+  },
+  "truoc": {
+   "alice": {
+    "so_du": 10000000000,
+    "seq": 12884901888,
+    "numSubEntries": 0,
+    "nghia_vu_ban": 0,
+    "numSponsoring": 0,
+    "numSponsored": 0,
+    "seqLedger": null,
+    "so_cai_doc": 3
+   },
+   "bob": {
+    "so_du": 10000000000,
+    "seq": 12884901888,
+    "numSubEntries": 0,
+    "nghia_vu_ban": 0,
+    "numSponsoring": 0,
+    "numSponsored": 0,
+    "seqLedger": null,
+    "so_cai_doc": 3
+   }
+  },
+  "sau": {
+   "alice": {
+    "so_du": 9999999700,
+    "seq": 12884901889,
+    "numSubEntries": 0,
+    "nghia_vu_ban": 0,
+    "numSponsoring": 0,
+    "numSponsored": 0,
+    "seqLedger": 4,
+    "so_cai_doc": 4
+   },
+   "bob": {
+    "so_du": 10000000000,
+    "seq": 12884901888,
+    "numSubEntries": 0,
+    "nghia_vu_ban": 0,
+    "numSponsoring": 0,
+    "numSponsored": 0,
+    "seqLedger": null,
+    "so_cai_doc": 4
+   }
+  }
+ },
+ "gia_thau": {
+  "ket_qua": {
+   "buoc": "fee = 1000, ba thao tác",
+   "hash": "ac6e0ca336ce28f6c0c61cce83c76e4990ed3f4a83eb7f5c784575eb6c449d22",
+   "so_cai": 5,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 300
+  },
+  "so_du_giam": 30000300
+ },
+ "bi_loai": {
+  "seq_nhay_5": {
+   "buoc": "số thứ tự nhảy 5",
+   "ma": "txBAD_SEQ",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  "maxTime_1": {
+   "buoc": "maxTime = 1",
+   "ma": "txTOO_LATE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  "phi_50": {
+   "buoc": "phí 50 cho một thao tác",
+   "ma": "txINSUFFICIENT_FEE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  "chu_ky_thua": {
+   "buoc": "thêm chữ ký của Bob",
+   "ma": "txBAD_AUTH_EXTRA",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  "sai_nguoi_ky": {
+   "buoc": "chỉ Bob ký",
+   "ma": "txBAD_AUTH",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  "seq_sau": 12884901890,
+  "seq_truoc": 12884901890
+ },
+ "phi_nang": {
+  "phi_1333": {
+   "buoc": "phí nâng 1333",
+   "ma": "txINSUFFICIENT_FEE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 1334,
+   "thao_tac_loi": null
+  },
+  "phi_1334": {
+   "buoc": "phí nâng 1334",
+   "hash": "b50783034d39ff667c040683f73efe5c7212f11074800575e038a78c6e6798cb",
+   "so_cai": 6,
+   "ma": "txFEE_BUMP_INNER_SUCCESS",
+   "thao_tac": [],
+   "phi_thu": 400
+  },
+  "trong_0_ngoai_199": {
+   "buoc": "trong phí 0, ngoài 199",
+   "ma": "txINSUFFICIENT_FEE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 200,
+   "thao_tac_loi": null
+  },
+  "trong_0_ngoai_200": {
+   "buoc": "trong phí 0, ngoài 200",
+   "hash": "a5f607bdfe837259c5638acbb7db5f88dcad0d09cdb7056182bf7c2cf29f992c",
+   "so_cai": 7,
+   "ma": "txFEE_BUMP_INNER_SUCCESS",
+   "thao_tac": [],
+   "phi_thu": 200
+  }
+ },
+ "inflation": {
+  "buoc": "INFLATION",
+  "ma": "txFAILED",
+  "vao_so_cai": false,
+  "fee_charged_bao_loi": 100,
+  "thao_tac_loi": [
+   "opNOT_SUPPORTED"
+  ]
+ },
+ "min_seq_ledger_gap": {
+  "seqLedger": 8,
+  "so_cai_hien_tai": 8,
+  "ngay_sau": {
+   "buoc": "minSeqLedgerGap = 3, ngay sau",
+   "ma": "txBAD_MIN_SEQ_AGE_OR_GAP",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  "so_cai_khi_gui_lai": 11,
+  "sau_3_so_cai": {
+   "buoc": "minSeqLedgerGap = 3, sau 3 sổ cái",
+   "hash": "a544ee50bc0db5f2ecc231cb026da9b045bdb7bf749af253ce7d61fcff03b4f6",
+   "so_cai": 12,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  }
+ },
+ "min_seq_num": {
+  "seq_tai_khoan": 12884901894,
+  "seq_giao_dich": 12884901899,
+  "ket_qua": {
+   "buoc": "minSeqNum = seq hiện tại, nhảy 5",
+   "hash": "8787ef429aa74556d7034ee22d242ec6dee107fe72e5573a5d0fc07db1ef071c",
+   "so_cai": 13,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  "seq_sau": 12884901899
+ },
+ "hang_doi": {
+  "giao_dich_goc": {
+   "status": "PENDING"
+  },
+  "giao_dich_thu_hai": {
+   "status": "TRY_AGAIN_LATER"
+  },
+  "phi_nang_1999": {
+   "status": "ERROR",
+   "ma": "txINSUFFICIENT_FEE",
+   "fee_charged_bao_loi": 2000
+  },
+  "phi_nang_2000": {
+   "status": "PENDING"
+  },
+  "goc_trong_so_cai": null,
+  "phi_nang_trong_so_cai": {
+   "so_cai": 14,
+   "ma": "txFEE_BUMP_INNER_SUCCESS",
+   "thao_tac": [],
+   "phi_thu": 200
+  },
+  "carol_tra": 200,
+  "seq_alice_sau": 12884901900,
+  "seq_alice_truoc": 12884901899
+ },
+ "nhat_ky": [
+  {
+   "buoc": "tạo tài khoản",
+   "hash": "4f7d5ecdd7ccf1cfd4b5015fba9738483313cf4f108c05079d87f2512a369a5b",
+   "so_cai": 3,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS",
+    "CREATE_ACCOUNT_SUCCESS"
+   ],
+   "phi_thu": 300
+  },
+  {
+   "buoc": "ba thao tác, thao tác 2 thiếu số dư",
+   "hash": "ea1c1db4338bd3a1855dada415c6d69777b13fde3341d5210585686ebae9b315",
+   "so_cai": 4,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "PAYMENT_SUCCESS",
+    "PAYMENT_UNDERFUNDED",
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 300
+  },
+  {
+   "buoc": "fee = 1000, ba thao tác",
+   "hash": "ac6e0ca336ce28f6c0c61cce83c76e4990ed3f4a83eb7f5c784575eb6c449d22",
+   "so_cai": 5,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS",
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 300
+  },
+  {
+   "buoc": "số thứ tự nhảy 5",
+   "ma": "txBAD_SEQ",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "maxTime = 1",
+   "ma": "txTOO_LATE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "phí 50 cho một thao tác",
+   "ma": "txINSUFFICIENT_FEE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "thêm chữ ký của Bob",
+   "ma": "txBAD_AUTH_EXTRA",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "chỉ Bob ký",
+   "ma": "txBAD_AUTH",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "phí nâng 1333",
+   "ma": "txINSUFFICIENT_FEE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 1334,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "phí nâng 1334",
+   "hash": "b50783034d39ff667c040683f73efe5c7212f11074800575e038a78c6e6798cb",
+   "so_cai": 6,
+   "ma": "txFEE_BUMP_INNER_SUCCESS",
+   "thao_tac": [],
+   "phi_thu": 400
+  },
+  {
+   "buoc": "trong phí 0, ngoài 199",
+   "ma": "txINSUFFICIENT_FEE",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 200,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "trong phí 0, ngoài 200",
+   "hash": "a5f607bdfe837259c5638acbb7db5f88dcad0d09cdb7056182bf7c2cf29f992c",
+   "so_cai": 7,
+   "ma": "txFEE_BUMP_INNER_SUCCESS",
+   "thao_tac": [],
+   "phi_thu": 200
+  },
+  {
+   "buoc": "INFLATION",
+   "ma": "txFAILED",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": [
+    "opNOT_SUPPORTED"
+   ]
+  },
+  {
+   "buoc": "giao dịch thường",
+   "hash": "01ab02afb5fdcf687aa6f0eb41472ff495bb2e96d6b386544b477f8eb53bcb4a",
+   "so_cai": 8,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "minSeqLedgerGap = 3, ngay sau",
+   "ma": "txBAD_MIN_SEQ_AGE_OR_GAP",
+   "vao_so_cai": false,
+   "fee_charged_bao_loi": 100,
+   "thao_tac_loi": null
+  },
+  {
+   "buoc": "minSeqLedgerGap = 3, sau 3 sổ cái",
+   "hash": "a544ee50bc0db5f2ecc231cb026da9b045bdb7bf749af253ce7d61fcff03b4f6",
+   "so_cai": 12,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "buoc": "minSeqNum = seq hiện tại, nhảy 5",
+   "hash": "8787ef429aa74556d7034ee22d242ec6dee107fe72e5573a5d0fc07db1ef071c",
+   "so_cai": 13,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  }
+ ]
+}
