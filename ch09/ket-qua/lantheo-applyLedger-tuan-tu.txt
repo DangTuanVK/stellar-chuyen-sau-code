@@ -1,0 +1,133 @@
+# theo dõi stellar::LedgerManagerImpl::applyLedger, lần trúng 1
+===VET stellar::LedgerManagerImpl::applyLedger (lần trúng 1, luồng stellar-core)
+  #0   stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1655
+  #1   stellar::LedgerApplyManagerImpl::tryApplyBufferedLedgers
+         src/catchup/LedgerApplyManagerImpl.cpp:543
+  #2   stellar::LedgerApplyManagerImpl::processLedger
+         src/catchup/LedgerApplyManagerImpl.cpp:158
+  #3   stellar::LedgerManagerImpl::valueExternalized
+         src/ledger/LedgerManagerImpl.cpp:1274
+  #4   stellar::HerderImpl::processExternalized
+         src/herder/HerderImpl.cpp:394
+  #5   stellar::HerderImpl::valueExternalized
+         src/herder/HerderImpl.cpp:511
+  #6   stellar::HerderSCPDriver::valueExternalized
+         src/herder/HerderSCPDriver.cpp:1279
+  #7   stellar::BallotProtocol::setConfirmCommit
+         src/scp/BallotProtocol.cpp:1690
+  #8   stellar::BallotProtocol::attemptConfirmCommit
+         src/scp/BallotProtocol.cpp:1664
+  #9   stellar::BallotProtocol::advanceSlot
+         src/scp/BallotProtocol.cpp:2054
+  #10  stellar::BallotProtocol::processEnvelope
+         src/scp/BallotProtocol.cpp:250
+  #11  stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:180
+  #12  stellar::BallotProtocol::emitCurrentStateStatement
+         src/scp/BallotProtocol.cpp:710
+  #13  stellar::BallotProtocol::setAcceptPrepared
+         src/scp/BallotProtocol.cpp:1009
+  #14  stellar::BallotProtocol::attemptAcceptPrepared
+         src/scp/BallotProtocol.cpp:972
+  #15  stellar::BallotProtocol::advanceSlot
+         src/scp/BallotProtocol.cpp:2048
+  #16  stellar::BallotProtocol::processEnvelope
+         src/scp/BallotProtocol.cpp:250
+  #17  stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:180
+  #18  stellar::BallotProtocol::emitCurrentStateStatement
+         src/scp/BallotProtocol.cpp:710
+  #19  stellar::BallotProtocol::setAcceptCommit
+         src/scp/BallotProtocol.cpp:1509
+  #20  stellar::BallotProtocol::attemptAcceptCommit
+         src/scp/BallotProtocol.cpp:1430
+  #21  stellar::BallotProtocol::advanceSlot
+         src/scp/BallotProtocol.cpp:2052
+  #22  stellar::BallotProtocol::processEnvelope
+         src/scp/BallotProtocol.cpp:250
+  #23  stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:180
+  #24  stellar::BallotProtocol::emitCurrentStateStatement
+         src/scp/BallotProtocol.cpp:710
+  #25  stellar::BallotProtocol::setConfirmPrepared
+         src/scp/BallotProtocol.cpp:1217
+  #26  stellar::BallotProtocol::attemptConfirmPrepared
+         src/scp/BallotProtocol.cpp:1097
+  #27  stellar::BallotProtocol::advanceSlot
+         src/scp/BallotProtocol.cpp:2050
+  #28  stellar::BallotProtocol::processEnvelope
+         src/scp/BallotProtocol.cpp:250
+  #29  stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:180
+  #30  stellar::BallotProtocol::emitCurrentStateStatement
+         src/scp/BallotProtocol.cpp:710
+  #31  stellar::BallotProtocol::setAcceptPrepared
+         src/scp/BallotProtocol.cpp:1009
+  #32  stellar::BallotProtocol::attemptAcceptPrepared
+         src/scp/BallotProtocol.cpp:972
+  #33  stellar::BallotProtocol::advanceSlot
+         src/scp/BallotProtocol.cpp:2048
+  #34  stellar::BallotProtocol::processEnvelope
+         src/scp/BallotProtocol.cpp:250
+  #35  stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:180
+  #36  stellar::BallotProtocol::emitCurrentStateStatement
+         src/scp/BallotProtocol.cpp:710
+  #37  stellar::BallotProtocol::bumpState
+         src/scp/BallotProtocol.cpp:475
+  #38  stellar::NominationProtocol::processEnvelope
+         src/scp/NominationProtocol.cpp:522
+  #39  stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:176
+  #40  stellar::NominationProtocol::emitNomination
+         src/scp/NominationProtocol.cpp:170
+  #41  stellar::NominationProtocol::processEnvelope
+         src/scp/NominationProtocol.cpp:511
+  #42  stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:176
+  #43  stellar::NominationProtocol::emitNomination
+         src/scp/NominationProtocol.cpp:170
+  #44  stellar::NominationProtocol::nominate
+         src/scp/NominationProtocol.cpp:706
+  #45  stellar::Slot::nominate
+         src/scp/Slot.cpp:230
+  #46  stellar::SCP::nominate
+         src/scp/SCP.cpp:41
+  #47  stellar::HerderSCPDriver::nominate
+         src/herder/HerderSCPDriver.cpp:1357
+  #48  stellar::HerderImpl::triggerNextLedger
+         src/herder/HerderImpl.cpp:1865
+  #49  stellar::ApplicationImpl::manualClose[abi:cxx11](std::optional<unsigned int> const&, std::optional<unsigned long> const&)
+         src/main/ApplicationImpl.cpp:1004
+  #50  stellar::CommandHandler::manualClose
+         src/main/CommandHandler.cpp:356
+      ... 1 khung thư viện
+  #52  stellar::CommandHandler::safeRouter
+         src/main/CommandHandler.cpp:199
+      ... 8 khung thư viện
+  #61  http::server::server::handle_request
+         lib/http/server.cpp:127
+  #62  operator()
+         lib/http/connection.cpp:67
+      ... 10 khung thư viện
+  #73  crankStep
+         src/util/Timer.cpp:349
+  #74  stellar::VirtualClock::crank
+         src/util/Timer.cpp:391
+  #75  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #76  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #78  runWithHelp
+         src/main/CommandLine.cpp:473
+  #79  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #81  run
+         src/main/CommandLine.cpp:525
+  #82  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET

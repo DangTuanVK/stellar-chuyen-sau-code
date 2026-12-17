@@ -1,0 +1,25 @@
+# theo dõi stellar::LedgerManagerImpl::applyThread, lần trúng 1
+===VET stellar::LedgerManagerImpl::applyThread (lần trúng 1, luồng stellar-core)
+      ... 2 khung thư viện
+  #2   stellar::LedgerManagerImpl::applyThread
+         src/ledger/LedgerManagerImpl.cpp:2632
+  #3   operator()
+         src/ledger/LedgerManagerImpl.cpp:2703
+      ... 4 khung thư viện
+  #8   stellar::BatchExecutor::executeBatch<std::unique_ptr<stellar::ThreadParallelApplyLedgerState, std::default_delete<stellar::ThreadParallelApplyLedgerState> > >
+         src/util/BatchExecutor.h:159
+  #9   stellar::LedgerManagerImpl::applySorobanStageClustersInParallel
+         src/ledger/LedgerManagerImpl.cpp:2709
+  #10  stellar::LedgerManagerImpl::applySorobanStage
+         src/ledger/LedgerManagerImpl.cpp:2769
+  #11  stellar::LedgerManagerImpl::applySorobanStages
+         src/ledger/LedgerManagerImpl.cpp:2815
+  #12  stellar::LedgerManagerImpl::applyTransactions
+         src/ledger/LedgerManagerImpl.cpp:2952
+  #13  stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1876
+      ... 1 khung thư viện
+  #15  operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

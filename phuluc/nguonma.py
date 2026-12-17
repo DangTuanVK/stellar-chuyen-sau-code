@@ -56,6 +56,13 @@ TAY = {
     (8, "throwIfValueInvalidForConfirmCommit(c.value);"): [
         ("core", "src/scp/BallotProtocol.cpp",
          "BallotProtocol::setConfirmCommit(SCPBallot const& c, SCPBallot const& h)", -21)],
+    # Dòng đầu "for (auto const& stage : stages)" trùng với vòng kiểm số cụm ở phía trên.
+    (9, "UnorderedSet<LedgerKey> stageReadOnlyKeys;"): [
+        ("core", "src/herder/TxSetFrame.cpp", "UnorderedSet<LedgerKey> stageReadOnlyKeys;", -2)],
+    # Khối chỉ gồm chú thích (tám bước cam kết).
+    (9, "// 1. Queue any history-checkpoint, _within_ the current"): [
+        ("core", "src/ledger/LedgerManagerImpl.cpp",
+         "// 1. Queue any history-checkpoint, _within_ the current", 0)],
 }
 da_dung = set()
 DU_PHONG = ("proto", "docs")  # kho tài liệu: chỉ dò khi các kho mã không khớp đủ

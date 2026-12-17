@@ -1,0 +1,25 @@
+== VD-A: lệnh tuần tự (triệu lệnh)
+giai đoạn 1: cụm [[30, 20], [50], [10, 10]] -> tổng theo cụm [50, 50, 20] -> max 50
+giai đoạn 2: cụm [[60], [15, 25]] -> tổng theo cụm [60, 40] -> max 60
+lệnh tuần tự = 110 ; tổng thô = 220
+ledgerMaxInstructions = 100 triệu -> bị từ chối
+ledgerMaxInstructions = 110 triệu -> hợp lệ
+xếp lại [[[30, 20], [50], [10, 10], [60]], [[15, 25]]] -> lệnh tuần tự 100, số cụm giai đoạn 1 = 4
+== VD-B: ParallelPartitionConfig, L = 100 000 000, C = 8
+S = 1: lệnh/cụm = 100000000; lệnh/giai đoạn = 800000000
+S = 2: lệnh/cụm = 50000000; lệnh/giai đoạn = 400000000
+S = 3: lệnh/cụm = 33333333; lệnh/giai đoạn = 266666664
+S = 4: lệnh/cụm = 25000000; lệnh/giai đoạn = 200000000
+== VD-C: thứ tự áp dụng XOR (băm 1 byte)
+A: băm 3c, XOR 6b -> 57
+B: băm a1, XOR 6b -> ca
+C: băm 5f, XOR 6b -> 34
+D: băm 90, XOR 6b -> fb
+thứ tự XOR: C, A, B, D
+thứ tự băm thuần: A, C, D, B
+== VD-D: thời điểm đóng (CAP-88)
+giao thức 29: LCL 1700000000000 ms, đồng hồ 1700000000850 ms -> closeTimeMs 1700000001000, closeTime 1700000001 s, closeTimeOffset 1 s
+giao thức 29: LCL 1700000000000 ms, đồng hồ 1700000001250 ms -> closeTimeMs 1700000001000, closeTime 1700000001 s, closeTimeOffset 1 s
+giao thức 30: LCL 1700000000900 ms, đồng hồ 1700000000850 ms -> closeTimeMs 1700000000901, closeTime 1700000000 s, closeTimeOffset 0 s
+giao thức 30: LCL 1700000000900 ms, đồng hồ 1700000001250 ms -> closeTimeMs 1700000001250, closeTime 1700000001 s, closeTimeOffset 1 s
+ba sổ cái: ['1700000000200 ms -> 1700000000 s', '1700000000800 ms -> 1700000000 s', '1700000001300 ms -> 1700000001 s']

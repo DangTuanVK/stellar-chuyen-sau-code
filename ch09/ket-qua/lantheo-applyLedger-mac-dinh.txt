@@ -1,0 +1,9 @@
+# theo dõi stellar::LedgerManagerImpl::applyLedger, lần trúng 1
+===VET stellar::LedgerManagerImpl::applyLedger (lần trúng 1, luồng stellar-core)
+  #0   stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1655
+      ... 1 khung thư viện
+  #2   operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

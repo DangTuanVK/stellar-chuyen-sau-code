@@ -1,0 +1,122 @@
+[
+ {
+  "so_cai": 2,
+  "loai_gia_tri": "SIGNED",
+  "nut_de_xuat": "B",
+  "closeTimeMs": 1797508868000,
+  "closeTime": 1797508868,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 12,
+  "got_luc": "2026-12-17T19:01:19.710"
+ },
+ {
+  "so_cai": 3,
+  "loai_gia_tri": "SIGNED",
+  "nut_de_xuat": "B",
+  "closeTimeMs": 1797508875000,
+  "closeTime": 1797508875,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 1,
+  "got_luc": "2026-12-17T19:01:19.723",
+  "cach_truoc_ms": 7000
+ },
+ {
+  "so_cai": 4,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "A",
+  "closeTimeMs": 1797508880000,
+  "closeTime": 1797508880,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:01:20.004",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 5,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "C",
+  "closeTimeMs": 1797508885000,
+  "closeTime": 1797508885,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:01:26.004",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 6,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "A",
+  "closeTimeMs": 1797508890000,
+  "closeTime": 1797508890,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 1,
+  "got_luc": "2026-12-17T19:01:30.005",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 7,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "C",
+  "closeTimeMs": 1797508895000,
+  "closeTime": 1797508895,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:01:35.005",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 8,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "D",
+  "closeTimeMs": 1797508900000,
+  "closeTime": 1797508900,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:01:40.004",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 9,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "A",
+  "closeTimeMs": 1797508905000,
+  "closeTime": 1797508905,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:01:45.004",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 10,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "C",
+  "closeTimeMs": 1797508910000,
+  "closeTime": 1797508910,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:01:50.004",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 11,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "A",
+  "closeTimeMs": 1797508915000,
+  "closeTime": 1797508915,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:01:55.004",
+  "cach_truoc_ms": 5000
+ },
+ {
+  "so_cai": 12,
+  "loai_gia_tri": "SIGNED_MS",
+  "nut_de_xuat": "C",
+  "closeTimeMs": 1797508920000,
+  "closeTime": 1797508920,
+  "so_giao_dich": 0,
+  "got_den_xong_ms": 2,
+  "got_luc": "2026-12-17T19:02:00.004",
+  "cach_truoc_ms": 5000
+ }
+]

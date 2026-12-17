@@ -1,0 +1,11 @@
+# theo dõi stellar::LedgerManagerImpl::processFeesSeqNums, lần trúng 1
+===VET stellar::LedgerManagerImpl::processFeesSeqNums (lần trúng 1, luồng stellar-core)
+  #0   stellar::LedgerManagerImpl::processFeesSeqNums
+         src/ledger/LedgerManagerImpl.cpp:2469
+  #1   stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1874
+      ... 1 khung thư viện
+  #3   operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

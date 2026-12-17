@@ -1,0 +1,445 @@
+{
+ "wasm_byte": 620,
+ "tao": {
+  "buoc": "tạo tài khoản",
+  "hash": "a749263a1c330d148c956ce0818a173d15ead77e2c704812c8b31541f37dfcda",
+  "so_cai": 3,
+  "ma": "txSUCCESS",
+  "thao_tac": [
+   "CREATE_ACCOUNT_SUCCESS",
+   "CREATE_ACCOUNT_SUCCESS",
+   "CREATE_ACCOUNT_SUCCESS",
+   "CREATE_ACCOUNT_SUCCESS"
+  ],
+  "phi_thu": 400
+ },
+ "gui": [
+  {
+   "ten": "thanh toán 1",
+   "hash": "a849cce2fb410b07fa86daae79478eacbcf24f9e67f270c22de6c7723af5931d",
+   "trang_thai": "PENDING",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "ten": "thanh toán 2",
+   "hash": "ff8eb534c1c9d2d22fda1099515982246b1cbfa57c56f1ba5be633c5a1ca8e05",
+   "trang_thai": "PENDING",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "ten": "thanh toán 3",
+   "hash": "563df6e5bd5d91ba04ffdbfb0ef50bcac098e49661f1eaa83d4b4616ec471d3c",
+   "trang_thai": "PENDING",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "ten": "thanh toán 4",
+   "hash": "e90d16dff38dc514159f91b5c8bea8f6bf04416bb701ac41322ff59729ab9d0a",
+   "trang_thai": "PENDING",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100
+  },
+  {
+   "ten": "tải hợp đồng",
+   "hash": "6bbda5904c0e680dc1863dafc9581bcccd4a2930b3c3001b625ed018cda38236",
+   "trang_thai": "PENDING",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 103485
+  }
+ ],
+ "dong_chinh": "Manually closed ledger with sequence number 4 and closeTime 227982",
+ "dong_rong": "Manually closed ledger with sequence number 5 and closeTime 228299",
+ "so_cai": [
+  {
+   "meta_v": 2,
+   "header": {
+    "ledgerSeq": 3,
+    "ledgerVersion": 30,
+    "previousLedgerHash": "eb77fbcd71e8720d4a911c20441785fde0914dfb08333bc35a2e30b7a2571446",
+    "txSetHash": "785fa03157492c51ac4d2715072c7d3c63a6fa6873f1790687ac4abf337950ff",
+    "closeTime": 225053,
+    "loai_gia_tri": "STELLAR_VALUE_SIGNED_MS",
+    "closeTimeMs": 225053000,
+    "so_nang_cap": 0,
+    "txSetResultHash": "da8afc7a34944150bf7f9dcf762be99b4c57c796535b0285279183b1e27a485f",
+    "bucketListHash": "0cc7bf3411abe6e518042490fd2dc19ea4957c54a53595b083520177f5fb429a",
+    "feePool": 400,
+    "totalCoins": 1000000000000000000,
+    "baseFee": 100,
+    "skipList": [
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   },
+   "ledger_hash": "dce6b8005d04eb60227d8034f2b066961edfbb35f323370fc27e77daccadc274",
+   "so_giao_dich": 1
+  },
+  {
+   "meta_v": 2,
+   "header": {
+    "ledgerSeq": 4,
+    "ledgerVersion": 30,
+    "previousLedgerHash": "dce6b8005d04eb60227d8034f2b066961edfbb35f323370fc27e77daccadc274",
+    "txSetHash": "f361337a6093bf50587ff6deffed3a960bc1acd013912d841559d08a2393540f",
+    "closeTime": 227982,
+    "loai_gia_tri": "STELLAR_VALUE_SIGNED_MS",
+    "closeTimeMs": 227982000,
+    "so_nang_cap": 0,
+    "txSetResultHash": "b64caa6ad2f5a5a1a2d58c4d7618302fd7afe10728dead1c7ec51f0f021f1997",
+    "bucketListHash": "0ee21b51cc7a319ef274f2478d379818a516aea6cc12f101081f05e1f290f0da",
+    "feePool": 104285,
+    "totalCoins": 1000000000000000000,
+    "baseFee": 100,
+    "skipList": [
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   },
+   "ledger_hash": "2e34f449cfd0abfeaa399f5f8ee30a1044862c9960c19ee71080f1a4ccfe8b91",
+   "so_giao_dich": 5,
+   "tap": {
+    "previousLedgerHash": "dce6b8005d04eb60227d8034f2b066961edfbb35f323370fc27e77daccadc274",
+    "pha": [
+     {
+      "pha": 0,
+      "v": 0,
+      "thanh_phan": [
+       {
+        "baseFee": 100,
+        "giao_dich": [
+         "ff8eb534c1c9d2d22fda1099515982246b1cbfa57c56f1ba5be633c5a1ca8e05",
+         "a849cce2fb410b07fa86daae79478eacbcf24f9e67f270c22de6c7723af5931d",
+         "e90d16dff38dc514159f91b5c8bea8f6bf04416bb701ac41322ff59729ab9d0a",
+         "563df6e5bd5d91ba04ffdbfb0ef50bcac098e49661f1eaa83d4b4616ec471d3c"
+        ]
+       }
+      ]
+     },
+     {
+      "pha": 1,
+      "v": 1,
+      "baseFee": 100,
+      "giai_doan": [
+       [
+        [
+         "6bbda5904c0e680dc1863dafc9581bcccd4a2930b3c3001b625ed018cda38236"
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   "giao_dich": [
+    {
+     "hash": "563df6e5bd5d91ba04ffdbfb0ef50bcac098e49661f1eaa83d4b4616ec471d3c",
+     "ma": "txSUCCESS",
+     "feeCharged": 100,
+     "tru_phi": [
+      {
+       "tk": "fc51cd8e",
+       "so_du_truoc": 10000000000,
+       "so_du_sau": 9999999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901888
+      }
+     ],
+     "meta_v": 4,
+     "truoc_giao_dich": [
+      {
+       "tk": "fc51cd8e",
+       "so_du_truoc": 9999999900,
+       "so_du_sau": 9999999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901889
+      }
+     ],
+     "sau_giao_dich": [],
+     "su_kien": [],
+     "hoan_phi": []
+    },
+    {
+     "hash": "e90d16dff38dc514159f91b5c8bea8f6bf04416bb701ac41322ff59729ab9d0a",
+     "ma": "txSUCCESS",
+     "feeCharged": 100,
+     "tru_phi": [
+      {
+       "tk": "ec172b93",
+       "so_du_truoc": 10000000000,
+       "so_du_sau": 9999999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901888
+      }
+     ],
+     "meta_v": 4,
+     "truoc_giao_dich": [
+      {
+       "tk": "ec172b93",
+       "so_du_truoc": 10009999900,
+       "so_du_sau": 10009999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901889
+      }
+     ],
+     "sau_giao_dich": [],
+     "su_kien": [],
+     "hoan_phi": []
+    },
+    {
+     "hash": "a849cce2fb410b07fa86daae79478eacbcf24f9e67f270c22de6c7723af5931d",
+     "ma": "txSUCCESS",
+     "feeCharged": 100,
+     "tru_phi": [
+      {
+       "tk": "d75a9801",
+       "so_du_truoc": 10000000000,
+       "so_du_sau": 9999999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901888
+      }
+     ],
+     "meta_v": 4,
+     "truoc_giao_dich": [
+      {
+       "tk": "d75a9801",
+       "so_du_truoc": 10009999900,
+       "so_du_sau": 10009999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901889
+      }
+     ],
+     "sau_giao_dich": [],
+     "su_kien": [],
+     "hoan_phi": []
+    },
+    {
+     "hash": "ff8eb534c1c9d2d22fda1099515982246b1cbfa57c56f1ba5be633c5a1ca8e05",
+     "ma": "txSUCCESS",
+     "feeCharged": 100,
+     "tru_phi": [
+      {
+       "tk": "3d4017c3",
+       "so_du_truoc": 10000000000,
+       "so_du_sau": 9999999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901888
+      }
+     ],
+     "meta_v": 4,
+     "truoc_giao_dich": [
+      {
+       "tk": "3d4017c3",
+       "so_du_truoc": 10009999900,
+       "so_du_sau": 10009999900,
+       "seq_truoc": 12884901888,
+       "seq_sau": 12884901889
+      }
+     ],
+     "sau_giao_dich": [],
+     "su_kien": [],
+     "hoan_phi": []
+    },
+    {
+     "hash": "6bbda5904c0e680dc1863dafc9581bcccd4a2930b3c3001b625ed018cda38236",
+     "ma": "txSUCCESS",
+     "feeCharged": 103485,
+     "tru_phi": [
+      {
+       "tk": "7376fde8",
+       "so_du_truoc": 999999959999999600,
+       "so_du_sau": 999999959994999500,
+       "seq_truoc": 1,
+       "seq_sau": 1
+      }
+     ],
+     "meta_v": 4,
+     "truoc_giao_dich": [
+      {
+       "tk": "7376fde8",
+       "so_du_truoc": 999999959994999500,
+       "so_du_sau": 999999959994999500,
+       "seq_truoc": 1,
+       "seq_sau": 2
+      }
+     ],
+     "sau_giao_dich": [],
+     "su_kien": [],
+     "hoan_phi": [
+      {
+       "tk": "7376fde8",
+       "so_du_truoc": 999999959994999500,
+       "so_du_sau": 999999959999896115,
+       "seq_truoc": 2,
+       "seq_sau": 2
+      }
+     ]
+    }
+   ],
+   "thu_tu_meta": [
+    "563df6e5bd5d91ba04ffdbfb0ef50bcac098e49661f1eaa83d4b4616ec471d3c",
+    "e90d16dff38dc514159f91b5c8bea8f6bf04416bb701ac41322ff59729ab9d0a",
+    "a849cce2fb410b07fa86daae79478eacbcf24f9e67f270c22de6c7723af5931d",
+    "ff8eb534c1c9d2d22fda1099515982246b1cbfa57c56f1ba5be633c5a1ca8e05",
+    "6bbda5904c0e680dc1863dafc9581bcccd4a2930b3c3001b625ed018cda38236"
+   ],
+   "thu_tu_xor_tu_tinh": [
+    "563df6e5bd5d91ba04ffdbfb0ef50bcac098e49661f1eaa83d4b4616ec471d3c",
+    "e90d16dff38dc514159f91b5c8bea8f6bf04416bb701ac41322ff59729ab9d0a",
+    "a849cce2fb410b07fa86daae79478eacbcf24f9e67f270c22de6c7723af5931d",
+    "ff8eb534c1c9d2d22fda1099515982246b1cbfa57c56f1ba5be633c5a1ca8e05",
+    "6bbda5904c0e680dc1863dafc9581bcccd4a2930b3c3001b625ed018cda38236"
+   ],
+   "thu_tu_bam_thuan": [
+    "ff8eb534c1c9d2d22fda1099515982246b1cbfa57c56f1ba5be633c5a1ca8e05",
+    "6bbda5904c0e680dc1863dafc9581bcccd4a2930b3c3001b625ed018cda38236",
+    "a849cce2fb410b07fa86daae79478eacbcf24f9e67f270c22de6c7723af5931d",
+    "e90d16dff38dc514159f91b5c8bea8f6bf04416bb701ac41322ff59729ab9d0a",
+    "563df6e5bd5d91ba04ffdbfb0ef50bcac098e49661f1eaa83d4b4616ec471d3c"
+   ],
+   "bam_phong_bi": {
+    "563df6e5bd5d91ba04ffdbfb0ef50bcac098e49661f1eaa83d4b4616ec471d3c": "f3426dfd7c7c14035c2ad2c17c88f9660b5fc18bb97d47f565ba1b25a5473fc0",
+    "e90d16dff38dc514159f91b5c8bea8f6bf04416bb701ac41322ff59729ab9d0a": "de93eeab8faf72b82f5cfe6572af55a94b2e9a89946ab714577ceef16ef0205b",
+    "a849cce2fb410b07fa86daae79478eacbcf24f9e67f270c22de6c7723af5931d": "5c604d616eb40cac8552fff7d6d841f8cc257380cfeee517c968da8ab9067bfc",
+    "ff8eb534c1c9d2d22fda1099515982246b1cbfa57c56f1ba5be633c5a1ca8e05": "2ec6ba7461c7d0b0062cbc1473df5b9c94e02caacfbda9fd323f18c4f5cf35fa",
+    "6bbda5904c0e680dc1863dafc9581bcccd4a2930b3c3001b625ed018cda38236": "56dbb22a1d89e3693b1b425720ba69a93693dab61b927abd1dd4470cb40d7d5d"
+   },
+   "sha256_tap_xdr": "f361337a6093bf50587ff6deffed3a960bc1acd013912d841559d08a2393540f",
+   "khop_xor": true,
+   "nhat_ky": {
+    "Got consensus": "2026-12-17T19:03:19.111",
+    "applying ledger": "2026-12-17T19:03:19.111",
+    "Ledger close complete": "2026-12-17T19:03:19.113"
+   }
+  },
+  {
+   "meta_v": 2,
+   "header": {
+    "ledgerSeq": 5,
+    "ledgerVersion": 30,
+    "previousLedgerHash": "2e34f449cfd0abfeaa399f5f8ee30a1044862c9960c19ee71080f1a4ccfe8b91",
+    "txSetHash": "402ad5f5e9ee5ea85e90a1b7fcfcc7f60ffc792443bab00397e256fa03bee0d5",
+    "closeTime": 228299,
+    "loai_gia_tri": "STELLAR_VALUE_SIGNED_MS",
+    "closeTimeMs": 228299000,
+    "so_nang_cap": 0,
+    "txSetResultHash": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+    "bucketListHash": "29d4ecf1c61441ce47a9372e86ac1d455db0c78d11090404b6518cd1a86fdaa7",
+    "feePool": 104285,
+    "totalCoins": 1000000000000000000,
+    "baseFee": 100,
+    "skipList": [
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   },
+   "ledger_hash": "3bfb13c6b9669041d66d6ff6f5a8a7bc382c76ad536fd8431d93358c0b47c2b9",
+   "so_giao_dich": 0
+  },
+  {
+   "meta_v": 2,
+   "header": {
+    "ledgerSeq": 49,
+    "ledgerVersion": 30,
+    "previousLedgerHash": "85fad3713a9173a06b2f57d15ed6a3f9de65bb8fa64daab863ed538138763ab9",
+    "txSetHash": "c87d9ed1069db1acaca957ac5214a7b7fe965ba882f25203ae9c81c69419d96d",
+    "closeTime": 244139,
+    "loai_gia_tri": "STELLAR_VALUE_SIGNED_MS",
+    "closeTimeMs": 244139000,
+    "so_nang_cap": 0,
+    "txSetResultHash": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+    "bucketListHash": "c32a76608ef1923b134a65f8e546be260923b38078a139f54add273054653d2c",
+    "feePool": 104285,
+    "totalCoins": 1000000000000000000,
+    "baseFee": 100,
+    "skipList": [
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   },
+   "ledger_hash": "225da8b4609c68b9e90023826f8a89aeadde17d862834e39ee93e6c6f8add8eb",
+   "so_giao_dich": 0
+  },
+  {
+   "meta_v": 2,
+   "header": {
+    "ledgerSeq": 50,
+    "ledgerVersion": 30,
+    "previousLedgerHash": "225da8b4609c68b9e90023826f8a89aeadde17d862834e39ee93e6c6f8add8eb",
+    "txSetHash": "29bfeca324ee668c1fd91eea9394b844f24e1397d9805037c6b31bd7c54c2b8b",
+    "closeTime": 244499,
+    "loai_gia_tri": "STELLAR_VALUE_SIGNED_MS",
+    "closeTimeMs": 244499000,
+    "so_nang_cap": 0,
+    "txSetResultHash": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+    "bucketListHash": "36b3d210946bdbaaf3ab98d054c277d61ceb8dc56901471fadbcb1caf3e4aa95",
+    "feePool": 104285,
+    "totalCoins": 1000000000000000000,
+    "baseFee": 100,
+    "skipList": [
+     "36b3d210946bdbaaf3ab98d054c277d61ceb8dc56901471fadbcb1caf3e4aa95",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   },
+   "ledger_hash": "61f15c8a576f2558b3913d8f926208ac08cabee9295773fdf2aab32eb832bfd8",
+   "so_giao_dich": 0
+  },
+  {
+   "meta_v": 2,
+   "header": {
+    "ledgerSeq": 51,
+    "ledgerVersion": 30,
+    "previousLedgerHash": "61f15c8a576f2558b3913d8f926208ac08cabee9295773fdf2aab32eb832bfd8",
+    "txSetHash": "99a84d1645f9d6daa331e1dc8b9db5d10b324dfd02fdcc2354538b5ed2b92171",
+    "closeTime": 244859,
+    "loai_gia_tri": "STELLAR_VALUE_SIGNED_MS",
+    "closeTimeMs": 244859000,
+    "so_nang_cap": 0,
+    "txSetResultHash": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+    "bucketListHash": "397a3d350fc7b4dc41b85722e8b51ae0002f6159f3e2f4608736f17c298ee2a4",
+    "feePool": 104285,
+    "totalCoins": 1000000000000000000,
+    "baseFee": 100,
+    "skipList": [
+     "36b3d210946bdbaaf3ab98d054c277d61ceb8dc56901471fadbcb1caf3e4aa95",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000",
+     "0000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   },
+   "ledger_hash": "534742796b56701988a14b865ce5a9d05de1fb7df2c13a98933352f9b3900cf4",
+   "so_giao_dich": 0
+  }
+ ]
+}
