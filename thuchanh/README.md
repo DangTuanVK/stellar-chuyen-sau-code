@@ -60,3 +60,17 @@ cho hàm không panic.
 
 Số dòng trong ngăn xếp ứng với stellar-core v30.0.0 (`0e49751`), soroban-sdk `414dd7d`,
 soroban-env-host 30.0.1.
+
+## `sua-thu/` -- sửa một quy tắc và quan sát (Phụ lục C)
+
+| Bản vá | Sửa gì | Kết quả |
+|---|---|---|
+| `phi-nang-2.patch` | `FEE_MULTIPLIER` 10 -> 2 (lựa chọn của hàng đợi) | phí nâng thay thế được nhận từ 400 thay vì 2000 stroop; nút vẫn đồng ý với mạng |
+| `phi-toi-da.patch` | thu đủ phí khai khi áp dụng (quy tắc giao thức) | nút tách khỏi mạng ở sổ cái đầu tiên có giao dịch khai phí cao hơn mức tối thiểu |
+
+Áp từng bản vá vào một bản clone riêng của stellar-core v30.0.0 (`git apply`), `make`, chép tệp
+thực thi ra chỗ khác, sau đó `git checkout` tệp nguồn và build lại. Chạy thí nghiệm:
+
+```bash
+CORE_GOC=... CORE_PHI_NANG_2=... CORE_PHI_TOI_DA=... python sua-thu/chay.py
+```

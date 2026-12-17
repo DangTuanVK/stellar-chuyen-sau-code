@@ -1,0 +1,13 @@
+diff --git a/src/transactions/TransactionFrame.cpp b/src/transactions/TransactionFrame.cpp
+index 9f54ef13f..5ec91733f 100644
+--- a/src/transactions/TransactionFrame.cpp
++++ b/src/transactions/TransactionFrame.cpp
+@@ -412,7 +412,7 @@ TransactionFrame::getFee(LedgerHeader const& header,
+         {
+             return saturatingAdd(
+                 maybeResourceFee,
+-                std::min<int64_t>(getInclusionFee(), adjustedFee));
++                getInclusionFee());
+         }
+         else
+         {

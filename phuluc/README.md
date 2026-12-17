@@ -9,6 +9,7 @@ trong sách khớp với mã nguồn ở đúng phiên bản ghi trong `code-ste
 | `kiemtrich.py` | Kiểm tra khối trích có đúng nguyên văn tệp nguồn không; báo chỗ lược chưa đánh dấu |
 | `tranguoc.py` | Sinh bảng tra hàm, phương thức, lớp (C++, Rust) → nơi định nghĩa → mục của sách |
 | `cautruc.py` | Sinh bảng tra cấu trúc dữ liệu (XDR struct/union/enum/typedef, lớp C++, kiểu Rust) → mục của sách |
+| `bangchiphi.py` | Sinh bảng 95 loại chi phí của Soroban và bảng nhãn của `Val` (phụ lục D) |
 | `kho.py` | Phần dùng chung: bảng kho, ngôn ngữ, cách bỏ chú thích |
 
 ## Thư mục và biến môi trường
@@ -36,6 +37,7 @@ Tên kho trùng với macro `\nguonma@<kho>` trong `preamble.tex`.
 | `sdk` | `rs-soroban-sdk` | `**/*.rs`, `**/*.toml` (trừ `tests-expanded/`) |
 | `proto` | `stellar-protocol` | `core/*.md`, `ecosystem/*.md` (CAP, SEP) |
 | `docs` | `stellar-docs` | `**/*.md`, `**/*.mdx` |
+| `pysdk` | `site-packages` có `stellar_sdk` 17.0.2 (đổi bằng `STELLAR_PYSDK`) | `stellar_sdk/sep/*.py` |
 | `sach` | `code/` (kho này) | mã của sách, trừ `thuchanh/`, `phuluc/`, `ket-qua/`, `target/` |
 
 ## Ngôn ngữ khối `minted`
@@ -45,7 +47,7 @@ Tên kho trùng với macro `\nguonma@<kho>` trong `preamble.tex`.
 | `cpp` | `//`, `/* */` | core, sach |
 | `c` (dùng cho **XDR**) | `//`, `/* */` | xdr, sach, proto |
 | `rust` | `//`, `/* */` | env, sdk, core, sach, proto, docs |
-| `python` | `#`, `"""` | sach, docs |
+| `python` | `#`, `"""` | sach, pysdk, docs |
 | `bash` | `#` đầu từ | sach, docs |
 | `toml` | `#` | sach, env, sdk, docs |
 | `json` | không có | sach, env, docs |

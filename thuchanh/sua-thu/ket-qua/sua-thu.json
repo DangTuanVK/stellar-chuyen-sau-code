@@ -1,0 +1,225 @@
+{
+ "hang_doi": {
+  "goc": {
+   "goc": "PENDING",
+   "399": "txINSUFFICIENT_FEE",
+   "400": "txINSUFFICIENT_FEE",
+   "1999": "txINSUFFICIENT_FEE",
+   "2000": "PENDING"
+  },
+  "sua": {
+   "goc": "PENDING",
+   "399": "txINSUFFICIENT_FEE",
+   "400": "PENDING"
+  }
+ },
+ "mang4": {
+  "nhat_ky": [
+   {
+    "buoc": "bốn nút đồng bộ, chưa có giao dịch",
+    "nut": {
+     "A": [
+      3,
+      "76e749f88524",
+      "Synced!"
+     ],
+     "B": [
+      3,
+      "76e749f88524",
+      "Synced!"
+     ],
+     "C": [
+      3,
+      "76e749f88524",
+      "Synced!"
+     ],
+     "D": [
+      3,
+      "76e749f88524",
+      "Synced!"
+     ]
+    }
+   },
+   {
+    "buoc": "sổ cái 5 của nút A",
+    "nut": {
+     "A": [
+      5,
+      "23a2cd62def8",
+      "Synced!"
+     ],
+     "B": [
+      5,
+      "23a2cd62def8",
+      "Synced!"
+     ],
+     "C": [
+      5,
+      "23a2cd62def8",
+      "Synced!"
+     ],
+     "D": [
+      4,
+      "94a81dc4118e",
+      "Synced!"
+     ]
+    }
+   },
+   {
+    "buoc": "sổ cái 7 của nút A",
+    "nut": {
+     "A": [
+      7,
+      "c9be15c4786e",
+      "Synced!"
+     ],
+     "B": [
+      7,
+      "c9be15c4786e",
+      "Synced!"
+     ],
+     "C": [
+      7,
+      "c9be15c4786e",
+      "Synced!"
+     ],
+     "D": [
+      4,
+      "94a81dc4118e",
+      "Synced!"
+     ]
+    }
+   },
+   {
+    "buoc": "sổ cái 9 của nút A",
+    "nut": {
+     "A": [
+      9,
+      "1ab04fbe7a35",
+      "Synced!"
+     ],
+     "B": [
+      9,
+      "1ab04fbe7a35",
+      "Synced!"
+     ],
+     "C": [
+      9,
+      "1ab04fbe7a35",
+      "Synced!"
+     ],
+     "D": [
+      4,
+      "94a81dc4118e",
+      "Synced!"
+     ]
+    }
+   },
+   {
+    "buoc": "sổ cái 11 của nút A",
+    "nut": {
+     "A": [
+      11,
+      "828082eb5650",
+      "Synced!"
+     ],
+     "B": [
+      11,
+      "828082eb5650",
+      "Synced!"
+     ],
+     "C": [
+      11,
+      "828082eb5650",
+      "Synced!"
+     ],
+     "D": [
+      4,
+      "94a81dc4118e",
+      "Catching up"
+     ]
+    }
+   }
+  ],
+  "gui": "PENDING",
+  "loi_D": [
+   "GAE6L [History ERROR] Could not download .well-known/stellar-history.json file: corrupt archive local",
+   "GAE6L [Herder ERROR] validateValue i:5 can't prepare txSet 580749 for apply"
+  ],
+  "loi_A": [
+   "GCLCI [History ERROR] Could not download .well-known/stellar-history.json file: corrupt archive local"
+  ],
+  "got_consensus": {
+   "A": [
+    [
+     "2",
+     "76df1b",
+     "0",
+     "B"
+    ],
+    [
+     "3",
+     "d8a261",
+     "0",
+     "A"
+    ],
+    [
+     "4",
+     "76e749",
+     "1",
+     "B"
+    ],
+    [
+     "5",
+     "2675ad",
+     "0",
+     "A"
+    ],
+    [
+     "6",
+     "23a2cd",
+     "0",
+     "B"
+    ],
+    [
+     "7",
+     "6bd95c",
+     "0",
+     "A"
+    ]
+   ],
+   "D": [
+    [
+     "2",
+     "76df1b",
+     "0",
+     "B"
+    ],
+    [
+     "3",
+     "d8a261",
+     "0",
+     "A"
+    ],
+    [
+     "4",
+     "76e749",
+     "1",
+     "B"
+    ],
+    [
+     "6",
+     "23a2cd",
+     "0",
+     "B"
+    ]
+   ]
+  },
+  "canh_bao_D": [
+   "GAE6L [Herder WARNING] Lost track of consensus",
+   "GAE6L [Herder WARNING] Ledger 6 (567aa0) closed and could NOT be fully validated by validator",
+   "GAE6L [Ledger INFO] Lost sync, local LCL is 4, network closed ledger 6"
+  ],
+  "D_con_chay": true
+ }
+}

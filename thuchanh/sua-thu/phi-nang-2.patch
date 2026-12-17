@@ -1,0 +1,13 @@
+diff --git a/src/herder/TransactionQueue.cpp b/src/herder/TransactionQueue.cpp
+index 3ea1b77d1..c8f279b6f 100644
+--- a/src/herder/TransactionQueue.cpp
++++ b/src/herder/TransactionQueue.cpp
+@@ -49,7 +49,7 @@
+ namespace stellar
+ {
+ 
+-uint64_t const TransactionQueue::FEE_MULTIPLIER = 10;
++uint64_t const TransactionQueue::FEE_MULTIPLIER = 2;
+ 
+ std::array<char const*,
+            static_cast<int>(TransactionQueue::AddResultCode::ADD_STATUS_COUNT)>
