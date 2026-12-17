@@ -41,6 +41,9 @@ TAY = {
     (6, "PeerAuth::getSendingMacKey(Curve25519Public const& remotePublic,"): [
         ("core", "src/overlay/PeerAuth.cpp",
          "PeerAuth::getSendingMacKey(Curve25519Public const& remotePublic,", -1)],
+    # Phần đầu thân isQuorum trùng với isVBlocking (bản nhận map) ngay phía trên.
+    (7, "auto qSetPtr = qfun(map.find(nodeID)->second->getStatement());"): [
+        ("core", "src/scp/LocalNode.cpp", "LocalNode::isQuorum(", 7)],
 }
 da_dung = set()
 DU_PHONG = ("proto", "docs")  # kho tài liệu: chỉ dò khi các kho mã không khớp đủ

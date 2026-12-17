@@ -1,0 +1,50 @@
+# theo dõi stellar::LocalNode::isQuorum, lần trúng 1
+===VET stellar::LocalNode::isQuorum (lần trúng 1, luồng stellar-core)
+  #0   stellar::LocalNode::isQuorum
+         src/scp/LocalNode.cpp:204
+  #1   stellar::Slot::federatedAccept
+         src/scp/Slot.cpp:427
+  #2   stellar::NominationProtocol::processEnvelope
+         src/scp/NominationProtocol.cpp:437
+  #3   stellar::Slot::processEnvelope
+         src/scp/Slot.cpp:176
+  #4   stellar::NominationProtocol::emitNomination
+         src/scp/NominationProtocol.cpp:170
+  #5   stellar::NominationProtocol::nominate
+         src/scp/NominationProtocol.cpp:706
+  #6   stellar::Slot::nominate
+         src/scp/Slot.cpp:230
+  #7   stellar::SCP::nominate
+         src/scp/SCP.cpp:41
+  #8   stellar::HerderSCPDriver::nominate
+         src/herder/HerderSCPDriver.cpp:1357
+  #9   stellar::HerderImpl::triggerNextLedger
+         src/herder/HerderImpl.cpp:1865
+      ... 1 khung thư viện
+  #11  stellar::VirtualClockEvent::trigger
+         src/util/Timer.cpp:619
+  #12  stellar::VirtualClockEvent::trigger
+         src/util/Timer.cpp:616
+  #13  stellar::VirtualClock::advanceToNow
+         src/util/Timer.cpp:569
+  #14  operator()
+         src/util/Timer.cpp:86
+      ... 9 khung thư viện
+  #24  stellar::VirtualClock::crank
+         src/util/Timer.cpp:448
+  #25  stellar::runApp
+         src/main/ApplicationUtils.cpp:139
+  #26  operator()
+         src/main/CommandLine.cpp:1631
+      ... 1 khung thư viện
+  #28  runWithHelp
+         src/main/CommandLine.cpp:473
+  #29  run
+         src/main/CommandLine.cpp:1570
+      ... 1 khung thư viện
+  #31  run
+         src/main/CommandLine.cpp:525
+  #32  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2130
+      ... 2 khung thư viện
+===HET

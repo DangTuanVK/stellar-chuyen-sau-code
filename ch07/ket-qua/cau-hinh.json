@@ -1,0 +1,82 @@
+{
+ "3/4 (67%)": {
+  "ma_thoat": 0,
+  "nhat_ky": [
+   "[default INFO] Assigning calculated value of 1 to FAILURE_SAFETY"
+  ]
+ },
+ "2/4 (50%)": {
+  "ma_thoat": 1,
+  "nhat_ky": [
+   "[default INFO] Assigning calculated value of 1 to FAILURE_SAFETY",
+   "[default ERROR] Your THRESHOLD_PERCENTAGE is too low. If you really want this set UNSAFE_QUORUM=true. Be sure you know what you are doing!",
+   "[default INFO]  Current QUORUM_SET breaks with 3 failures",
+   "[default FATAL] Got an exception: Failed to parse 'stellar-core.cfg' :SCP unsafe",
+   "[default FATAL] Please report this bug along with this log file if this was not expected"
+  ]
+ },
+ "2/4 (50%), UNSAFE_QUORUM": {
+  "ma_thoat": 0,
+  "nhat_ky": [
+   "[default INFO] Assigning calculated value of 1 to FAILURE_SAFETY"
+  ]
+ },
+ "4/4 (100%)": {
+  "ma_thoat": 1,
+  "nhat_ky": [
+   "[default INFO] Assigning calculated value of 1 to FAILURE_SAFETY",
+   "[default ERROR] Not enough nodes / thresholds too strict in your Quorum set to ensure your desired level of FAILURE_SAFETY. Reduce FAILURE_SAFETY or fix quorum set",
+   "[default INFO]  Current QUORUM_SET breaks with 1 failures",
+   "[default FATAL] Got an exception: Failed to parse 'stellar-core.cfg' :FAILURE_SAFETY incompatible with QUORUM_SET",
+   "[default FATAL] Please report this bug along with this log file if this was not expected"
+  ]
+ },
+ "3/4, FAILURE_SAFETY=0": {
+  "ma_thoat": 1,
+  "nhat_ky": [
+   "[default ERROR] Can't have FAILURE_SAFETY=0 unless you also set UNSAFE_QUORUM=true. Be sure you know what you are doing!",
+   "[default INFO]  Current QUORUM_SET breaks with 2 failures",
+   "[default FATAL] Got an exception: Failed to parse 'stellar-core.cfg' :SCP unsafe",
+   "[default FATAL] Please report this bug along with this log file if this was not expected"
+  ]
+ },
+ "nút trùng": {
+  "ma_thoat": 1,
+  "nhat_ky": [
+   "[default INFO] Assigning calculated value of 1 to FAILURE_SAFETY",
+   "[default FATAL] Invalid QUORUM_SET: Duplicate node found in quorum configuration",
+   "[default FATAL] Got an exception: Failed to parse 'stellar-core.cfg' :Invalid QUORUM_SET",
+   "[default FATAL] Please report this bug along with this log file if this was not expected"
+  ]
+ },
+ "lồng 5 tầng": {
+  "ma_thoat": 1,
+  "nhat_ky": [
+   "[default FATAL] Got an exception: Failed to parse 'stellar-core.cfg' :too many levels in quorum set while parsing 'L5' while parsing 'L4' while parsing 'L3' while parsing 'L2' while parsing 'L1'",
+   "[default FATAL] Please report this bug along with this log file if this was not expected"
+  ]
+ },
+ "HIGH chỉ 2 nút": {
+  "ma_thoat": 1,
+  "nhat_ky": [
+   "[default FATAL] Got an exception: Failed to parse 'stellar-core.cfg' :Critical and High quality validators for 'a.org' must have redundancy of at least 3",
+   "[default FATAL] Please report this bug along with this log file if this was not expected"
+  ]
+ },
+ "sinh tự động VD5": {
+  "ma_thoat": 1,
+  "nhat_ky": [
+   "[default INFO] Assigning calculated value of 0 to FAILURE_SAFETY",
+   "[default ERROR] Can't have FAILURE_SAFETY=0 unless you also set UNSAFE_QUORUM=true. Be sure you know what you are doing!",
+   "[default INFO]  Current QUORUM_SET breaks with 1 failures",
+   "[default FATAL] Got an exception: Failed to parse 'stellar-core.cfg' :SCP unsafe",
+   "[default FATAL] Please report this bug along with this log file if this was not expected"
+  ]
+ },
+ "sinh tự động VD5b": {
+  "ma_thoat": 0,
+  "nhat_ky": [
+   "[default INFO] Assigning calculated value of 1 to FAILURE_SAFETY"
+  ]
+ }
+}

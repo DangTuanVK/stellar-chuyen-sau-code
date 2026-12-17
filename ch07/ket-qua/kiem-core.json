@@ -1,0 +1,673 @@
+{
+ "VD1": {
+  "v1": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 4-node network quorum intersection",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Examining 4 node groups for intersection-criticality",
+    "[SCP INFO] No intersection-critical groups found",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": true,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5251536,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 26275920,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 5
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  }
+ },
+ "VD2": {
+  "v1": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 4-node network quorum intersection",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Examining 4 node groups for intersection-criticality",
+    "[SCP INFO] No intersection-critical groups found",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": true,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5250496,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 26266528,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 5
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  }
+ },
+ "VD3": {
+  "v1": {
+   "ma_thoat": 1,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 4-node network quorum intersection",
+    "[SCP ERROR] Found potential disjoint quorums: {C, D} vs. {B, A}",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 101,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(1), NodeIndex(2)], quorum B: [NodeIndex(0), NodeIndex(3)]",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 101,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(1), NodeIndex(2)], quorum B: [NodeIndex(0), NodeIndex(3)]",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": false,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5252304,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 1,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [
+     "B",
+     "A"
+    ],
+    [
+     "D",
+     "C"
+    ]
+   ],
+   "status": 101
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5252304,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 1,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [
+     "B",
+     "A"
+    ],
+    [
+     "D",
+     "C"
+    ]
+   ],
+   "status": 101
+  }
+ },
+ "VD4": {
+  "v1": {
+   "ma_thoat": 1,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 6-node network quorum intersection",
+    "[SCP ERROR] Found potential disjoint quorums: {v6, v4, v5} vs. {v3, v2, v1}",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 101,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(1), NodeIndex(4)], quorum B: [NodeIndex(0), NodeIndex(5)]",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 101,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(1), NodeIndex(4)], quorum B: [NodeIndex(0), NodeIndex(5)]",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": false,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5255200,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 1,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [
+     "v4",
+     "v6"
+    ],
+    [
+     "v2",
+     "v1"
+    ]
+   ],
+   "status": 101
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5255200,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 1,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [
+     "v4",
+     "v6"
+    ],
+    [
+     "v2",
+     "v1"
+    ]
+   ],
+   "status": 101
+  }
+ },
+ "VD5": {
+  "v1": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 7-node network quorum intersection",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Examining 9 node groups for intersection-criticality",
+    "[SCP INFO] No intersection-critical groups found",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": true,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5257808,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 52633136,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 10
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  }
+ },
+ "VD5b": {
+  "v1": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 10-node network quorum intersection",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Examining 13 node groups for intersection-criticality",
+    "[SCP INFO] No intersection-critical groups found",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": true,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5266416,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 73831728,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 14
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  }
+ },
+ "BT5_3": {
+  "v1": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 5-node network quorum intersection",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Examining 5 node groups for intersection-criticality",
+    "[SCP INFO] No intersection-critical groups found",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": true,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5257632,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 31571472,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 6
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  }
+ },
+ "BT5_2": {
+  "v1": {
+   "ma_thoat": 1,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 5-node network quorum intersection",
+    "[SCP ERROR] Found potential disjoint quorums: {E, D} vs. {C, B, A}",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 101,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(1), NodeIndex(2)], quorum B: [NodeIndex(0), NodeIndex(4)]",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 101,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(1), NodeIndex(2)], quorum B: [NodeIndex(0), NodeIndex(4)]",
+    "[SCP WARNING] Network does not enjoy quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": false,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5256192,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 1,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [
+     "B",
+     "A"
+    ],
+    [
+     "D",
+     "C"
+    ]
+   ],
+   "status": 101
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5256192,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 1,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [
+     "B",
+     "A"
+    ],
+    [
+     "D",
+     "C"
+    ]
+   ],
+   "status": 101
+  }
+ },
+ "VD7": {
+  "v1": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 5-node network quorum intersection",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Examining 5 node groups for intersection-criticality",
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(1), NodeIndex(3)], quorum B: [NodeIndex(0), NodeIndex(2), NodeIndex(4)]",
+    "[SCP WARNING] Group is intersection-critical: [B] (with 4 depending nodes)",
+    "[SCP WARNING] FbasAnalyzer found quorum split! quorum A: [NodeIndex(2), NodeIndex(3)], quorum B: [NodeIndex(0), NodeIndex(1), NodeIndex(4)]",
+    "[SCP WARNING] Group is intersection-critical: [A] (with 4 depending nodes)",
+    "[SCP WARNING] Found 2 intersection-critical groups",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": true,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5255344,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [
+    [
+     "B"
+    ],
+    [
+     "A"
+    ]
+   ],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 31551200,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 0,
+    "result_potential_split_count": 2,
+    "result_unknown_count": 0,
+    "successful_run_count": 6
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 0
+  }
+ },
+ "VD8": {
+  "v1": {
+   "ma_thoat": 0,
+   "nhat_ky": [
+    "[SCP INFO] Calculating 2-node network quorum intersection",
+    "[SCP WARNING] No quorums found in any SCC (possible network halt)",
+    "[SCP INFO] Network enjoys quorum intersection"
+   ]
+  },
+  "v2": {
+   "ma_thoat": 103,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found no quorum in the FBAS (possible network halt)",
+    "[SCP WARNING] Network has no quorum -- the configuration admits no quorum at all, which does not enjoy quorum intersection"
+   ]
+  },
+  "v2_nhom_critical": {
+   "ma_thoat": 103,
+   "nhat_ky": [
+    "[SCP WARNING] FbasAnalyzer found no quorum in the FBAS (possible network halt)",
+    "[SCP WARNING] Network has no quorum -- the configuration admits no quorum at all, which does not enjoy quorum intersection"
+   ]
+  },
+  "mo_phong_giao_quorum": true,
+  "result_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5243456,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 1,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 103
+  },
+  "critical_json": {
+   "error": "",
+   "intersection_critical_groups": [],
+   "metrics": {
+    "aborted_run_count": 0,
+    "cumulative_mem_byte": 5243456,
+    "cumulative_time_ms": 0,
+    "failed_run_count": 0,
+    "result_no_quorum_count": 1,
+    "result_potential_split_count": 0,
+    "result_unknown_count": 0,
+    "successful_run_count": 1
+   },
+   "quorum_split": [
+    [],
+    []
+   ],
+   "status": 103
+  }
+ }
+}
