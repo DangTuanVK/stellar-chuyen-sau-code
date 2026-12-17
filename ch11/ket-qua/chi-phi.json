@@ -1,0 +1,1518 @@
+{
+ "so_loai": 95,
+ "do": [
+  {
+   "ten": "khong",
+   "cpu": 228101,
+   "mem": 1141608,
+   "loai": [
+    [
+     "WasmInsnExec",
+     3,
+     -1,
+     12,
+     0
+    ],
+    [
+     "MemAlloc",
+     15,
+     1049939,
+     137752,
+     1050179
+    ],
+    [
+     "MemCpy",
+     55,
+     4631,
+     2883,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "VisitObject",
+     2,
+     -1,
+     120,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 228101,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "lap 0",
+   "cpu": 228201,
+   "mem": 1141640,
+   "loai": [
+    [
+     "WasmInsnExec",
+     26,
+     -1,
+     104,
+     0
+    ],
+    [
+     "MemAlloc",
+     15,
+     1049971,
+     137756,
+     1050211
+    ],
+    [
+     "MemCpy",
+     55,
+     4663,
+     2887,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "VisitObject",
+     2,
+     -1,
+     120,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 228201,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "lap 1000",
+   "cpu": 288201,
+   "mem": 1141640,
+   "loai": [
+    [
+     "WasmInsnExec",
+     15026,
+     -1,
+     60104,
+     0
+    ],
+    [
+     "MemAlloc",
+     15,
+     1049971,
+     137756,
+     1050211
+    ],
+    [
+     "MemCpy",
+     55,
+     4663,
+     2887,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "VisitObject",
+     2,
+     -1,
+     120,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 288201,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "lap 2000",
+   "cpu": 348201,
+   "mem": 1141640,
+   "loai": [
+    [
+     "WasmInsnExec",
+     30026,
+     -1,
+     120104,
+     0
+    ],
+    [
+     "MemAlloc",
+     15,
+     1049971,
+     137756,
+     1050211
+    ],
+    [
+     "MemCpy",
+     55,
+     4663,
+     2887,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "VisitObject",
+     2,
+     -1,
+     120,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 348201,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "qua_lai 0",
+   "cpu": 228193,
+   "mem": 1141640,
+   "loai": [
+    [
+     "WasmInsnExec",
+     24,
+     -1,
+     96,
+     0
+    ],
+    [
+     "MemAlloc",
+     15,
+     1049971,
+     137756,
+     1050211
+    ],
+    [
+     "MemCpy",
+     55,
+     4663,
+     2887,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "VisitObject",
+     2,
+     -1,
+     120,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 228193,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "qua_lai 100",
+   "cpu": 290493,
+   "mem": 1141640,
+   "loai": [
+    [
+     "WasmInsnExec",
+     8224,
+     -1,
+     32896,
+     0
+    ],
+    [
+     "MemAlloc",
+     15,
+     1049971,
+     137756,
+     1050211
+    ],
+    [
+     "MemCpy",
+     55,
+     4663,
+     2887,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "DispatchHostFunction",
+     100,
+     -1,
+     29500,
+     0
+    ],
+    [
+     "VisitObject",
+     2,
+     -1,
+     120,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 290493,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "qua_lai 200",
+   "cpu": 352793,
+   "mem": 1141640,
+   "loai": [
+    [
+     "WasmInsnExec",
+     16424,
+     -1,
+     65696,
+     0
+    ],
+    [
+     "MemAlloc",
+     15,
+     1049971,
+     137756,
+     1050211
+    ],
+    [
+     "MemCpy",
+     55,
+     4663,
+     2887,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "DispatchHostFunction",
+     200,
+     -1,
+     59000,
+     0
+    ],
+    [
+     "VisitObject",
+     2,
+     -1,
+     120,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 352793,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "bam 0",
+   "cpu": 234533,
+   "mem": 1141816,
+   "loai": [
+    [
+     "WasmInsnExec",
+     76,
+     -1,
+     304,
+     0
+    ],
+    [
+     "MemAlloc",
+     19,
+     1050083,
+     139506,
+     1050387
+    ],
+    [
+     "MemCpy",
+     57,
+     4719,
+     2978,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "DispatchHostFunction",
+     1,
+     -1,
+     295,
+     0
+    ],
+    [
+     "VisitObject",
+     8,
+     -1,
+     480,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "ComputeSha256Hash",
+     1,
+     0,
+     3636,
+     0
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 234533,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "bam 64",
+   "cpu": 238039,
+   "mem": 1141816,
+   "loai": [
+    [
+     "WasmInsnExec",
+     76,
+     -1,
+     304,
+     0
+    ],
+    [
+     "MemAlloc",
+     19,
+     1050083,
+     139506,
+     1050387
+    ],
+    [
+     "MemCpy",
+     57,
+     4719,
+     2978,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "DispatchHostFunction",
+     1,
+     -1,
+     295,
+     0
+    ],
+    [
+     "VisitObject",
+     8,
+     -1,
+     480,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "ComputeSha256Hash",
+     1,
+     64,
+     7142,
+     0
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 238039,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  },
+  {
+   "ten": "bam 1024",
+   "cpu": 290637,
+   "mem": 1141816,
+   "loai": [
+    [
+     "WasmInsnExec",
+     76,
+     -1,
+     304,
+     0
+    ],
+    [
+     "MemAlloc",
+     19,
+     1050083,
+     139506,
+     1050387
+    ],
+    [
+     "MemCpy",
+     57,
+     4719,
+     2978,
+     0
+    ],
+    [
+     "MemCmp",
+     15,
+     440,
+     710,
+     0
+    ],
+    [
+     "DispatchHostFunction",
+     1,
+     -1,
+     295,
+     0
+    ],
+    [
+     "VisitObject",
+     8,
+     -1,
+     480,
+     0
+    ],
+    [
+     "ValSer",
+     39,
+     1284,
+     8851,
+     13290
+    ],
+    [
+     "ComputeSha256Hash",
+     1,
+     1024,
+     59740,
+     0
+    ],
+    [
+     "InvokeVmFunction",
+     1,
+     -1,
+     1945,
+     14
+    ],
+    [
+     "InstantiateWasmInstructions",
+     1,
+     -1,
+     43030,
+     70704
+    ],
+    [
+     "InstantiateWasmFunctions",
+     1,
+     4,
+     236,
+     456
+    ],
+    [
+     "InstantiateWasmGlobals",
+     1,
+     3,
+     251,
+     160
+    ],
+    [
+     "InstantiateWasmTableEntries",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmTypes",
+     1,
+     -1,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmDataSegments",
+     1,
+     4,
+     719,
+     4051
+    ],
+    [
+     "InstantiateWasmElemSegments",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "InstantiateWasmImports",
+     1,
+     2,
+     12952,
+     1525
+    ],
+    [
+     "InstantiateWasmExports",
+     1,
+     8,
+     18568,
+     573
+    ],
+    [
+     "InstantiateWasmDataSegmentBytes",
+     1,
+     667,
+     72,
+     656
+    ]
+   ],
+   "tong_cac_loai": 290637,
+   "lech_mo_hinh": {
+    "MemCpy": 5,
+    "MemCmp": 5,
+    "ValSer": 28
+   }
+  }
+ ],
+ "val": [
+  {
+   "gia_tri": "false",
+   "val": "0x0",
+   "tag": 0,
+   "than": "0x0",
+   "python": "0x0",
+   "khop": true
+  },
+  {
+   "gia_tri": "true",
+   "val": "0x1",
+   "tag": 1,
+   "than": "0x0",
+   "python": "0x1",
+   "khop": true
+  },
+  {
+   "gia_tri": "void",
+   "val": "0x2",
+   "tag": 2,
+   "than": "0x0",
+   "python": "0x2",
+   "khop": true
+  },
+  {
+   "gia_tri": "u32:7",
+   "val": "0x700000004",
+   "tag": 4,
+   "than": "0x7000000",
+   "python": "0x700000004",
+   "khop": true
+  },
+  {
+   "gia_tri": "u32:1000",
+   "val": "0x3e800000004",
+   "tag": 4,
+   "than": "0x3e8000000",
+   "python": "0x3e800000004",
+   "khop": true
+  },
+  {
+   "gia_tri": "i32:-2",
+   "val": "0xfffffffe00000005",
+   "tag": 5,
+   "than": "0xfffffffe000000",
+   "python": "0xfffffffe00000005",
+   "khop": true
+  },
+  {
+   "gia_tri": "i64:-1",
+   "val": "0xffffffffffffff07",
+   "tag": 7,
+   "than": "0xffffffffffffff",
+   "python": "0xffffffffffffff07",
+   "khop": true
+  },
+  {
+   "gia_tri": "u64:1000000",
+   "val": "0xf424006",
+   "tag": 6,
+   "than": "0xf4240",
+   "python": "0xf424006",
+   "khop": true
+  },
+  {
+   "gia_tri": "i128:-5",
+   "val": "0xfffffffffffffb0b",
+   "tag": 11,
+   "than": "0xfffffffffffffb",
+   "python": "0xfffffffffffffb0b",
+   "khop": true
+  },
+  {
+   "gia_tri": "sym:hello",
+   "val": "0x2dab1c740e",
+   "tag": 14,
+   "than": "0x2dab1c74",
+   "python": "0x2dab1c740e",
+   "khop": true
+  },
+  {
+   "gia_tri": "sym:escrow",
+   "val": "0xab8a37d3c0e",
+   "tag": 14,
+   "than": "0xab8a37d3c",
+   "python": "0xab8a37d3c0e",
+   "khop": true
+  },
+  {
+   "gia_tri": "sym:transfer",
+   "val": "0xe779b3e2bab70e",
+   "tag": 14,
+   "than": "0xe779b3e2bab7",
+   "python": "0xe779b3e2bab70e",
+   "khop": true
+  },
+  {
+   "gia_tri": "u64:2^56",
+   "val": "0x100000040",
+   "tag": 64,
+   "than": "0x1000000",
+   "python": null,
+   "khop": true
+  },
+  {
+   "gia_tri": "sym:transfer_from",
+   "val": "0x30000004a",
+   "tag": 74,
+   "than": "0x3000000",
+   "python": null,
+   "khop": true
+  },
+  {
+   "gia_tri": "vec",
+   "val": "0x50000004b",
+   "tag": 75,
+   "than": "0x5000000",
+   "python": null,
+   "khop": true
+  }
+ ],
+ "goi_nhau": [
+  "KQ long_nhau 0: cpu=315727 mem=1158240",
+  "KQ noi_tiep 0: cpu=317931 mem=1158344",
+  "KQ long_nhau 1: cpu=634200 mem=2279860",
+  "KQ noi_tiep 1: cpu=633612 mem=2279844",
+  "KQ long_nhau 2: cpu=953375 mem=3421175",
+  "KQ noi_tiep 2: cpu=949993 mem=2372439",
+  "KQ long_nhau 3: cpu=1273120 mem=4564155",
+  "KQ noi_tiep 3: cpu=1266942 mem=2466691",
+  "KQ call: Err(Ok(Error(Contract, #7))) A=0 B=0",
+  "KQ tai_nhap: Err(Ok(Error(Context, InvalidAction)))",
+  "NK [Failed Diagnostic Event (not emitted)] contract:CBRIAA73VOIKPZYM5G3LGPF3NGCFXLR3IW22MKEYJAB3QBOMTUTRCASK, topics:[error, Error(Context, InvalidAction)], data:\"Contract re-entry is not allowed\"",
+  "KQ try_call: A=1 B=1",
+  "KQ het_ngan_sach: panic"
+ ]
+}

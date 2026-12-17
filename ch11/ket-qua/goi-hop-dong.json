@@ -1,0 +1,512 @@
+{
+ "gioi_han_khoi_tao": [
+  {
+   "ten": "tải mã",
+   "so_cai": 3,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 114063,
+   "tra_ve": "b'\\xe4\\x03\\x9fy\\xfd\\x86>\\x9f\\xfds\\xd8A\\xb2\\xff\\x81\\xa4\\xa0\\x86\\xed\\xf2\\r|uh\\xf3\\xe0=n\\x1ci\\xa5v'",
+   "so_do": {
+    "cpu_insn": 2095954,
+    "mem_byte": 1471903,
+    "read_entry": 1,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 1096
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "tạo hợp đồng",
+   "so_cai": 4,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 57167,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 584548,
+    "mem_byte": 1214392,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_BUDGET/SCEC_EXCEEDED_LIMIT",
+     "Memory(OutOfBoundsGrowth)"
+    ]
+   ]
+  }
+ ],
+ "tham_so": {
+  "so_loai": 95,
+  "khac_mac_dinh": {
+   "DispatchHostFunction": {
+    "mang": [
+     310,
+     0
+    ],
+    "mac_dinh": [
+     295,
+     0
+    ]
+   },
+   "VisitObject": {
+    "mang": [
+     61,
+     0
+    ],
+    "mac_dinh": [
+     60,
+     0
+    ]
+   },
+   "ValSer": {
+    "mang": [
+     230,
+     29
+    ],
+    "mac_dinh": [
+     221,
+     26
+    ]
+   },
+   "ValDeser": {
+    "mang": [
+     59052,
+     4001
+    ],
+    "mac_dinh": [
+     331,
+     4369
+    ]
+   },
+   "ComputeSha256Hash": {
+    "mang": [
+     3738,
+     7012
+    ],
+    "mac_dinh": [
+     3636,
+     7013
+    ]
+   },
+   "ComputeEd25519PubKey": {
+    "mang": [
+     40253,
+     0
+    ],
+    "mac_dinh": [
+     40256,
+     0
+    ]
+   },
+   "VerifyEd25519Sig": {
+    "mang": [
+     377524,
+     4068
+    ],
+    "mac_dinh": [
+     377551,
+     4059
+    ]
+   },
+   "VmInstantiation": {
+    "mang": [
+     451626,
+     45405
+    ],
+    "mac_dinh": [
+     417482,
+     45712
+    ]
+   },
+   "InvokeVmFunction": {
+    "mang": [
+     1948,
+     0
+    ],
+    "mac_dinh": [
+     1945,
+     0
+    ]
+   },
+   "ComputeKeccak256Hash": {
+    "mang": [
+     3766,
+     5969
+    ],
+    "mac_dinh": [
+     6481,
+     5943
+    ]
+   },
+   "DecodeEcdsaCurve256Sig": {
+    "mang": [
+     710,
+     0
+    ],
+    "mac_dinh": [
+     711,
+     0
+    ]
+   },
+   "RecoverEcdsaSecp256k1Key": {
+    "mang": [
+     2315295,
+     0
+    ],
+    "mac_dinh": [
+     2314804,
+     0
+    ]
+   },
+   "Int256AddSub": {
+    "mang": [
+     4404,
+     0
+    ],
+    "mac_dinh": [
+     4176,
+     0
+    ]
+   },
+   "Int256Mul": {
+    "mang": [
+     4947,
+     0
+    ],
+    "mac_dinh": [
+     4716,
+     0
+    ]
+   },
+   "Int256Div": {
+    "mang": [
+     4911,
+     0
+    ],
+    "mac_dinh": [
+     4680,
+     0
+    ]
+   },
+   "Int256Pow": {
+    "mang": [
+     4286,
+     0
+    ],
+    "mac_dinh": [
+     4256,
+     0
+    ]
+   },
+   "Int256Shift": {
+    "mang": [
+     913,
+     0
+    ],
+    "mac_dinh": [
+     884,
+     0
+    ]
+   },
+   "ChaCha20DrawBytes": {
+    "mang": [
+     1058,
+     501
+    ],
+    "mac_dinh": [
+     1059,
+     502
+    ]
+   }
+  }
+ },
+ "trien_khai": [
+  {
+   "ten": "tải mã",
+   "so_cai": 3,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 114063,
+   "tra_ve": "b'\\xe4\\x03\\x9fy\\xfd\\x86>\\x9f\\xfds\\xd8A\\xb2\\xff\\x81\\xa4\\xa0\\x86\\xed\\xf2\\r|uh\\xf3\\xe0=n\\x1ci\\xa5v'",
+   "so_do": {
+    "cpu_insn": 2095954,
+    "mem_byte": 1471903,
+    "read_entry": 1,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 1096
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "tạo hợp đồng",
+   "so_cai": 4,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 77683,
+   "tra_ve": "<Address [type=CONTRACT, address=CAWWZBV2JNLMTGGX7UBN4OYYHUAY4KUGLGMCR33BFD7XKMN6Y7XUDCN7]>",
+   "so_do": {
+    "cpu_insn": 743146,
+    "mem_byte": 2264022,
+    "read_entry": 2,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 104
+   },
+   "loi_chan_doan": []
+  }
+ ],
+ "hop_dong": "CAWWZBV2JNLMTGGX7UBN4OYYHUAY4KUGLGMCR33BFD7XKMN6Y7XUDCN7",
+ "wasm_byte": 995,
+ "goi": [
+  {
+   "ten": "khong",
+   "so_cai": 5,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 111774,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 504265,
+    "mem_byte": 1132558,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "lap 1000",
+   "so_cai": 6,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 111784,
+   "tra_ve": "645503657",
+   "so_do": {
+    "cpu_insn": 564724,
+    "mem_byte": 1132618,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "lap 2000",
+   "so_cai": 7,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 111784,
+   "tra_ve": "2926278225",
+   "so_do": {
+    "cpu_insn": 624724,
+    "mem_byte": 1132618,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "qua_lai 100",
+   "so_cai": 8,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 111792,
+   "tra_ve": "800",
+   "so_do": {
+    "cpu_insn": 568641,
+    "mem_byte": 1132630,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "qua_lai 200",
+   "so_cai": 9,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 111792,
+   "tra_ve": "1800",
+   "so_do": {
+    "cpu_insn": 632441,
+    "mem_byte": 1132630,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "bam 64",
+   "so_cai": 10,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 111921,
+   "tra_ve": "b'l\\xfe\\xeb:\\xa2]?A\\x1d\\xae^\\xec\\x17\\xd76\\x9c\\xa7\\x15>r\\xdc\\xf5K\\xcfL=\\xae\\xc0\\xf5\\xb2\\x1f\\xc7'",
+   "so_do": {
+    "cpu_insn": 518308,
+    "mem_byte": 1133146,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": []
+  },
+  {
+   "ten": "bam 1024",
+   "so_cai": 11,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 113890,
+   "tra_ve": "b'\\xa9\\x9c\\x07\\xce\\x93p<s\\x90X\\x9c[\\x00{\\xd9\\xa9z\\x8bm\\xe2\\x9e\\x9a\\x92\\rGMO\\x02\\x8c\\xe2\\xd4,'",
+   "so_do": {
+    "cpu_insn": 601146,
+    "mem_byte": 1136986,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": []
+  }
+ ],
+ "loi": [
+  {
+   "ten": "lap 1000, giới hạn 250000 lệnh",
+   "so_cai": 12,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_RESOURCE_LIMIT_EXCEEDED"
+   ],
+   "phi_thu": 14282,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 272412,
+    "mem_byte": 4087,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_BUDGET/SCEC_EXCEEDED_LIMIT",
+     "operation instructions exceeds amount specified"
+    ]
+   ]
+  },
+  {
+   "ten": "gọi hàm không tồn tại",
+   "so_cai": 13,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 111773,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 487991,
+    "mem_byte": 1132558,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_WASM_VM/SCEC_MISSING_VALUE",
+     "trying to invoke non-existent contract function"
+    ]
+   ]
+  },
+  {
+   "ten": "sai kiểu đối số",
+   "so_cai": 14,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 111782,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 488160,
+    "mem_byte": 1132618,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_WASM_VM/SCEC_INVALID_ACTION",
+     "VM call trapped: UnreachableCodeReached"
+    ]
+   ]
+  },
+  {
+   "ten": "vết truy cập thiếu mã hợp đồng",
+   "so_cai": 15,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 111700,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 269330,
+    "mem_byte": 2893,
+    "read_entry": 1,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_STORAGE/SCEC_EXCEEDED_LIMIT",
+     "trying to access contract code outside of the footprint"
+    ]
+   ]
+  },
+  {
+   "ten": "khai 300 triệu lệnh (quá giới hạn mạng)",
+   "trang_thai": "ERROR",
+   "loi": "txSOROBAN_INVALID"
+  }
+ ]
+}
