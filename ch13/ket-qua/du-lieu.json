@@ -1,0 +1,60 @@
+{
+ "sac": [
+  {
+   "tai_san": "XLM, mạng thử",
+   "tien_anh": "00000008cee0302d59844d32bdca915c8203dd44b33fbb7edc19051ea37abedf28ecd4720000000100000000",
+   "byte": 44,
+   "sha256": "d7928b72c2703ccfeaf7eb9ff4ef4d504a55a8b979fc9b450ea2c842b4d1ce61",
+   "dia_chi": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"
+  },
+  {
+   "tai_san": "XLM, nút độc lập",
+   "tien_anh": "00000008baefd734b8d3e48472cff83912375fedbc7573701912fe308af730180f97d74a0000000100000000",
+   "byte": 44,
+   "sha256": "d8b2b14c60fecb65fb2aa81cbea79d0835cafc0e0d851f8611257c1e5b41e1c2",
+   "dia_chi": "CDMLFMKMMD7MWZP3FKUBZPVHTUEDLSX4BYGYKH4GCESXYHS3IHQ4EIG4"
+  },
+  {
+   "tai_san": "VND:AnchorVN, nút độc lập",
+   "tien_anh": "00000008baefd734b8d3e48472cff83912375fedbc7573701912fe308af730180f97d74a0000000100000001564e440000000000ec172b93ad5e563bf4932c70e1245034c35467ef2efd4d64ebf819683467e2bf",
+   "byte": 84,
+   "sha256": "9a7feb987b7c0530812a91ed465612a9a1f7be5607e3bd0e6adf6e2e7aefd5e0",
+   "dia_chi": "CCNH724YPN6AKMEBFKI62RSWCKU2D556KYD6HPIONLPW4LT257K6ATR2"
+  }
+ ],
+ "ky_quy": {
+  "truong": {
+   "amount": [
+    16,
+    20
+   ],
+   "arbiter": [
+    16,
+    44
+   ],
+   "buyer": [
+    16,
+    44
+   ],
+   "deadline": [
+    16,
+    12
+   ],
+   "seller": [
+    16,
+    44
+   ],
+   "state": [
+    16,
+    8
+   ],
+   "token": [
+    16,
+    40
+   ]
+  },
+  "khoa": 40,
+  "gia_tri": 336,
+  "ca_muc": 432
+ }
+}

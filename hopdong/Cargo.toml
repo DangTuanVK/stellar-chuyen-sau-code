@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["chao", "do-luong", "goi-nhau", "luu-tru", "uy-quyen"]
+members = ["chao", "do-luong", "goi-nhau", "luu-tru", "uy-quyen", "escrow"]
 
 [workspace.dependencies]
 # Đúng phiên bản dùng trong sách (code-stellar/VERSIONS.md: rs-soroban-sdk v30.0.0).

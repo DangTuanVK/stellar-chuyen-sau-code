@@ -1,0 +1,783 @@
+{
+ "sac": {
+  "dia_chi": "CCNH724YPN6AKMEBFKI62RSWCKU2D556KYD6HPIONLPW4LT257K6ATR2",
+  "executable": "CONTRACT_EXECUTABLE_STELLAR_ASSET",
+  "luu_tru": {
+   "METADATA": {
+    "decimal": 7,
+    "name": "VND:AnchorVN",
+    "symbol": "VND"
+   },
+   "['Admin']": "AnchorVN",
+   "['AssetInfo']": [
+    "AlphaNum4",
+    {
+     "asset_code": "VND\u0000",
+     "issuer": "ec172b93ad5e563bf4932c70e1245034c35467ef2efd4d64ebf819683467e2bf"
+    }
+   ]
+  }
+ },
+ "wasm_byte": 6089,
+ "buoc": [
+  {
+   "buoc": "AnchorVN trả Alice 1000 VND",
+   "hash": "7313d8f8173f587a26b2ee8e47272b5db796390e22ac0e7447cfc7e62f0b0dcf",
+   "so_cai": 5,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100,
+   "su_kien": [
+    [
+     "CCNH724YPN6AKMEBFKI62RSWCKU2D556KYD6HPIONLPW4LT257K6ATR2",
+     [
+      "mint",
+      "Alice",
+      "VND:AnchorVN"
+     ],
+     10000000000
+    ]
+   ]
+  },
+  {
+   "ten": "tạo SAC cho VND",
+   "so_cai": 6,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 630381,
+   "tra_ve": "<Address [type=CONTRACT, address=SAC-VND]>",
+   "so_do": {
+    "cpu_insn": 356377,
+    "mem_byte": 36674,
+    "read_entry": 1,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 472
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "40e4deea1923e78197451666d686a4f34b767a8d167f22698ded825e4a045db8",
+   "nguon": "gốc",
+   "byte_giao_dich": 308,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 1000.0,
+    "Bob": null,
+    "Dung": null
+   }
+  },
+  {
+   "ten": "SAC.balance(Alice)",
+   "so_cai": 7,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 658421,
+   "tra_ve": "10000000000",
+   "so_do": {
+    "cpu_insn": 404340,
+    "mem_byte": 18032,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 116,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "cadc6654ccecf31d9dbd69e447f819e92d0d80424b215141e071dde61e6dd6be",
+   "nguon": "gốc",
+   "byte_giao_dich": 436,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 1000.0,
+    "Bob": null,
+    "Dung": null
+   }
+  },
+  {
+   "ten": "Alice chuyển Bob 10, Bob chưa có đường tin cậy",
+   "so_cai": 8,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 644655,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 486951,
+    "mem_byte": 19677,
+    "read_entry": 4,
+    "write_entry": 0,
+    "ledger_read_byte": 260,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_CONTRACT/",
+     "trustline entry is missing for account"
+    ]
+   ],
+   "ma_bam": "992a994eb1e84fd315c7bdcf8dd5ad64660ced57a576238571a6a026935f28d5",
+   "nguon": "Alice",
+   "byte_giao_dich": 796,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 1000.0,
+    "Bob": null,
+    "Dung": null
+   }
+  },
+  {
+   "ten": "SAC.trust(Bob)",
+   "so_cai": 9,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 644303,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 564788,
+    "mem_byte": 35213,
+    "read_entry": 4,
+    "write_entry": 2,
+    "ledger_read_byte": 288,
+    "ledger_write_byte": 260
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "3e6518ce43a30594b7c37ff35624924dff2acc60edb3c1e5231fdef00bfaf36d",
+   "nguon": "Bob",
+   "byte_giao_dich": 624,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 1000.0,
+    "Bob": 0.0,
+    "Dung": null
+   }
+  },
+  {
+   "ten": "Alice chuyển Bob 10",
+   "so_cai": 10,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 644704,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 596142,
+    "mem_byte": 42474,
+    "read_entry": 4,
+    "write_entry": 2,
+    "ledger_read_byte": 376,
+    "ledger_write_byte": 232
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "fa0fa21ce6d02e8071985087587ad5d30831cf2d0cf3ea48eb3dbc72cf66ba2d",
+   "nguon": "Alice",
+   "byte_giao_dich": 796,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "transfer",
+      "Alice",
+      "Bob",
+      "VND:AnchorVN"
+     ],
+     100000000
+    ]
+   ],
+   "so_du": {
+    "Alice": 990.0,
+    "Bob": 10.0,
+    "Dung": null
+   }
+  },
+  {
+   "buoc": "Alice trả Bob 10 bằng Payment",
+   "hash": "960299d48216eb53f9b0f0222da80346c80aa8d5c6a9851e22a4066f6b6e8c01",
+   "so_cai": 11,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "PAYMENT_SUCCESS"
+   ],
+   "phi_thu": 100,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "transfer",
+      "Alice",
+      "Bob",
+      "VND:AnchorVN"
+     ],
+     100000000
+    ]
+   ]
+  },
+  {
+   "ten": "Alice chuyển Bob 10, định danh mux 7",
+   "so_cai": 12,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 644732,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 606042,
+    "mem_byte": 46782,
+    "read_entry": 4,
+    "write_entry": 2,
+    "ledger_read_byte": 376,
+    "ledger_write_byte": 232
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "37f046e25dfa482b28c59cb829af854e61442aab7d57adb115f5c7c5f0863527",
+   "nguon": "Alice",
+   "byte_giao_dich": 804,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "transfer",
+      "Alice",
+      "Bob",
+      "VND:AnchorVN"
+     ],
+     {
+      "amount": 100000000,
+      "to_muxed_id": 7
+     }
+    ]
+   ],
+   "so_du": {
+    "Alice": 970.0,
+    "Bob": 30.0,
+    "Dung": null
+   }
+  },
+  {
+   "ten": "AnchorVN chuyển Bob 5",
+   "so_cai": 13,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 619522,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 512299,
+    "mem_byte": 32546,
+    "read_entry": 3,
+    "write_entry": 1,
+    "ledger_read_byte": 260,
+    "ledger_write_byte": 116
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "976fd03a5586e680d2cf0affc47682518aaa72e7faac901c8f6cb1ec6e893aca",
+   "nguon": "AnchorVN",
+   "byte_giao_dich": 712,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "mint",
+      "Bob",
+      "VND:AnchorVN"
+     ],
+     50000000
+    ]
+   ],
+   "so_du": {
+    "Alice": 970.0,
+    "Bob": 35.0,
+    "Dung": null
+   }
+  },
+  {
+   "ten": "create #0: Alice ký quỹ 400 cho Bob",
+   "so_cai": 16,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 23536780,
+   "tra_ve": "0",
+   "so_do": {
+    "cpu_insn": 1237985,
+    "mem_byte": 1262427,
+    "read_entry": 7,
+    "write_entry": 4,
+    "ledger_read_byte": 260,
+    "ledger_write_byte": 920
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "2f2f5cea03be936dda2850c158027d41dac6d086f36850b6ea8f2e131d076897",
+   "nguon": "Alice",
+   "byte_giao_dich": 1348,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "transfer",
+      "Alice",
+      "E",
+      "VND:AnchorVN"
+     ],
+     4000000000
+    ],
+    [
+     "E",
+     [
+      "created",
+      0
+     ],
+     {
+      "amount": 4000000000,
+      "buyer": "Alice",
+      "seller": "Bob"
+     }
+    ]
+   ],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 35.0,
+    "Dung": null,
+    "E (ContractData)": 400.0
+   }
+  },
+  {
+   "ten": "số dư của E: SAC.balance(E)",
+   "so_cai": 17,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 588970,
+   "tra_ve": "4000000000",
+   "so_do": {
+    "cpu_insn": 419288,
+    "mem_byte": 20820,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "ffd0f71dfb5ddc3f74cd395c991cb406ab5dfcec380ec483d8178c419f46d4f7",
+   "nguon": "gốc",
+   "byte_giao_dich": 460,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 35.0,
+    "Dung": null,
+    "E (ContractData)": 400.0
+   }
+  },
+  {
+   "ten": "release #0: Carol giải ngân cho Bob",
+   "so_cai": 18,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 659909,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 1288384,
+    "mem_byte": 1263361,
+    "read_entry": 7,
+    "write_entry": 3,
+    "ledger_read_byte": 260,
+    "ledger_write_byte": 772
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "2652e03000e749a2ca03a031fc24c9d8139cbef09429ac606fb88fbd6b48a1cf",
+   "nguon": "Carol",
+   "byte_giao_dich": 888,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "transfer",
+      "E",
+      "Bob",
+      "VND:AnchorVN"
+     ],
+     4000000000
+    ],
+    [
+     "E",
+     [
+      "closed",
+      0
+     ],
+     1
+    ]
+   ],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 0.0
+   }
+  },
+  {
+   "ten": "create #1: Alice ký quỹ 100 cho Dung",
+   "so_cai": 19,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 881050,
+   "tra_ve": "1",
+   "so_do": {
+    "cpu_insn": 1251719,
+    "mem_byte": 1264419,
+    "read_entry": 7,
+    "write_entry": 4,
+    "ledger_read_byte": 260,
+    "ledger_write_byte": 920
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "298345c8df0a218f27bf89ceb9781684c7335459481d2093fc8c5de92f1dc2f2",
+   "nguon": "Alice",
+   "byte_giao_dich": 1348,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "transfer",
+      "Alice",
+      "E",
+      "VND:AnchorVN"
+     ],
+     1000000000
+    ],
+    [
+     "E",
+     [
+      "created",
+      1
+     ],
+     {
+      "amount": 1000000000,
+      "buyer": "Alice",
+      "seller": "Dung"
+     }
+    ]
+   ],
+   "so_du": {
+    "Alice": 470.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 100.0
+   }
+  },
+  {
+   "ten": "release #1: Carol giải ngân cho Dung",
+   "so_cai": 20,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 659844,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 1107259,
+    "mem_byte": 1260475,
+    "read_entry": 7,
+    "write_entry": 0,
+    "ledger_read_byte": 144,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_CONTRACT/",
+     "trustline entry is missing for account"
+    ],
+    [
+     "SCE_CONTRACT/",
+     "contract call failed"
+    ],
+    [
+     "SCE_CONTRACT/",
+     "escalating error to VM trap from failed host function call: call"
+    ]
+   ],
+   "ma_bam": "edbf67adf69c2db3950053b5ddecf7f287fcc1f78fdd5a2031f61d323b56fa2c",
+   "nguon": "Carol",
+   "byte_giao_dich": 888,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 470.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 100.0
+   }
+  },
+  {
+   "ten": "refund #1 trước hạn",
+   "so_cai": 21,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 659507,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 768522,
+    "mem_byte": 1235838,
+    "read_entry": 7,
+    "write_entry": 0,
+    "ledger_read_byte": 260,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_CONTRACT/",
+     "escalating Ok(ScErrorType::Contract) frame-exit to Err"
+    ]
+   ],
+   "ma_bam": "df3199650dca318d62df9b58f53f195a823dd5f8f4360191dd23ec4729bfab02",
+   "nguon": "gốc",
+   "byte_giao_dich": 724,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 470.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 100.0
+   }
+  },
+  {
+   "ten": "refund #1 sau hạn, người lạ gọi",
+   "so_cai": 24,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 659572,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 1214020,
+    "mem_byte": 1261229,
+    "read_entry": 7,
+    "write_entry": 3,
+    "ledger_read_byte": 260,
+    "ledger_write_byte": 772
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "654e37484d2700365240262956ed19390f219d044b90d199213fa8e21c69e080",
+   "nguon": "gốc",
+   "byte_giao_dich": 724,
+   "su_kien": [
+    [
+     "SAC-VND",
+     [
+      "transfer",
+      "E",
+      "Alice",
+      "VND:AnchorVN"
+     ],
+     1000000000
+    ],
+    [
+     "E",
+     [
+      "closed",
+      1
+     ],
+     2
+    ]
+   ],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 0.0
+   }
+  },
+  {
+   "ten": "tạo SAC cho XLM",
+   "so_cai": 25,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 629562,
+   "tra_ve": "<Address [type=CONTRACT, address=SAC-XLM]>",
+   "so_do": {
+    "cpu_insn": 327554,
+    "mem_byte": 24689,
+    "read_entry": 1,
+    "write_entry": 1,
+    "ledger_read_byte": 0,
+    "ledger_write_byte": 248
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "a7570ed8e92778b7835116ae501f257b14ce4a123a2ddcb88fe2aa79f09343e5",
+   "nguon": "gốc",
+   "byte_giao_dich": 268,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 0.0
+   }
+  },
+  {
+   "ten": "chuyển XLM tới tài khoản mới, thiếu 1 stroop",
+   "so_cai": 26,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 639392,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 458845,
+    "mem_byte": 14670,
+    "read_entry": 3,
+    "write_entry": 0,
+    "ledger_read_byte": 144,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_CONTRACT/",
+     "transfer amount is below minimum balance for new account"
+    ]
+   ],
+   "ma_bam": "c85de5f5086e12d4791e9349af56ef2d42887923acedb19314835a5685af7a88",
+   "nguon": "Alice",
+   "byte_giao_dich": 668,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 0.0
+   }
+  },
+  {
+   "ten": "chuyển XLM tới tài khoản mới, đủ dự trữ",
+   "so_cai": 27,
+   "ma": "txSUCCESS",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_SUCCESS"
+   ],
+   "phi_thu": 682892,
+   "tra_ve": "None",
+   "so_do": {
+    "cpu_insn": 496037,
+    "mem_byte": 36117,
+    "read_entry": 3,
+    "write_entry": 2,
+    "ledger_read_byte": 144,
+    "ledger_write_byte": 236
+   },
+   "loi_chan_doan": [],
+   "ma_bam": "a8fdb8a0c618bf1240aec5d738047799cd22212e6f383511ea1bec65aba956e1",
+   "nguon": "Alice",
+   "byte_giao_dich": 668,
+   "su_kien": [
+    [
+     "SAC-XLM",
+     [
+      "transfer",
+      "Alice",
+      "Moi",
+      "native"
+     ],
+     200000000
+    ]
+   ],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 0.0
+   }
+  },
+  {
+   "ten": "SAC-XLM.trust(Bob)",
+   "so_cai": 28,
+   "ma": "txFAILED",
+   "thao_tac": [
+    "INVOKE_HOST_FUNCTION_TRAPPED"
+   ],
+   "phi_thu": 613826,
+   "tra_ve": null,
+   "so_do": {
+    "cpu_insn": 304903,
+    "mem_byte": 9167,
+    "read_entry": 2,
+    "write_entry": 0,
+    "ledger_read_byte": 144,
+    "ledger_write_byte": 0
+   },
+   "loi_chan_doan": [
+    [
+     "SCE_CONTRACT/",
+     "trust operation is not supported for native asset"
+    ]
+   ],
+   "ma_bam": "a1075d3b3a012311b321e1596d901d96fd62d377f8f5a3b874d76c3917b83d9c",
+   "nguon": "gốc",
+   "byte_giao_dich": 392,
+   "su_kien": [],
+   "so_du": {
+    "Alice": 570.0,
+    "Bob": 435.0,
+    "Dung": null,
+    "E (ContractData)": 0.0
+   }
+  }
+ ],
+ "ttl_cuoi": {
+  "E instance": {
+   "so_cai": 24,
+   "trang_thai": "live",
+   "ttl": 518416,
+   "byte": 148
+  },
+  "E mã": {
+   "so_cai": 24,
+   "trang_thai": "live",
+   "ttl": 518416,
+   "byte": 6192
+  },
+  "Escrow(0)": {
+   "so_cai": 24,
+   "trang_thai": "live",
+   "ttl": 518416,
+   "byte": 432
+  },
+  "Balance(E)": {
+   "so_cai": 24,
+   "trang_thai": "live",
+   "ttl": 518416,
+   "byte": 224
+  },
+  "SAC instance": {
+   "so_cai": 24,
+   "trang_thai": "live",
+   "ttl": 120967,
+   "byte": 472
+  }
+ },
+ "du_tru_2": 200000000,
+ "tai_khoan_moi": {
+  "so_du": 200000000,
+  "seq": 115964116992,
+  "seq_so_cai": 27
+ }
+}
