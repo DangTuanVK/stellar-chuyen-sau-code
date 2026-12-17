@@ -1,0 +1,26 @@
+# theo dõi stellar::BucketOutputIterator<stellar::LiveBucket>::getBucket, lần trúng 2
+===VET stellar::BucketOutputIterator<stellar::LiveBucket>::getBucket (lần trúng 2, luồng stellar-core)
+      ... 3 khung thư viện
+  #3   stellar::BucketOutputIterator<stellar::LiveBucket>::getBucket
+         src/bucket/BucketOutputIterator.cpp:175
+  #4   stellar::LiveBucket::mergeInMemory
+         src/bucket/LiveBucket.cpp:664
+  #5   stellar::BucketLevel<stellar::LiveBucket>::prepareFirstLevel<stellar::LedgerEntryRefs, stellar::LedgerEntryRefs, stellar::LedgerKeyRefs>
+         src/bucket/BucketListBase.cpp:235
+  #6   stellar::BucketListBase<stellar::LiveBucket>::addBatchInternal<stellar::LedgerEntryRefs, stellar::LedgerEntryRefs, stellar::LedgerKeyRefs>
+         src/bucket/BucketListBase.cpp:781
+  #7   stellar::LiveBucketList::addBatch
+         src/bucket/LiveBucketList.cpp:21
+  #8   stellar::BucketManager::addLiveBatch
+         src/bucket/BucketManager.cpp:1041
+  #9   stellar::LedgerManagerImpl::finalizeLedgerTxnChanges
+         src/ledger/LedgerManagerImpl.cpp:3369
+  #10  stellar::LedgerManagerImpl::sealLedgerTxnAndStoreInBucketsAndDB
+         src/ledger/LedgerManagerImpl.cpp:3419
+  #11  stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1948
+      ... 1 khung thư viện
+  #13  operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

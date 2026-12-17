@@ -1,0 +1,53 @@
+# theo dõi stellar::VerifyLedgerChainWork::verifyHistoryOfSingleCheckpoint, lần trúng 1
+===VET stellar::VerifyLedgerChainWork::verifyHistoryOfSingleCheckpoint (lần trúng 1, luồng stellar-core)
+      ... 2 khung thư viện
+  #2   stellar::XDRInputFileStream::XDRInputFileStream
+         src/util/XDRStream.h:48
+  #3   stellar::VerifyLedgerChainWork::verifyHistoryOfSingleCheckpoint
+         src/catchup/VerifyLedgerChainWork.cpp:173
+  #4   stellar::VerifyLedgerChainWork::onRun
+         src/catchup/VerifyLedgerChainWork.cpp:485
+  #5   stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #6   stellar::WorkSequence::onRun
+         src/work/WorkSequence.cpp:56
+  #7   stellar::WorkSequence::onRun
+         src/work/WorkSequence.cpp:49
+  #8   stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #9   stellar::Work::onRun
+         src/work/Work.cpp:61
+  #10  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #11  stellar::Work::onRun
+         src/work/Work.cpp:61
+  #12  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #13  operator()
+         src/work/WorkScheduler.cpp:67
+      ... 4 khung thư viện
+  #18  stellar::Scheduler::ActionQueue::runNext
+         src/util/Scheduler.cpp:159
+  #19  stellar::Scheduler::runOne
+         src/util/Scheduler.cpp:323
+      ... 1 khung thư viện
+  #21  crankStep
+         src/util/Timer.cpp:349
+  #22  stellar::VirtualClock::crank
+         src/util/Timer.cpp:400
+  #23  stellar::catchup
+         src/main/ApplicationUtils.cpp:1105
+  #24  operator()
+         src/main/CommandLine.cpp:880
+      ... 1 khung thư viện
+  #26  runWithHelp
+         src/main/CommandLine.cpp:473
+  #27  runCatchup
+         src/main/CommandLine.cpp:804
+      ... 1 khung thư viện
+  #29  run
+         src/main/CommandLine.cpp:525
+  #30  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2135
+      ... 2 khung thư viện
+===HET

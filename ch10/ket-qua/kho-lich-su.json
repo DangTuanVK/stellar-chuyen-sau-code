@@ -1,0 +1,661 @@
+{
+ "su_kien": {
+  "4": {
+   "Alice": "INIT",
+   "Bob": "INIT"
+  },
+  "5": {
+   "Bob": "LIVE"
+  },
+  "6": {
+   "Carol": "INIT"
+  },
+  "9": {
+   "Carol": "DEAD"
+  },
+  "12": {
+   "Carol": "INIT"
+  },
+  "70": {
+   "Bob": "LIVE"
+  }
+ },
+ "kho": {
+  "history": {
+   "so_tep": 4,
+   "byte": 20772
+  },
+  ".well-known": {
+   "so_tep": 1,
+   "byte": 5917
+  },
+  "ledger": {
+   "so_tep": 3,
+   "byte": 37405
+  },
+  "transactions": {
+   "so_tep": 3,
+   "byte": 1167
+  },
+  "results": {
+   "so_tep": 3,
+   "byte": 414
+  },
+  "scp": {
+   "so_tep": 3,
+   "byte": 35635
+  },
+  "bucket": {
+   "so_tep": 21,
+   "byte": 5413
+  }
+ },
+ "diem_kiem": [
+  {
+   "diem_kiem": 63,
+   "version": 2,
+   "currentLedger": 63,
+   "bucketListHash_tu_HAS": "ae842c036d22bbed2764d245c8d8fb1763ff5bb9772cb7df807508565826823d",
+   "bucketListHash_tieu_de": "ae842c036d22bbed2764d245c8d8fb1763ff5bb9772cb7df807508565826823d",
+   "hot_archive": [
+    "00000000",
+    "56317309"
+   ],
+   "tang": [
+    {
+     "tang": 0,
+     "o": "curr",
+     "bucket": "5043346d",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 0,
+     "o": "snap",
+     "bucket": "13ce21ad",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 1,
+     "o": "curr",
+     "bucket": "299ca072",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 1,
+     "o": "snap",
+     "bucket": "6f55a8c3",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 2,
+     "o": "curr",
+     "bucket": "90798b2a",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 2,
+      "INITENTRY": 1
+     }
+    },
+    {
+     "tang": 2,
+     "o": "snap",
+     "bucket": "1b269cbf",
+     "muc": {
+      "METAENTRY": 1,
+      "INITENTRY": 21,
+      "LIVEENTRY": 1
+     }
+    }
+   ],
+   "bam_tep_dung": true,
+   "tai_khoan": {
+    "Alice": [
+     [
+      2,
+      "snap",
+      "INIT",
+      4
+     ]
+    ],
+    "Bob": [
+     [
+      2,
+      "snap",
+      "INIT",
+      5
+     ]
+    ],
+    "Carol": [
+     [
+      2,
+      "curr",
+      "INIT",
+      12
+     ]
+    ]
+   },
+   "mo_phong": {
+    "Alice": [
+     [
+      2,
+      "snap",
+      "INIT",
+      4
+     ]
+    ],
+    "Bob": [
+     [
+      2,
+      "snap",
+      "INIT",
+      5
+     ]
+    ],
+    "Carol": [
+     [
+      2,
+      "curr",
+      "INIT",
+      12
+     ]
+    ]
+   },
+   "khop_mo_phong": true
+  },
+  {
+   "diem_kiem": 127,
+   "version": 2,
+   "currentLedger": 127,
+   "bucketListHash_tu_HAS": "255bc6947308010f9b39b0b7e65ea150c400d9027c45226f82ea9a7762185b96",
+   "bucketListHash_tieu_de": "255bc6947308010f9b39b0b7e65ea150c400d9027c45226f82ea9a7762185b96",
+   "hot_archive": [
+    "00000000",
+    "56317309"
+   ],
+   "tang": [
+    {
+     "tang": 0,
+     "o": "curr",
+     "bucket": "efffff5b",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 0,
+     "o": "snap",
+     "bucket": "234b5a30",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 1,
+     "o": "curr",
+     "bucket": "4e729a07",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 1,
+     "o": "snap",
+     "bucket": "241e6b26",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 2,
+     "o": "curr",
+     "bucket": "8d80eb83",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 2,
+     "o": "snap",
+     "bucket": "94692627",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 4
+     }
+    },
+    {
+     "tang": 3,
+     "o": "curr",
+     "bucket": "fd418ae6",
+     "muc": {
+      "METAENTRY": 1,
+      "INITENTRY": 22,
+      "LIVEENTRY": 1
+     }
+    }
+   ],
+   "bam_tep_dung": true,
+   "tai_khoan": {
+    "Alice": [
+     [
+      3,
+      "curr",
+      "INIT",
+      4
+     ]
+    ],
+    "Bob": [
+     [
+      2,
+      "snap",
+      "LIVE",
+      70
+     ],
+     [
+      3,
+      "curr",
+      "INIT",
+      5
+     ]
+    ],
+    "Carol": [
+     [
+      3,
+      "curr",
+      "INIT",
+      12
+     ]
+    ]
+   },
+   "mo_phong": {
+    "Alice": [
+     [
+      3,
+      "curr",
+      "INIT",
+      4
+     ]
+    ],
+    "Bob": [
+     [
+      2,
+      "snap",
+      "LIVE",
+      70
+     ],
+     [
+      3,
+      "curr",
+      "INIT",
+      5
+     ]
+    ],
+    "Carol": [
+     [
+      3,
+      "curr",
+      "INIT",
+      12
+     ]
+    ]
+   },
+   "khop_mo_phong": true
+  },
+  {
+   "diem_kiem": 191,
+   "version": 2,
+   "currentLedger": 191,
+   "bucketListHash_tu_HAS": "0fc31e1818ec994cf306cb391d5d905484498ceb84b97b554df6317b8b8773f2",
+   "bucketListHash_tieu_de": "0fc31e1818ec994cf306cb391d5d905484498ceb84b97b554df6317b8b8773f2",
+   "hot_archive": [
+    "00000000",
+    "56317309"
+   ],
+   "tang": [
+    {
+     "tang": 0,
+     "o": "curr",
+     "bucket": "ab7c1a9f",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 0,
+     "o": "snap",
+     "bucket": "19dabcaa",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 1,
+     "o": "curr",
+     "bucket": "3567613c",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 1,
+     "o": "snap",
+     "bucket": "78ea933d",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 2,
+     "o": "curr",
+     "bucket": "2e8a920b",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 1
+     }
+    },
+    {
+     "tang": 2,
+     "o": "snap",
+     "bucket": "6e20106d",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 2
+     }
+    },
+    {
+     "tang": 3,
+     "o": "curr",
+     "bucket": "f73eaf7f",
+     "muc": {
+      "METAENTRY": 1,
+      "LIVEENTRY": 4
+     }
+    },
+    {
+     "tang": 3,
+     "o": "snap",
+     "bucket": "fd418ae6",
+     "muc": {
+      "METAENTRY": 1,
+      "INITENTRY": 22,
+      "LIVEENTRY": 1
+     }
+    }
+   ],
+   "bam_tep_dung": true,
+   "tai_khoan": {
+    "Alice": [
+     [
+      3,
+      "snap",
+      "INIT",
+      4
+     ]
+    ],
+    "Bob": [
+     [
+      3,
+      "curr",
+      "LIVE",
+      70
+     ],
+     [
+      3,
+      "snap",
+      "INIT",
+      5
+     ]
+    ],
+    "Carol": [
+     [
+      3,
+      "snap",
+      "INIT",
+      12
+     ]
+    ]
+   },
+   "mo_phong": {
+    "Alice": [
+     [
+      3,
+      "snap",
+      "INIT",
+      4
+     ]
+    ],
+    "Bob": [
+     [
+      3,
+      "curr",
+      "LIVE",
+      70
+     ],
+     [
+      3,
+      "snap",
+      "INIT",
+      5
+     ]
+    ],
+    "Carol": [
+     [
+      3,
+      "snap",
+      "INIT",
+      12
+     ]
+    ]
+   },
+   "khop_mo_phong": true
+  }
+ ],
+ "bat_kip": [
+  {
+   "lenh": "catchup 127/0",
+   "cong_thuc": [
+    3,
+    127,
+    null,
+    null
+   ],
+   "lcl_sau": 127,
+   "bam_khop": true,
+   "kiem_tieu_de": [
+    127,
+    127
+   ],
+   "chay_lai": null,
+   "tep_tai": {
+    "history": 1,
+    "ledger": 1,
+    "bucket": 8
+   },
+   "bo_qua_kiem_bam_SCP": true
+  },
+  {
+   "lenh": "catchup 150/0",
+   "cong_thuc": [
+    5,
+    127,
+    128,
+    150
+   ],
+   "lcl_sau": 150,
+   "bam_khop": true,
+   "kiem_tieu_de": [
+    127,
+    150
+   ],
+   "chay_lai": [
+    128,
+    150
+   ],
+   "tep_tai": {
+    "history": 2,
+    "ledger": 2,
+    "bucket": 8,
+    "transactions": 1
+   },
+   "bo_qua_kiem_bam_SCP": true
+  },
+  {
+   "lenh": "catchup 191/100",
+   "cong_thuc": [
+    5,
+    63,
+    64,
+    191
+   ],
+   "lcl_sau": 191,
+   "bam_khop": true,
+   "kiem_tieu_de": [
+    63,
+    191
+   ],
+   "chay_lai": [
+    64,
+    191
+   ],
+   "tep_tai": {
+    "history": 2,
+    "ledger": 3,
+    "bucket": 7,
+    "transactions": 2
+   },
+   "bo_qua_kiem_bam_SCP": true
+  },
+  {
+   "lenh": "catchup 50/10",
+   "cong_thuc": [
+    4,
+    null,
+    2,
+    50
+   ],
+   "lcl_sau": 50,
+   "bam_khop": true,
+   "kiem_tieu_de": [
+    2,
+    50
+   ],
+   "chay_lai": [
+    2,
+    50
+   ],
+   "tep_tai": {
+    "history": 1,
+    "ledger": 1,
+    "transactions": 1
+   },
+   "bo_qua_kiem_bam_SCP": true
+  },
+  {
+   "lenh": "catchup 191/1000",
+   "cong_thuc": [
+    2,
+    null,
+    2,
+    191
+   ],
+   "lcl_sau": 191,
+   "bam_khop": true,
+   "kiem_tieu_de": [
+    2,
+    191
+   ],
+   "chay_lai": [
+    2,
+    191
+   ],
+   "tep_tai": {
+    "history": 1,
+    "ledger": 3,
+    "transactions": 3
+   },
+   "bo_qua_kiem_bam_SCP": true
+  }
+ ],
+ "gia_mao": [
+  {
+   "gia_mao": "một bit trong bucket fd418ae6",
+   "ma_thoat": 3,
+   "loi": [
+    [
+     "[History WARNING] FAILED verifying hash for bucket/fd/41/8a/bucket-fd418ae69ded9c9f7c2d544eb23f7dbd700325e75f123fc3fb4db44255aec5d2.xdr",
+     1
+    ],
+    [
+     "[History WARNING] expected hash: fd418ae69ded9c9f7c2d544eb23f7dbd700325e75f123fc3fb4db44255aec5d2",
+     1
+    ],
+    [
+     "[History WARNING] computed hash: cfe0ee93b9d5b2b1373cb62b3cdd580645e0e21d4c8e055b3d2184e1b797f9d1",
+     1
+    ]
+   ]
+  },
+  {
+   "gia_mao": "feePool của sổ cái 100, trường hash tính lại",
+   "ma_thoat": 3,
+   "loi": [
+    [
+     "[History ERROR] Bad hash-chain: [seq=101, hash=c447c1] wants prev hash 3b8e61 but actual prev hash is 4d6a00",
+     1
+    ],
+    [
+     "[History ERROR] Catchup material failed verification - hash mismatch, propagating failure",
+     1
+    ],
+    [
+     "[History ERROR] One or more of history archives may be corrupted. Update HISTORY configuration entry to only contain valid ones.",
+     1
+    ]
+   ]
+  },
+  {
+   "gia_mao": "không; --trusted-hash đúng",
+   "ma_thoat": 0,
+   "loi": [],
+   "bo_qua_kiem_bam_SCP": false
+  },
+  {
+   "gia_mao": "không; --trusted-hash sai",
+   "ma_thoat": 3,
+   "loi": [
+    [
+     "[History ERROR] Checkpoint does not agree with checkpoint ahead: current [seq=191, hash=c856ee], verified: [seq=191, hash=000000]",
+     1
+    ],
+    [
+     "[History ERROR] Catchup material failed verification - hash mismatch, propagating failure",
+     1
+    ],
+    [
+     "[History ERROR] One or more of history archives may be corrupted. Update HISTORY configuration entry to only contain valid ones.",
+     1
+    ]
+   ]
+  }
+ ]
+}

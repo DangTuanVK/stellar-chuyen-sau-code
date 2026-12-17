@@ -1,0 +1,22 @@
+# theo dõi stellar::BucketLevel<stellar::LiveBucket>::snap, lần trúng 2
+===VET stellar::BucketLevel<stellar::LiveBucket>::snap (lần trúng 2, luồng stellar-core)
+      ... 2 khung thư viện
+  #2   stellar::BucketLevel<stellar::LiveBucket>::snap
+         src/bucket/BucketListBase.cpp:322
+  #3   stellar::BucketListBase<stellar::LiveBucket>::addBatchInternal<stellar::LedgerEntryRefs, stellar::LedgerEntryRefs, stellar::LedgerKeyRefs>
+         src/bucket/BucketListBase.cpp:767
+  #4   stellar::LiveBucketList::addBatch
+         src/bucket/LiveBucketList.cpp:21
+  #5   stellar::BucketManager::addLiveBatch
+         src/bucket/BucketManager.cpp:1041
+  #6   stellar::LedgerManagerImpl::finalizeLedgerTxnChanges
+         src/ledger/LedgerManagerImpl.cpp:3369
+  #7   stellar::LedgerManagerImpl::sealLedgerTxnAndStoreInBucketsAndDB
+         src/ledger/LedgerManagerImpl.cpp:3419
+  #8   stellar::LedgerManagerImpl::applyLedger
+         src/ledger/LedgerManagerImpl.cpp:1948
+      ... 1 khung thư viện
+  #10  operator()
+         src/main/ApplicationImpl.cpp:1635
+      ... 13 khung thư viện
+===HET

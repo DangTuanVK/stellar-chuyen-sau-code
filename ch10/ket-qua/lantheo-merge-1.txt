@@ -1,0 +1,14 @@
+# theo dõi stellar::BucketOutputIterator<stellar::LiveBucket>::getBucket, lần trúng 1
+===VET stellar::BucketOutputIterator<stellar::LiveBucket>::getBucket (lần trúng 1, luồng stellar-core)
+      ... 3 khung thư viện
+  #3   stellar::BucketOutputIterator<stellar::LiveBucket>::getBucket
+         src/bucket/BucketOutputIterator.cpp:175
+  #4   stellar::BucketBase<stellar::LiveBucket, stellar::LiveBucketIndex>::merge
+         src/bucket/BucketBase.cpp:426
+  #5   stellar::FutureBucket<stellar::LiveBucket>::startMerge(stellar::Application&, unsigned int, bool, unsigned int)::{lambda()#1}::operator()()
+         src/bucket/FutureBucket.cpp:424
+      ... 16 khung thư viện
+  #22  operator()
+         src/main/ApplicationImpl.cpp:1587
+      ... 13 khung thư viện
+===HET

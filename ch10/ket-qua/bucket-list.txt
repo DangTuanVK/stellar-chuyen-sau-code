@@ -1,0 +1,80 @@
+== Bảng 11 tầng: tầng, levelSize, levelHalf, chu kỳ đổi curr, chu kỳ đổi snap, tuổi tối đa (5 s/sổ cái)
+0 4 2 1 2 0.01 giờ
+1 16 8 2 8 0.02 giờ
+2 64 32 8 32 0.09 giờ
+3 256 128 32 128 0.36 giờ
+4 1024 512 128 512 1.42 giờ
+5 4096 2048 512 2048 5.69 giờ
+6 16384 8192 2048 8192 22.76 giờ
+7 65536 32768 8192 32768 91.02 giờ
+8 262144 131072 32768 131072 364.09 giờ
+9 1048576 524288 131072 524288 1456.36 giờ
+10 4194304 2097152 524288 - 5825.42 giờ
+== Ví dụ trong chú thích BucketListBase.h, sổ cái 0x11f9ab = 1178027
+0x2/0x2 0x4/0x8 0x10/0x20 0x40/0x80 0x200/0x200 0x200/0x800 0x2000/0x2000 0x8000/0x8000 0x20000/0x20000 0x20000/0x80000 0x2aaab/0x0
+== Mục ghi ở sổ cái 1000, không sửa nữa
+1000 tầng 0 curr
+1002 tầng 0 snap
+1004 tầng 1 curr
+1008 tầng 1 snap
+1016 tầng 2 curr
+1024 tầng 2 snap
+1056 tầng 3 curr
+1152 tầng 3 snap
+1280 tầng 4 curr
+1536 tầng 4 snap
+2048 tầng 5 curr
+4096 tầng 5 snap
+6144 tầng 6 curr
+8192 tầng 6 snap
+16384 tầng 7 curr
+32768 tầng 7 snap
+65536 tầng 8 curr
+131072 tầng 8 snap
+== Một khóa: tạo ở 3, sửa ở 5, xóa ở 9, tạo lại ở 12 (bài tập)
+1 []
+2 []
+3 [(0, 'curr', 'INIT', 3)]
+4 [(0, 'snap', 'INIT', 3)]
+5 [(0, 'curr', 'LIVE', 5), (0, 'snap', 'INIT', 3)]
+6 [(0, 'snap', 'LIVE', 5), (1, 'curr', 'INIT', 3)]
+7 [(0, 'snap', 'LIVE', 5), (1, 'curr', 'INIT', 3)]
+8 [(1, 'curr', 'LIVE', 5), (1, 'snap', 'INIT', 3)]
+9 [(0, 'curr', 'DEAD', 9), (1, 'curr', 'LIVE', 5), (1, 'snap', 'INIT', 3)]
+10 [(0, 'snap', 'DEAD', 9), (1, 'curr', 'LIVE', 5), (1, 'snap', 'INIT', 3)]
+11 [(0, 'snap', 'DEAD', 9), (1, 'curr', 'LIVE', 5), (1, 'snap', 'INIT', 3)]
+12 [(0, 'curr', 'INIT', 12), (1, 'curr', 'DEAD', 9), (1, 'snap', 'INIT', 3)]
+13 [(0, 'curr', 'INIT', 12), (1, 'curr', 'DEAD', 9), (1, 'snap', 'INIT', 3)]
+14 [(0, 'snap', 'INIT', 12), (1, 'curr', 'DEAD', 9), (1, 'snap', 'INIT', 3)]
+15 [(0, 'snap', 'INIT', 12), (1, 'curr', 'DEAD', 9), (1, 'snap', 'INIT', 3)]
+16 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+17 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+18 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+19 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+20 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+21 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+22 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+23 [(1, 'curr', 'INIT', 12), (1, 'snap', 'DEAD', 9), (2, 'curr', 'INIT', 3)]
+24 [(1, 'snap', 'INIT', 12)]
+25 [(1, 'snap', 'INIT', 12)]
+26 [(1, 'snap', 'INIT', 12)]
+27 [(1, 'snap', 'INIT', 12)]
+28 [(1, 'snap', 'INIT', 12)]
+29 [(1, 'snap', 'INIT', 12)]
+30 [(1, 'snap', 'INIT', 12)]
+31 [(1, 'snap', 'INIT', 12)]
+32 [(2, 'curr', 'INIT', 12)]
+33 [(2, 'curr', 'INIT', 12)]
+34 [(2, 'curr', 'INIT', 12)]
+35 [(2, 'curr', 'INIT', 12)]
+36 [(2, 'curr', 'INIT', 12)]
+37 [(2, 'curr', 'INIT', 12)]
+38 [(2, 'curr', 'INIT', 12)]
+39 [(2, 'curr', 'INIT', 12)]
+40 [(2, 'curr', 'INIT', 12)]
+== Quét trục xuất: byte quét được trước khi bucket đổi, 100000 byte/sổ cái
+6 204800000 819200000
+7 819200000 3276800000
+8 3276800000 13107200000
+9 13107200000 52428800000
+10 52428800000 -

@@ -1,0 +1,69 @@
+# theo dõi stellar::BucketManager::assumeState, lần trúng 2
+===VET stellar::BucketManager::assumeState (lần trúng 2, luồng stellar-core)
+  #0   stellar::BucketManager::assumeState
+         src/bucket/BucketManager.cpp:1338
+  #1   operator()
+         src/catchup/AssumeStateWork.cpp:95
+      ... 4 khung thư viện
+  #6   stellar::WorkWithCallback::onRun
+         src/work/WorkWithCallback.cpp:30
+  #7   stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #8   stellar::WorkSequence::onRun
+         src/work/WorkSequence.cpp:56
+  #9   stellar::WorkSequence::onRun
+         src/work/WorkSequence.cpp:49
+  #10  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #11  stellar::Work::onRun
+         src/work/Work.cpp:61
+  #12  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #13  stellar::Work::onRun
+         src/work/Work.cpp:61
+  #14  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #15  stellar::WorkSequence::onRun
+         src/work/WorkSequence.cpp:56
+  #16  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #17  stellar::WorkSequence::onRun
+         src/work/WorkSequence.cpp:56
+  #18  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #19  stellar::Work::onRun
+         src/work/Work.cpp:61
+  #20  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #21  stellar::Work::onRun
+         src/work/Work.cpp:61
+  #22  stellar::BasicWork::crankWork
+         src/work/BasicWork.cpp:387
+  #23  operator()
+         src/work/WorkScheduler.cpp:67
+      ... 4 khung thư viện
+  #28  stellar::Scheduler::ActionQueue::runNext
+         src/util/Scheduler.cpp:159
+  #29  stellar::Scheduler::runOne
+         src/util/Scheduler.cpp:323
+      ... 1 khung thư viện
+  #31  crankStep
+         src/util/Timer.cpp:349
+  #32  stellar::VirtualClock::crank
+         src/util/Timer.cpp:400
+  #33  stellar::catchup
+         src/main/ApplicationUtils.cpp:1105
+  #34  operator()
+         src/main/CommandLine.cpp:880
+      ... 1 khung thư viện
+  #36  runWithHelp
+         src/main/CommandLine.cpp:473
+  #37  runCatchup
+         src/main/CommandLine.cpp:804
+      ... 1 khung thư viện
+  #39  run
+         src/main/CommandLine.cpp:525
+  #40  stellar::handleCommandLine
+         src/main/CommandLine.cpp:2135
+      ... 2 khung thư viện
+===HET
