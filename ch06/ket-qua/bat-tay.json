@@ -1,0 +1,218 @@
+{
+ "khoa_nut_gia": "GC2TSRZV34E5GVYPLBXPCKYJZQWKMBRRGZPHCWCISFSQNZYUDQRA5GBD",
+ "hello_cua_nut_A": {
+  "nut": "A",
+  "ledgerVersion": 30,
+  "overlayVersion": 43,
+  "overlayMinVersion": 42,
+  "versionStr": "v30.0.0",
+  "listeningPort": 12120,
+  "cert_con_han_giay": 3577,
+  "cert_chu_ky_dung": true,
+  "khoa_curve25519_nut": "ff8e4ef76f9eb2756099e327cda7f5ab4e80947fd64b77de49ee8f6f88fde457"
+ },
+ "phien_day_du": {
+  "auth_cua_nut": true,
+  "so_thong_diep": 91,
+  "moi_mac_dung": true,
+  "moi_seq_dung": true,
+  "seq_dau_cuoi": [
+   0,
+   90
+  ],
+  "dem_theo_loai": {
+   "AUTH": 1,
+   "PEERS": 1,
+   "SEND_MORE_EXTENDED": 1,
+   "GET_SCP_STATE": 1,
+   "SCP_MESSAGE": 86,
+   "GET_SCP_QUORUMSET": 1
+  },
+  "vai_thong_diep_scp": [
+   {
+    "nut": "D",
+    "slot": 2,
+    "pha": "SCP_ST_NOMINATE",
+    "byte_xdr": 984
+   },
+   {
+    "nut": "B",
+    "slot": 2,
+    "pha": "SCP_ST_NOMINATE",
+    "byte_xdr": 828
+   },
+   {
+    "nut": "A",
+    "slot": 2,
+    "pha": "SCP_ST_NOMINATE",
+    "byte_xdr": 828
+   },
+   {
+    "nut": "C",
+    "slot": 2,
+    "pha": "SCP_ST_NOMINATE",
+    "byte_xdr": 828
+   },
+   {
+    "nut": "D",
+    "slot": 2,
+    "pha": "SCP_ST_EXTERNALIZE",
+    "byte_xdr": 360
+   },
+   {
+    "nut": "B",
+    "slot": 2,
+    "pha": "SCP_ST_EXTERNALIZE",
+    "byte_xdr": 360
+   }
+  ],
+  "scp_slot": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "scp_theo_pha": {
+   "SCP_ST_CONFIRM": 8,
+   "SCP_ST_EXTERNALIZE": 23,
+   "SCP_ST_NOMINATE": 31,
+   "SCP_ST_PREPARE": 24
+  },
+  "scp_theo_nut": {
+   "A": 22,
+   "B": 22,
+   "C": 22,
+   "D": 20
+  },
+  "so_cai_nut_A_luc_dong": 7,
+  "send_more_dau": [
+   200,
+   300000
+  ]
+ },
+ "phep_thu": {
+  "sai_so_thu_tu": {
+   "nhan": [
+    {
+     "loai": "PEERS",
+     "seq": 1,
+     "byte": 100,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "SEND_MORE_EXTENDED",
+     "seq": 2,
+     "byte": 56,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "GET_SCP_STATE",
+     "seq": 3,
+     "byte": 52,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "ERROR_MSG",
+     "seq": 0,
+     "byte": 80,
+     "loi": {
+      "ma": "ERR_AUTH",
+      "thong_diep": "unexpected auth sequence"
+     }
+    }
+   ],
+   "ket_thuc": "nút đóng kết nối (ConnectionError)"
+  },
+  "mac_hong": {
+   "nhan": [
+    {
+     "loai": "PEERS",
+     "seq": 1,
+     "byte": 100,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "SEND_MORE_EXTENDED",
+     "seq": 2,
+     "byte": 56,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "GET_SCP_STATE",
+     "seq": 3,
+     "byte": 52,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "ERROR_MSG",
+     "seq": 0,
+     "byte": 72,
+     "loi": {
+      "ma": "ERR_AUTH",
+      "thong_diep": "unexpected MAC"
+     }
+    }
+   ],
+   "ket_thuc": "nút đóng kết nối (ConnectionError)"
+  },
+  "chung_chi_sai_mang": {
+   "nhan": [],
+   "ket_thuc": "nút đóng kết nối (ConnectionError)"
+  },
+  "hello_sai_mang": {
+   "nhan": [
+    {
+     "loai": "HELLO",
+     "seq": 0,
+     "byte": 284
+    },
+    {
+     "loai": "ERROR_MSG",
+     "seq": 0,
+     "byte": 80,
+     "loi": {
+      "ma": "ERR_CONF",
+      "thong_diep": "wrong network passphrase"
+     }
+    }
+   ],
+   "ket_thuc": "nút đóng kết nối (ConnectionError)"
+  },
+  "co_auth_sai": {
+   "nhan": [
+    {
+     "loai": "AUTH",
+     "seq": 0,
+     "byte": 52,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "PEERS",
+     "seq": 1,
+     "byte": 100,
+     "mac_dung": true,
+     "seq_dung": true
+    },
+    {
+     "loai": "ERROR_MSG",
+     "seq": 0,
+     "byte": 84,
+     "loi": {
+      "ma": "ERR_CONF",
+      "thong_diep": "flow control bytes disabled"
+     }
+    }
+   ],
+   "ket_thuc": "nút đóng kết nối (ConnectionError)"
+  }
+ }
+}

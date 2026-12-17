@@ -37,6 +37,10 @@ TAY = {
     (5, "shouldConvertWithOffers(std::optional<ExchangedQuantities> const& poolExchange,"): [
         ("core", "src/transactions/OfferExchange.cpp",
          "shouldConvertWithOffers(std::optional<ExchangedQuantities> const& poolExchange,", -1)],
+    # Dòng đầu "HmacSha256Key" trùng với getSharedKey ở phía trên cùng tệp.
+    (6, "PeerAuth::getSendingMacKey(Curve25519Public const& remotePublic,"): [
+        ("core", "src/overlay/PeerAuth.cpp",
+         "PeerAuth::getSendingMacKey(Curve25519Public const& remotePublic,", -1)],
 }
 da_dung = set()
 DU_PHONG = ("proto", "docs")  # kho tài liệu: chỉ dò khi các kho mã không khớp đủ

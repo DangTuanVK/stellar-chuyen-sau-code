@@ -101,7 +101,7 @@ def cho(dieu_kien, mo_ta, han=120, buoc=0.5):
 # ---------------------------------------------------------------- cấu hình
 
 def cfg_nut(ten, http_port, peer_port, query_port, doc_lap, manual_close=False,
-            quorum=None, peers=()):
+            quorum=None, peers=(), them=()):
     kp = khoa_nut(ten)
     d = [
         "# Sinh bởi code/mang/nut.py; khóa nút: sha256(\"stellar-chuyen-sau/nut-%s\")" % ten,
@@ -131,6 +131,8 @@ def cfg_nut(ten, http_port, peer_port, query_port, doc_lap, manual_close=False,
             # dừng ở phần lẻ của giây; manualclose không kèm closeTime khi đó vấp
             # releaseAssert(t >= mVirtualNow). Chu kỳ 1000 ms giữ đồng hồ ảo ở giây nguyên.
             d += ["MANUAL_CLOSE=true", "FLOOD_DEMAND_PERIOD_MS=1000"]
+        # Dòng cấu hình thêm (vd. MAX_DEX_TX_OPERATIONS_IN_TX_SET=4 ở Chương 6).
+        d += list(them)
         d += ["", "[QUORUM_SET]", "THRESHOLD_PERCENT=100", 'VALIDATORS=["$self"]']
     else:
         d += ["RUN_STANDALONE=false", "FAILURE_SAFETY=1",
@@ -212,7 +214,8 @@ def dong_tay(cong, bien=300, so_lan_thu=12):
 def lenh_doclap(a):
     os.makedirs(a.thu_muc, exist_ok=True)
     with open(os.path.join(a.thu_muc, "stellar-core.cfg"), "w") as f:
-        f.write(cfg_nut("doc-lap", a.http, a.peer, a.http + 1, True, a.manual_close))
+        f.write(cfg_nut("doc-lap", a.http, a.peer, a.http + 1, True, a.manual_close,
+                        them=a.them or ()))
     t0 = time.time()
     chay_core(a.thu_muc, "new-db")
     pid = chay_core(a.thu_muc, "run", nen=True)
@@ -409,7 +412,9 @@ def main():
     s = p.add_subparsers(dest="lenh")
     x = s.add_parser("doclap"); x.add_argument("thu_muc")
     x.add_argument("--http", type=int, default=11700); x.add_argument("--peer", type=int, default=11720)
-    x.add_argument("--manual-close", action="store_true"); x.set_defaults(f=lenh_doclap)
+    x.add_argument("--manual-close", action="store_true")
+    x.add_argument("--them", action="append", help="dòng cấu hình thêm, lặp lại được")
+    x.set_defaults(f=lenh_doclap)
     x = s.add_parser("dung"); x.add_argument("thu_muc"); x.set_defaults(f=lenh_dung)
     x = s.add_parser("mang4"); x.add_argument("thu_muc")
     x.add_argument("--http", type=int, default=11710); x.add_argument("--peer", type=int, default=11730)

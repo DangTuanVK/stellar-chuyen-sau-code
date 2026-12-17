@@ -1,0 +1,252 @@
+{
+ "nang_cap": "",
+ "max_tx_set_size": 300,
+ "A": {
+  "gui": {
+   "T1": {
+    "status": "PENDING"
+   },
+   "T2": {
+    "status": "PENDING"
+   },
+   "T3": {
+    "status": "PENDING"
+   },
+   "T4": {
+    "status": "PENDING"
+   },
+   "T5": {
+    "status": "PENDING"
+   },
+   "T6": {
+    "status": "PENDING"
+   },
+   "T7": {
+    "status": "PENDING"
+   },
+   "T8": {
+    "status": "PENDING"
+   }
+  },
+  "so_cai_dau": 8,
+  "ket_qua": {
+   "T1": {
+    "so_cai": 8,
+    "ma": "txSUCCESS",
+    "phi_thu": 22500
+   },
+   "T2": {
+    "so_cai": 8,
+    "ma": "txSUCCESS",
+    "phi_thu": 24000
+   },
+   "T3": {
+    "so_cai": 9,
+    "ma": "txSUCCESS",
+    "phi_thu": 10000
+   },
+   "T4": {
+    "so_cai": 8,
+    "ma": "txSUCCESS",
+    "phi_thu": 24000
+   },
+   "T5": {
+    "so_cai": 8,
+    "ma": "txSUCCESS",
+    "phi_thu": 7500
+   },
+   "T6": {
+    "so_cai": 9,
+    "ma": "txSUCCESS",
+    "phi_thu": 9000
+   },
+   "T7": {
+    "so_cai": 8,
+    "ma": "txSUCCESS",
+    "phi_thu": 7500
+   },
+   "T8": {
+    "so_cai": 9,
+    "ma": "txSUCCESS",
+    "phi_thu": 6000
+   }
+  },
+  "tap_giao_dich": {
+   "8": [
+    {
+     "gia_co_so": 250,
+     "so_giao_dich": 3,
+     "so_thao_tac": 150
+    },
+    {
+     "gia_co_so": 400,
+     "so_giao_dich": 2,
+     "so_thao_tac": 120
+    }
+   ],
+   "9": [
+    {
+     "gia_co_so": 100,
+     "so_giao_dich": 3,
+     "so_thao_tac": 250
+    }
+   ]
+  },
+  "mo_phong": {
+   "chon": [
+    "T1",
+    "T4",
+    "T2",
+    "T5",
+    "T7"
+   ],
+   "gia_co_so": [
+    250,
+    400
+   ],
+   "phi_thu": {
+    "T1": 22500,
+    "T4": 24000,
+    "T2": 24000,
+    "T5": 7500,
+    "T7": 7500
+   }
+  },
+  "khop_mo_phong": true,
+  "nhat_ky_surge": [
+   "[Herder WARNING] classic phase: surge pricing for 'generic' lane is in effect with base fee=250, baseFee=100",
+   "[Herder WARNING] classic phase: surge pricing for 'DEX' lane is in effect with base fee=400, baseFee=100"
+  ]
+ },
+ "B": {
+  "gui": {
+   "U1": {
+    "status": "PENDING"
+   },
+   "U2": {
+    "status": "PENDING"
+   },
+   "U3": {
+    "status": "PENDING"
+   },
+   "U4": {
+    "status": "PENDING"
+   },
+   "U5": {
+    "status": "PENDING"
+   },
+   "U6": {
+    "status": "PENDING"
+   },
+   "V1": {
+    "status": "ERROR",
+    "ma": "txINSUFFICIENT_FEE",
+    "fee_charged": 30001
+   },
+   "V2 (phí 30001)": {
+    "status": "PENDING"
+   },
+   "U1 gửi lại": {
+    "status": "TRY_AGAIN_LATER"
+   }
+  },
+  "mo_phong_phi_de_day_ra": 30001,
+  "so_cai_luc_cam": 9,
+  "gui_lai_U1_sau_moi_so_cai": [
+   {
+    "so_cai_da_dong": 1,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 2,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 3,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 4,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 5,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 6,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 7,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 8,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 9,
+    "status": "TRY_AGAIN_LATER"
+   },
+   {
+    "so_cai_da_dong": 10,
+    "status": "PENDING"
+   }
+  ],
+  "ket_qua": {
+   "U1": {
+    "so_cai": 20,
+    "ma": "txSUCCESS",
+    "phi_thu": 10000
+   },
+   "U2": {
+    "so_cai": 11,
+    "ma": "txSUCCESS",
+    "phi_thu": 10000
+   },
+   "U3": {
+    "so_cai": 11,
+    "ma": "txSUCCESS",
+    "phi_thu": 10000
+   },
+   "U4": {
+    "so_cai": 10,
+    "ma": "txSUCCESS",
+    "phi_thu": 33000
+   },
+   "U5": {
+    "so_cai": 10,
+    "ma": "txSUCCESS",
+    "phi_thu": 33000
+   },
+   "U6": {
+    "so_cai": 10,
+    "ma": "txSUCCESS",
+    "phi_thu": 33000
+   },
+   "V2": {
+    "so_cai": 11,
+    "ma": "txSUCCESS",
+    "phi_thu": 10000
+   }
+  },
+  "tap_giao_dich": {
+   "10": [
+    {
+     "gia_co_so": 330,
+     "so_giao_dich": 3,
+     "so_thao_tac": 300
+    }
+   ],
+   "11": [
+    {
+     "gia_co_so": 100,
+     "so_giao_dich": 3,
+     "so_thao_tac": 300
+    }
+   ],
+   "12": []
+  }
+ }
+}
