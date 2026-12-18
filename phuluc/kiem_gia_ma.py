@@ -13,7 +13,10 @@ Mỗi hàm dưới đây dịch một giả mã đúng từng dòng, không dùn
             "Bốn mốc của giao thức lá phiếu" (8)             so với ch08/scp_sim.py:Node
   DanhSachGiaMa  Thuật toán "Thêm thay đổi của một sổ cái
             vào Bucket List" (10)                            so với ch10/bucket_list.py:BucketListNho
-Hai lớp cuối dùng lại các phép tính cơ sở của mô phỏng (bỏ phiếu liên bang, tập lá phiếu đáng thử,
+  kiem_pha  Thuật toán "Kiểm một pha Soroban song song" (9)  so với định nghĩa theo từng cặp của CAP-63
+  TrucXuatGiaMa  Thuật toán "Quét và trục xuất" (10)         không có mô phỏng để so: kiểm các tính chất
+            (ngân sách byte, trần số mục, chỉ trục xuất mục hết hạn, không sót) trên Bucket List của DanhSachGiaMa
+Hai lớp NutGiaMa và DanhSachGiaMa dùng lại các phép tính cơ sở của mô phỏng (bỏ phiếu liên bang, tập lá phiếu đáng thử,
 phát thông điệp; hình học không dùng lại) và viết lại trình tự điều khiển theo giả mã.
 Kết quả: ket-qua/kiem-gia-ma.txt."""
 import itertools
@@ -510,6 +513,186 @@ def thu_them_lo(N, L):
     return "khớp %d lần chạy, mỗi lần %d sổ cái (curr, snap, next của 11 tầng sau từng sổ cái)" % (N, L)
 
 
+# ---------------------------------------------------------------- Chương 9, kiểm pha song song
+def kiem_pha(P, C, L):
+    """Thuật toán "Kiểm một pha Soroban song song", từ dòng 3. Giao dịch là bộ (I, RO, RW)."""
+    for g in P:
+        if len(g) > C:
+            return "cum"
+    Itt = 0
+    for g in P:
+        m = 0
+        for c in g:
+            m = max(m, sum(t[0] for t in c))
+        Itt += m
+    if Itt > L:
+        return "lenh"
+    for g in P:
+        ROg, RWg = set(), set()
+        for c in g:
+            ROc, RWc = set(), set()
+            for I, ROt, RWt in c:
+                if ROt & RWg or RWt & (ROg | RWg):
+                    return "xung dot"
+                ROc |= ROt
+                RWc |= RWt
+            ROg |= ROc
+            RWg |= RWc
+    return "hop le"
+
+
+def kiem_pha_dinh_nghia(P, C, L):
+    """Điều kiện 2, 4, 3 của CAP-63 viết theo định nghĩa: xét từng cặp giao dịch ở hai cụm khác nhau."""
+    if any(len(g) > C for g in P):
+        return "cum"
+    if sum(max(sum(t[0] for t in c) for c in g) for g in P) > L:
+        return "lenh"
+    for g in P:
+        for c1, c2 in itertools.combinations(g, 2):
+            for (_, ro1, rw1), (_, ro2, rw2) in itertools.product(c1, c2):
+                if rw1 & (ro2 | rw2) or rw2 & (ro1 | rw1):
+                    return "xung dot"
+    return "hop le"
+
+
+def thu_kiem_pha(N):
+    dem = {}
+    for _ in range(N):
+        nk = random.choice((6, 12, 40))
+        P = [[[(random.randint(1, 30),
+                set(random.sample(range(nk), random.randint(0, 2))),
+                set(random.sample(range(nk), random.randint(0, 2))))
+               for _ in range(random.randint(1, 3))]
+              for _ in range(random.randint(1, 4))]
+             for _ in range(random.randint(1, 3))]
+        C, L = random.randint(2, 4), random.randint(40, 160)
+        a, b = kiem_pha(P, C, L), kiem_pha_dinh_nghia(P, C, L)
+        assert a == b, (P, C, L, a, b)
+        dem[a] = dem.get(a, 0) + 1
+    return "khớp %d pha ngẫu nhiên với định nghĩa theo từng cặp (%s)" % (
+        N, ", ".join("%s: %d" % kv for kv in sorted(dem.items())))
+
+
+# ---------------------------------------------------------------- Chương 10, quét và trục xuất
+CO = lambda e: 8 + 4 * (e[0][1] % 5)  # noqa: E731  số byte của một mục trong mô hình
+
+
+class TrucXuatGiaMa:
+    """Thuật toán "Quét và trục xuất cho sổ cái l" trên Bucket List của DanhSachGiaMa.
+
+    Khóa (0, k) là mục dữ liệu Soroban, giá trị (loại 'T'/'P', phiên bản); khóa (1, k) là mục TTL, giá trị
+    liveUntil. dl, ttl là trạng thái hiện hành (ảnh chụp sau sổ cái vừa đóng)."""
+
+    def __init__(self, s, M, i0):
+        self.bl, self.s, self.M, self.i0 = DanhSachGiaMa(), s, M, i0
+        self.dl, self.ttl, self.ptr = {}, {}, (i0, 0, 0)  # b = 0: curr, 1: snap
+        self.hot, self.da_doc = [], 0
+
+    def bucket(self, i, b):
+        return self.bl.snap[i] if b else self.bl.curr[i]
+
+    def ke(self, i, b):
+        if b == 0 and i < 10:
+            return i, 1
+        return (i + 1, 0) if i < 10 else (self.i0, 0)
+
+    def quet(self, l, p):
+        half = lambda j: 2 ** (2 * j + 1)  # noqa: E731
+        i, b, o = p
+        if i < self.i0:
+            i, b, o = self.i0, 0, 0
+        if (l - 1) % half(i - 1 if b == 0 else i) == 0:
+            o = 0
+        i1, b1, n, E = i, b, self.s, []
+        self.da_doc = 0
+        while True:
+            H = []
+            while n > 0:
+                B, vt, e = self.bucket(i, b), 0, None
+                for x in B:
+                    if vt == o:
+                        e = x
+                        break
+                    vt += CO(x)
+                if e is None:
+                    assert vt == o, "con trỏ lệch khỏi biên mục"
+                    break
+                o2 = o + CO(e)
+                self.da_doc += o2 - o
+                n, o = max(0, n - (o2 - o)), o2
+                if e[1] in ("INIT", "LIVE") and e[0][0] == 0 and all(x[0][0] != e[0] for x in E):
+                    H.append((e, (i, b, o)))
+            for e, q in H:
+                k = e[0][1]
+                if k in self.ttl and self.ttl[k] < l:
+                    if e[2][0] == "P":
+                        e = (e[0], "LIVE", self.dl[k])
+                    E.append((e, q))
+            if n > 0:
+                (i, b), o = self.ke(i, b), 0
+            if n == 0 or (i, b) == (i1, b1):
+                break
+        return E, (i, b, o)
+
+    def truc_xuat(self, l, K, lo, kq):
+        E, p = kq  # kết quả của quet(l, ...) trên ảnh chụp sau sổ cái l - 1
+        E = [(e, q) for e, q in E if (1, e[0][1]) not in K]
+        pm, d, ds = p, 0, []
+        for e, q in E:
+            if not d < self.M:
+                break
+            k = e[0][1]
+            assert k in self.dl and self.ttl[k] < l and (0, k) not in K, "trục xuất mục còn hạn hoặc đã xóa"
+            assert e[2] == self.dl[k] or e[2][0] == "T", "mục PERSISTENT vào Hot Archive không phải bản mới nhất"
+            del self.dl[k], self.ttl[k]
+            lo[(0, k)] = lo[(1, k)] = ("DEAD", None)
+            d, pm = d + 1, q
+            ds.append(k)
+            if e[2][0] == "P":
+                self.hot.append((k, e[2]))
+        if d < self.M:
+            pm = p
+        # con trỏ mới không vượt qua ứng viên nào chưa xử lý, và không lùi khi đã xử lý hết
+        assert pm == (E[d - 1][1] if d < len(E) else p) or (d == len(E) == self.M and pm == E[-1][1])
+        self.ptr = pm
+        return ds
+
+
+def thu_truc_xuat(N, L):
+    tong, lon = 0, 0
+    for _ in range(N):
+        m = TrucXuatGiaMa(random.choice((60, 150, 400)), random.choice((1, 3, 100)), random.choice((1, 2, 3)))
+        ver = 0
+        for l in range(1, 2 * L + 1):
+            lo, K = {}, set()
+            kq = m.quet(l, m.ptr)  # luồng phụ: chạy trước các giao dịch của sổ cái l
+            if l <= L:  # nửa đầu: giao dịch tạo, sửa, gia hạn, khôi phục; nửa sau: sổ cái rỗng
+                for k in random.sample(range(120), random.randint(0, 4)):
+                    ver += 1
+                    if k not in m.dl:
+                        m.dl[k], m.ttl[k] = (random.choice("TP"), ver), l + random.randint(0, 30)
+                        lo[(0, k)], lo[(1, k)] = ("INIT", m.dl[k]), ("INIT", m.ttl[k])
+                        K |= {(0, k), (1, k)}
+                    elif m.ttl[k] >= l or m.dl[k][0] == "P":  # còn hạn: gia hạn (và có thể sửa); hết hạn: khôi phục
+                        if m.ttl[k] >= l and random.random() < 0.5:
+                            m.dl[k] = (m.dl[k][0], ver)
+                            lo[(0, k)] = ("LIVE", m.dl[k])
+                            K.add((0, k))
+                        m.ttl[k] = l + random.randint(0, 30)
+                        lo[(1, k)] = ("LIVE", m.ttl[k])
+                        K.add((1, k))
+            ds = m.truc_xuat(l, K, lo, kq)
+            assert m.da_doc < m.s + 24 + 1 and len(ds) <= m.M and len(set(ds)) == len(ds)
+            tong, lon = tong + len(ds), max(lon, m.da_doc)
+            m.bl.them(l, [(k, lo[k][0], lo[k][1]) for k in sorted(lo)])
+        con = [k for k in m.dl if m.ttl[k] < 2 * L]
+        assert not con, ("còn mục hết hạn chưa bị trục xuất", m.s, m.M, m.i0, con)
+        assert len(m.hot) == len(set(m.hot))
+    return ("%d lần chạy, mỗi lần %d sổ cái có giao dịch và %d sổ cái rỗng: mỗi lần quét đọc không quá s byte "
+            "cộng một mục (nhiều nhất %d byte), mỗi sổ cái trục xuất không quá M mục, chỉ trục xuất mục hết hạn và "
+            "bản mới nhất, cuối cùng không còn mục hết hạn (%d mục bị trục xuất)" % (N, L, L, lon, tong))
+
+
 if __name__ == "__main__":
     random.seed(2015)
     ra = ["Chương 5, khớp hai lệnh:        " + thu_khop(200000),
@@ -517,8 +700,10 @@ if __name__ == "__main__":
           "Chương 7, kiểm giao quorum:     " + thu_giao(3000),
           "Chương 8, khoảng cam kết:       " + thu_khoang(20000),
           "Chương 8, thông điệp lá phiếu:  " + thu_la_phieu(4000),
+          "Chương 9, kiểm pha song song:   " + thu_kiem_pha(20000),
           "Chương 10, hợp nhất bucket:     " + thu_hop(50000),
-          "Chương 10, thêm lô vào danh sách: " + thu_them_lo(20, 3000)]
+          "Chương 10, thêm lô vào danh sách: " + thu_them_lo(20, 3000),
+          "Chương 10, quét và trục xuất:   " + thu_truc_xuat(30, 1500)]
     print("\n".join(ra))
     (Path(__file__).resolve().parent / "ket-qua").mkdir(exist_ok=True)
     (Path(__file__).resolve().parent / "ket-qua" / "kiem-gia-ma.txt").write_text("\n".join(ra) + "\n", encoding="utf8")
