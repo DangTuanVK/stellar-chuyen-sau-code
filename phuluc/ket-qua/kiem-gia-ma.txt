@@ -2,4 +2,6 @@ Chương 5, khớp hai lệnh:        khớp 200000 bộ (thuong 66875, gui 6668
 Chương 6, chọn giao dịch:       khớp 20000 bộ
 Chương 7, kiểm giao quorum:     khớp 3000 mạng ngẫu nhiên 3-7 nút, cả với vét cạn (có giao: 1526, không giao: 1474)
 Chương 8, khoảng cam kết:       khớp 20000 bộ
+Chương 8, thông điệp lá phiếu:  khớp 4000 kịch bản ngẫu nhiên, một nửa có nút D gửi thông điệp tùy ý (186008 thông điệp gửi đi; 3755 kịch bản có nút chốt, không kịch bản nào có hai nút trung thực chốt hai giá trị)
 Chương 10, hợp nhất bucket:     khớp 50000 cặp bucket (trong đó 5421 cặp dị dạng, cả hai cùng báo lỗi)
+Chương 10, thêm lô vào danh sách: khớp 20 lần chạy, mỗi lần 3000 sổ cái (curr, snap, next của 11 tầng sau từng sổ cái)
